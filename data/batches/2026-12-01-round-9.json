@@ -1,0 +1,390 @@
+{
+  "batch_id": "2026-12-01-round-9",
+  "generated_at_utc": "2026-12-01",
+  "model_version": "v4-curated-after-audit",
+  "requested_size": 20,
+  "source_commit": "cb818c72f674db74ef69324ad06d92512d8d8f92",
+  "dry_run_workflow_id": 46763150985,
+  "source_sha256": {
+    "candidates": "2e419fa15fbccbd9e5d37975bbf41e0117cd2098e32af7c6cfde1bb2950ce2fd",
+    "feedback": "983cbe3b0a6ece314a7a7f1e2d95bea7b859cd7b2322259ca14af373b4a94a0a",
+    "library": "a90610e0d9db8cb6d6b4d0428cc6c8e30b41e6c034f1098e34b2be4abb0784da",
+    "seen": "b5bd3b3625e44cc821f74ee7283f5cd13563e095ae751ad1fda557d1d2cca03a"
+  },
+  "parameters": {
+    "min_year": 1989,
+    "max_year": 2016,
+    "artist_exposure_penalty": 0.12,
+    "recent_artist_exposure_penalty": 0.14,
+    "recent_batch_window": 3,
+    "diversity_lambda": 0.55,
+    "max_per_artist": 1
+  },
+  "notes": "Actual V4 Python dry run completed. Catalog query collisions, one owned result, version mismatches and weaker-fit candidates required manual quality screening; final batch based on screened relevance ranking, no artist quotas. Not a pure prospective V4 benchmark. Round 8 outcomes unknown. Screening-only tracks not rated.",
+  "tracks": [
+    {
+      "rank": 1,
+      "title": "The Sweetest Thing (feat. Lauryn Hill) [Mahogany Mix]",
+      "artist": "Refugee Camp All-Stars",
+      "year": 1997,
+      "catalog_id": "391711885",
+      "score": null
+    },
+    {
+      "rank": 2,
+      "title": "Adorn",
+      "artist": "Miguel",
+      "year": 2012,
+      "catalog_id": "561709114",
+      "score": null
+    },
+    {
+      "rank": 3,
+      "title": "Teachme",
+      "artist": "Musiq Soulchild",
+      "year": 2006,
+      "catalog_id": "303289598",
+      "score": null
+    },
+    {
+      "rank": 4,
+      "title": "Guns Are Drawn",
+      "artist": "The Roots",
+      "year": 2004,
+      "catalog_id": "1440635064",
+      "score": null
+    },
+    {
+      "rank": 5,
+      "title": "Wanksta",
+      "artist": "50 Cent",
+      "year": 2002,
+      "catalog_id": "1440842482",
+      "score": null
+    },
+    {
+      "rank": 6,
+      "title": "Drankin' Patna",
+      "artist": "T-Pain",
+      "year": 2014,
+      "catalog_id": "926946201",
+      "score": null
+    },
+    {
+      "rank": 7,
+      "title": "To Live and Die In L.A.",
+      "artist": "2Pac",
+      "year": 1996,
+      "catalog_id": "1440764785",
+      "score": null
+    },
+    {
+      "rank": 8,
+      "title": "On My Block",
+      "artist": "Scarface",
+      "year": 2002,
+      "catalog_id": "1452863323",
+      "score": null
+    },
+    {
+      "rank": 9,
+      "title": "In Common",
+      "artist": "Alicia Keys",
+      "year": 2016,
+      "catalog_id": "1108696969",
+      "score": null
+    },
+    {
+      "rank": 10,
+      "title": "So Anxious",
+      "artist": "Ginuwine",
+      "year": 1999,
+      "catalog_id": "190423084",
+      "score": null
+    },
+    {
+      "rank": 11,
+      "title": "Until The End Of Time (with Beyoncé)",
+      "artist": "Justin Timberlake",
+      "year": 2007,
+      "catalog_id": "400946531",
+      "score": null
+    },
+    {
+      "rank": 12,
+      "title": "Body Party (Remix) [feat. Future & B.o.B]",
+      "artist": "Ciara",
+      "year": 2013,
+      "catalog_id": "656704194",
+      "score": null
+    },
+    {
+      "rank": 13,
+      "title": "Nice & Slow",
+      "artist": "USHER",
+      "year": 1997,
+      "catalog_id": "278845479",
+      "score": null
+    },
+    {
+      "rank": 14,
+      "title": "Crooked Smile (feat. TLC)",
+      "artist": "J. Cole",
+      "year": 2013,
+      "catalog_id": "1529668741",
+      "score": null
+    },
+    {
+      "rank": 15,
+      "title": "Sittin' Up In My Room (from Waiting to Exhale - Original Soundtrack)",
+      "artist": "Brandy",
+      "year": 1995,
+      "catalog_id": "216125113",
+      "score": null
+    },
+    {
+      "rank": 16,
+      "title": "I Get Lonely",
+      "artist": "Janet Jackson",
+      "year": 1997,
+      "catalog_id": "1646563792",
+      "score": null
+    },
+    {
+      "rank": 17,
+      "title": "Nag Champa (Afrodisiac For The World)",
+      "artist": "Common",
+      "year": 2000,
+      "catalog_id": "1854232114",
+      "score": null
+    },
+    {
+      "rank": 18,
+      "title": "Scared of Love (feat. Danny \"Butch\" Means)",
+      "artist": "Nate Dogg",
+      "year": 1998,
+      "catalog_id": "986808397",
+      "score": null
+    },
+    {
+      "rank": 19,
+      "title": "Have You Seen Her",
+      "artist": "Donell Jones",
+      "year": 1999,
+      "catalog_id": "283566854",
+      "score": null
+    },
+    {
+      "rank": 20,
+      "title": "Lifetime",
+      "artist": "Mos Def",
+      "year": 2006,
+      "catalog_id": "1442993857",
+      "score": null
+    }
+  ],
+  "screening_only": [
+    {
+      "title": "Common Denominator  [Bonus Track]",
+      "artist": "Justin Bieber"
+    },
+    {
+      "title": "Around the Block (Datsik Remix) [feat. Talib Kweli]",
+      "artist": "Pretty Lights"
+    },
+    {
+      "title": "The Closer I Get to You (with Beyoncé)",
+      "artist": "Luther Vandross"
+    },
+    {
+      "title": "Lady",
+      "artist": "D'Angelo"
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "title": "Lady",
+      "artist": "D'Angelo",
+      "reason": "screening-only-2026-12-01-round-9"
+    },
+    {
+      "title": "Lifetime",
+      "artist": "Mos Def",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Scarface",
+      "artist": "Soraya Hama",
+      "reason": "catalog-query-relevance-review"
+    },
+    {
+      "title": "On My Block",
+      "artist": "Scarface",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "The Closer I Get to You (with Beyoncé)",
+      "artist": "Luther Vandross",
+      "reason": "screening-only-2026-12-01-round-9"
+    },
+    {
+      "title": "Until The End Of Time (with Beyoncé)",
+      "artist": "Justin Timberlake",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Scared of Love (feat. Danny \"Butch\" Means)",
+      "artist": "Nate Dogg",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Nate Dogg (Mr. Lee Reprise Remix)",
+      "artist": "Big Chief",
+      "reason": "catalog-query-relevance-review"
+    },
+    {
+      "title": "Monica",
+      "artist": "Before Dark",
+      "reason": "catalog-query-relevance-review"
+    },
+    {
+      "title": "Around the Block (Datsik Remix) [feat. Talib Kweli]",
+      "artist": "Pretty Lights",
+      "reason": "screening-only-2026-12-01-round-9"
+    },
+    {
+      "title": "Around the Block (feat. Talib Kweli)",
+      "artist": "Pretty Lights",
+      "reason": "screening-only-2026-12-01-round-9"
+    },
+    {
+      "title": "Nice & Slow",
+      "artist": "USHER",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "The Sweetest Thing (feat. Lauryn Hill) [From the New Line Cinema film \"Love Jones\"]",
+      "artist": "Refugee Camp All-Stars",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "The Sweetest Thing (feat. Lauryn Hill)",
+      "artist": "Refugee Camp All-Stars",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Crooked Smile (feat. TLC)",
+      "artist": "J. Cole",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Wanksta (From \"8 Mile\" Soundtrack)",
+      "artist": "50 Cent",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Wanksta (Soundtrack Version)",
+      "artist": "50 Cent",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "So Anxious",
+      "artist": "Ginuwine",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Guns Are Drawn",
+      "artist": "The Roots",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "The Roots (Interlude)",
+      "artist": "Jill Scott",
+      "reason": "catalog-query-relevance-review"
+    },
+    {
+      "title": "I Get Lonely",
+      "artist": "Janet Jackson",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Drankin' Patna",
+      "artist": "T-Pain",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Nag Champa (Afrodisiac For The World)",
+      "artist": "Common",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Common Denominator  [Bonus Track]",
+      "artist": "Justin Bieber",
+      "reason": "screening-only-2026-12-01-round-9"
+    },
+    {
+      "title": "Common",
+      "artist": "Boredline",
+      "reason": "catalog-query-relevance-review"
+    },
+    {
+      "title": "In Common",
+      "artist": "Alicia Keys",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Sittin' Up In My Room",
+      "artist": "Brandy",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Sittin' Up In My Room (from Waiting to Exhale - Original Soundtrack)",
+      "artist": "Brandy",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Have You Seen Her",
+      "artist": "Donell Jones",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Aaliyah",
+      "artist": "Sophia Eris",
+      "reason": "catalog-query-relevance-review"
+    },
+    {
+      "title": "To Live and Die In L.A.",
+      "artist": "2Pac",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Rosa Parks (Radio Version)",
+      "artist": "Outkast",
+      "reason": "apple-music-owned"
+    },
+    {
+      "title": "Teachme",
+      "artist": "Musiq Soulchild",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Mase",
+      "artist": "Styl-Plus",
+      "reason": "catalog-query-relevance-review"
+    },
+    {
+      "title": "Body Party (Remix) [feat. Future & B.o.B]",
+      "artist": "Ciara",
+      "reason": "served-2026-12-01-round-9"
+    },
+    {
+      "title": "Adorn",
+      "artist": "Miguel",
+      "reason": "served-2026-12-01-round-9"
+    }
+  ],
+  "apple_music_verification": {
+    "matched": 20,
+    "in_library": 0
+  }
+}

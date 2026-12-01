@@ -25,3 +25,7 @@ jobs:
         run: python scripts/backtest_rounds.py
       - name: Compare scoring v1 vs v2
         run: python scripts/compare_scoring.py
+      - name: Round 9 dry-run (not issued)
+        run: |
+          cp data/seen_recommendations.csv /tmp/seen-round9.csv
+          python scripts/serve_batch.py --batch-id 2026-12-01-round-9 --size 20 --seen /tmp/seen-round9.csv --manifest /tmp/round9.json

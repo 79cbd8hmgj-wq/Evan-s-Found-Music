@@ -39,6 +39,25 @@ def acoustic_features(data):
             if isinstance(data.get(group), dict) and data[group].get(field) is not None}
 
 
+LB_ALGORITHM = "session_based_days_9000_session_300_contribution_5_threshold_15_limit_50_skip_30"
+
+
+def similar_recordings(data, seed, limit=10):
+    if not isinstance(data, list):
+        return []
+    unique = {}
+    for row in data:
+        if not isinstance(row, dict):
+            continue
+        mid = row.get("recording_mbid")
+        score = row.get("score")
+        if not mid or mid == seed or not isinstance(score, (int, float)):
+            continue
+        if mid not in unique or score > unique[mid]["score"]:
+            unique[mid] = row
+    return sorted(unique.values(), key=lambda r: (-r["score"], r["recording_mbid"]))[:limit]
+
+
 class Client:
     def __init__(self, cache):
         self.cache = Path(cache)
@@ -87,6 +106,10 @@ def run(sample, cache, output):
             ac = client.get("https://acousticbrainz.org/api/v1/" + mid + "/low-level")
             row["acoustic_status"] = ac["status"]
             row["acoustics"] = acoustic_features(ac.get("data", {}))
+            lb = client.get("https://labs.api.listenbrainz.org/similar-recordings/json?" + urlencode({"recording_mbids": mid, "algorithm": LB_ALGORITHM}))
+            row["listenbrainz_status"] = lb["status"]
+            row["similar_recordings"] = similar_recordings(lb.get("data"), mid)
+            row["similarity_algorithm"] = LB_ALGORITHM
         rows.append(row)
         Path(output).write_text(json.dumps(rows, indent=2, ensure_ascii=False))
         print(json.dumps(row, ensure_ascii=False), flush=True)
@@ -94,7 +117,8 @@ def run(sample, cache, output):
                       "unique_matches": sum(bool(r["match"]) for r in rows),
                       "release_dates": sum(bool(r["match"] and r["match"]["first_release_date"]) for r in rows),
                       "acoustic_coverage": sum(bool(r["acoustics"]) for r in rows),
-                      "tag_coverage": sum(bool(r["tags"]) for r in rows)}), flush=True)
+                      "tag_coverage": sum(bool(r["tags"]) for r in rows),
+                      "similarity_coverage": sum(bool(r.get("similar_recordings")) for r in rows)}), flush=True)
 
 
 if __name__ == "__main__":

@@ -15,3 +15,9 @@ def test_unique_normalized_match():
 def test_missing_features_not_zero_filled():
     assert acoustic_features({}) == {}
     assert acoustic_features({"rhythm":{"bpm":105}}) == {"bpm":105}
+
+
+def test_similarity_deduplicates_and_excludes_seed():
+    from found_music.metadata_pilot import similar_recordings
+    rows = [{"recording_mbid":"seed","score":99},{"recording_mbid":"a","score":2},{"recording_mbid":"a","score":5},{"recording_mbid":"b","score":3}]
+    assert [r["recording_mbid"] for r in similar_recordings(rows, "seed")] == ["a","b"]

@@ -1,0 +1,164 @@
+{
+  "batch_id": "2026-12-04-v5-chat-round-1",
+  "method": "manual V5-inspired",
+  "note": "User enjoyed every newly evaluated song, including ten rejected for library inclusion. Already-owned excluded from performance. Do not treat these rejections as musical dislike or add negative training labels.",
+  "tracks": [
+    {
+      "rank": 1,
+      "title": "Luv U Better",
+      "artist": "LL COOL J",
+      "outcome": "added",
+      "enjoyed": true
+    },
+    {
+      "rank": 2,
+      "title": "Make Me Better (feat. Ne-Yo)",
+      "artist": "Fabolous",
+      "outcome": "already_owned",
+      "enjoyed": null
+    },
+    {
+      "rank": 3,
+      "title": "Can't You See (feat. The Notorious B.I.G.)",
+      "artist": "Total",
+      "outcome": "rejected_for_library",
+      "enjoyed": true
+    },
+    {
+      "rank": 4,
+      "title": "Excuse Me Miss",
+      "artist": "JAY-Z",
+      "outcome": "rejected_for_library",
+      "enjoyed": true
+    },
+    {
+      "rank": 5,
+      "title": "Always On Time (feat. Ashanti)",
+      "artist": "Ja Rule",
+      "outcome": "already_owned",
+      "enjoyed": null
+    },
+    {
+      "rank": 6,
+      "title": "Steelo (feat. Missy Elliott)",
+      "artist": "702",
+      "outcome": "rejected_for_library",
+      "enjoyed": true
+    },
+    {
+      "rank": 7,
+      "title": "What's It Gonna Be?! (feat. Janet Jackson)",
+      "artist": "Busta Rhymes",
+      "outcome": "rejected_for_library",
+      "enjoyed": true
+    },
+    {
+      "rank": 8,
+      "title": "Dilemma (feat. Kelly Rowland)",
+      "artist": "Nelly",
+      "outcome": "already_owned",
+      "enjoyed": null
+    },
+    {
+      "rank": 9,
+      "title": "You Gets No Love",
+      "artist": "Faith Evans",
+      "outcome": "rejected_for_library",
+      "enjoyed": true
+    },
+    {
+      "rank": 10,
+      "title": "After Party",
+      "artist": "Koffee Brown",
+      "outcome": "added",
+      "enjoyed": true
+    },
+    {
+      "rank": 11,
+      "title": "No Diggity (feat. Dr. Dre & Queen Pen)",
+      "artist": "Blackstreet",
+      "outcome": "already_owned",
+      "enjoyed": null
+    },
+    {
+      "rank": 12,
+      "title": "No Time (feat. Puff Daddy)",
+      "artist": "Lil' Kim",
+      "outcome": "rejected_for_library",
+      "enjoyed": true
+    },
+    {
+      "rank": 13,
+      "title": "They Don't Know",
+      "artist": "Jon B.",
+      "outcome": "rejected_for_library",
+      "enjoyed": true
+    },
+    {
+      "rank": 14,
+      "title": "Dance With Me",
+      "artist": "112",
+      "outcome": "rejected_for_library",
+      "enjoyed": true
+    },
+    {
+      "rank": 15,
+      "title": "Case of the Ex (Whatcha Gonna Do)",
+      "artist": "Mýa",
+      "outcome": "added",
+      "enjoyed": true
+    },
+    {
+      "rank": 16,
+      "title": "Like This and Like That (feat. Mr. Malik)",
+      "artist": "Monica",
+      "outcome": "rejected_for_library",
+      "enjoyed": true
+    },
+    {
+      "rank": 17,
+      "title": "Can't Get Enough",
+      "artist": "Tamia",
+      "outcome": "star",
+      "enjoyed": true
+    },
+    {
+      "rank": 18,
+      "title": "G.H.E.T.T.O.U.T.",
+      "artist": "Changing Faces",
+      "outcome": "added",
+      "enjoyed": true
+    },
+    {
+      "rank": 19,
+      "title": "Differences",
+      "artist": "Ginuwine",
+      "outcome": "star",
+      "enjoyed": true
+    },
+    {
+      "rank": 20,
+      "title": "Breathe and Stop",
+      "artist": "Q-Tip",
+      "outcome": "rejected_for_library",
+      "enjoyed": true
+    }
+  ],
+  "additional_screenshot_records": [
+    {
+      "title": "It's Alright",
+      "artist": "Donell Jones",
+      "preference": "owned"
+    },
+    {
+      "title": "Think About It (Don't Call My Crib)",
+      "artist": "Donell Jones",
+      "preference": "star"
+    },
+    {
+      "title": "All Her Love",
+      "artist": "Donell Jones",
+      "preference": "star"
+    }
+  ]
+}

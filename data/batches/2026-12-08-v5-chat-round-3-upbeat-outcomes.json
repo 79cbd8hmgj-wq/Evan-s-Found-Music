@@ -1,0 +1,128 @@
+{
+  "batch_id": "2026-12-08-v5-chat-round-3-upbeat",
+  "replaces": "2026-12-08-v5-chat-round-3",
+  "original_round_status": "withdrawn for tempo mismatch; no song-level rejection inferred",
+  "status": "partial",
+  "tracks": [
+    {
+      "rank": 1,
+      "title": "What's Luv? (feat. Ashanti)",
+      "artist": "Fat Joe",
+      "outcome": "already_owned"
+    },
+    {
+      "rank": 2,
+      "title": "Dangerous (feat. Akon)",
+      "artist": "Kardinal Offishall",
+      "outcome": "already_owned"
+    },
+    {
+      "rank": 3,
+      "title": "Breathe (feat. Sean Paul)",
+      "artist": "Blu Cantrell",
+      "outcome": "pending"
+    },
+    {
+      "rank": 4,
+      "title": "Ride Wit Me (feat. City Spud)",
+      "artist": "Nelly",
+      "outcome": "already_owned"
+    },
+    {
+      "rank": 5,
+      "title": "Heartbreaker (feat. JAY-Z)",
+      "artist": "Mariah Carey",
+      "outcome": "pending"
+    },
+    {
+      "rank": 6,
+      "title": "Get Right",
+      "artist": "Jennifer Lopez",
+      "outcome": "already_owned"
+    },
+    {
+      "rank": 7,
+      "title": "Let Me Blow Ya Mind (feat. Gwen Stefani)",
+      "artist": "Eve",
+      "outcome": "already_owned"
+    },
+    {
+      "rank": 8,
+      "title": "Get Up (feat. Chamillionaire)",
+      "artist": "Ciara",
+      "outcome": "pending"
+    },
+    {
+      "rank": 9,
+      "title": "Caught Up",
+      "artist": "Usher",
+      "outcome": "already_owned"
+    },
+    {
+      "rank": 10,
+      "title": "Put Your Hands Where My Eyes Could See",
+      "artist": "Busta Rhymes",
+      "outcome": "pending"
+    },
+    {
+      "rank": 11,
+      "title": "Jumpin' Jumpin'",
+      "artist": "Destiny's Child",
+      "outcome": "pending"
+    },
+    {
+      "rank": 12,
+      "title": "Get Busy",
+      "artist": "Sean Paul",
+      "outcome": "already_owned"
+    },
+    {
+      "rank": 13,
+      "title": "I Want You Back (feat. Missy Elliott)",
+      "artist": "Melanie B",
+      "outcome": "pending"
+    },
+    {
+      "rank": 14,
+      "title": "Just Fine",
+      "artist": "Mary J. Blige",
+      "outcome": "pending"
+    },
+    {
+      "rank": 15,
+      "title": "More Than a Woman",
+      "artist": "Aaliyah",
+      "outcome": "pending"
+    },
+    {
+      "rank": 16,
+      "title": "All for You",
+      "artist": "Janet Jackson",
+      "outcome": "pending"
+    },
+    {
+      "rank": 17,
+      "title": "Crazy in Love (feat. JAY-Z)",
+      "artist": "Beyoncé",
+      "outcome": "already_owned"
+    },
+    {
+      "rank": 18,
+      "title": "Feel Me Flow",
+      "artist": "Naughty by Nature",
+      "outcome": "pending"
+    },
+    {
+      "rank": 19,
+      "title": "Bossy (feat. Too $hort)",
+      "artist": "Kelis",
+      "outcome": "pending"
+    },
+    {
+      "rank": 20,
+      "title": "Good Life (feat. T-Pain)",
+      "artist": "Kanye West",
+      "outcome": "already_owned"
+    }
+  ]
+}

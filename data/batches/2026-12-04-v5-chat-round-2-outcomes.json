@@ -1,0 +1,149 @@
+{
+  "batch_id": "2026-12-04-v5-chat-round-2",
+  "feedback_date": "2026-12-08",
+  "method": "manual V5-inspired",
+  "note": "Screenshot shows nine accepted tracks, six starred. User says rest got cut; interpreted as rejected for library inclusion, enjoyment of rejected tracks unknown. Already-owned excluded from performance. No negative taste labels.",
+  "tracks": [
+    {
+      "rank": 1,
+      "title": "Tell Me",
+      "artist": "Smilez & Southstar",
+      "outcome": "star",
+      "enjoyed": true
+    },
+    {
+      "rank": 2,
+      "title": "I Like That (feat. Chingy, Nate Dogg & I-20)",
+      "artist": "Houston",
+      "outcome": "star",
+      "enjoyed": true
+    },
+    {
+      "rank": 3,
+      "title": "Don't Wanna Be a Player",
+      "artist": "Joe",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 4,
+      "title": "Just in Case",
+      "artist": "Jaheim",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 5,
+      "title": "Where I Wanna Be (feat. Nate Dogg & Kurupt)",
+      "artist": "Shade Sheist",
+      "outcome": "star",
+      "enjoyed": true
+    },
+    {
+      "rank": 6,
+      "title": "I Like It",
+      "artist": "Sammie",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 7,
+      "title": "Don't Mess with My Man (feat. Brian & Brandon Casey)",
+      "artist": "Nivea",
+      "outcome": "star",
+      "enjoyed": true,
+      "accepted_version": "Don't Mess With My Man (Version 1)"
+    },
+    {
+      "rank": 8,
+      "title": "All Night Long (feat. Puff Daddy)",
+      "artist": "Faith Evans",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 9,
+      "title": "I Love You (feat. Jim Jones & Yung Joc)",
+      "artist": "Cheri Dennis",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 10,
+      "title": "How Deep Is Your Love (feat. Redman)",
+      "artist": "Dru Hill",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 11,
+      "title": "I Wanna Be Down",
+      "artist": "Brandy",
+      "outcome": "added",
+      "enjoyed": true
+    },
+    {
+      "rank": 12,
+      "title": "I Miss You (Come Back Home)",
+      "artist": "Monifah",
+      "outcome": "star",
+      "enjoyed": true
+    },
+    {
+      "rank": 13,
+      "title": "Suga Suga (feat. Frankie J)",
+      "artist": "Baby Bash",
+      "outcome": "already_owned",
+      "enjoyed": null
+    },
+    {
+      "rank": 14,
+      "title": "Your Body",
+      "artist": "Pretty Ricky",
+      "outcome": "star",
+      "enjoyed": true
+    },
+    {
+      "rank": 15,
+      "title": "The Way",
+      "artist": "Jill Scott",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 16,
+      "title": "I Wish",
+      "artist": "Carl Thomas",
+      "outcome": "added",
+      "enjoyed": true
+    },
+    {
+      "rank": 17,
+      "title": "No More (Baby I'ma Do Right)",
+      "artist": "3LW",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 18,
+      "title": "Love You Better (feat. Chris Brown)",
+      "artist": "King Combs",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 19,
+      "title": "Can't Let Go",
+      "artist": "Anthony Hamilton",
+      "outcome": "added",
+      "enjoyed": true
+    },
+    {
+      "rank": 20,
+      "title": "So Fresh, So Clean",
+      "artist": "Outkast",
+      "outcome": "already_owned",
+      "enjoyed": null
+    }
+  ]
+}

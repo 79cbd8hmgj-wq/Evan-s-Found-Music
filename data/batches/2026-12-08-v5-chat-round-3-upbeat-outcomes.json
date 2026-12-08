@@ -2,7 +2,7 @@
   "batch_id": "2026-12-08-v5-chat-round-3-upbeat",
   "replaces": "2026-12-08-v5-chat-round-3",
   "original_round_status": "withdrawn for tempo mismatch; no song-level rejection inferred",
-  "status": "partial",
+  "status": "partial-screenshot-confirmed",
   "tracks": [
     {
       "rank": 1,
@@ -50,7 +50,7 @@
       "rank": 8,
       "title": "Get Up (feat. Chamillionaire)",
       "artist": "Ciara",
-      "outcome": "pending"
+      "outcome": "star"
     },
     {
       "rank": 9,
@@ -62,7 +62,7 @@
       "rank": 10,
       "title": "Put Your Hands Where My Eyes Could See",
       "artist": "Busta Rhymes",
-      "outcome": "pending"
+      "outcome": "star"
     },
     {
       "rank": 11,
@@ -86,7 +86,7 @@
       "rank": 14,
       "title": "Just Fine",
       "artist": "Mary J. Blige",
-      "outcome": "pending"
+      "outcome": "added"
     },
     {
       "rank": 15,
@@ -116,7 +116,7 @@
       "rank": 19,
       "title": "Bossy (feat. Too $hort)",
       "artist": "Kelis",
-      "outcome": "pending"
+      "outcome": "added"
     },
     {
       "rank": 20,
@@ -124,5 +124,23 @@
       "artist": "Kanye West",
       "outcome": "already_owned"
     }
-  ]
+  ],
+  "original_round_accepted": [
+    {
+      "title": "Give It 2 You",
+      "artist": "Da Brat",
+      "outcome": "added"
+    },
+    {
+      "title": "Get It on Tonite",
+      "artist": "Montell Jordan",
+      "outcome": "added"
+    },
+    {
+      "title": "One for the Money",
+      "artist": "Horace Brown",
+      "outcome": "star"
+    }
+  ],
+  "note": "Seven screenshot-confirmed additions. Other eligible songs remain pending because no explicit rejection statement accompanied screenshot. Original round withdrawn for pace, but three positive outcomes retained."
 }

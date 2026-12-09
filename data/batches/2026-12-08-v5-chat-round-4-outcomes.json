@@ -1,0 +1,155 @@
+{
+  "batch_id": "2026-12-08-v5-chat-round-4",
+  "method": "manual V5-inspired",
+  "note": "Eight additions, two starred, twelve cut. No owned reports. User explicitly requests a mixture of tempos, not club music or exclusively upbeat music. Keep weights unchanged; avoid hard tempo quotas and do not infer musical dislike from cuts.",
+  "tracks": [
+    {
+      "rank": 1,
+      "title": "I Really Like It (feat. Mase & Kelly Price)",
+      "artist": "Harlem World",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 2,
+      "title": "Trippin' (feat. Missy Elliott)",
+      "artist": "Total",
+      "outcome": "added",
+      "enjoyed": true,
+      "accepted_title": "Trippin'",
+      "version_note": "Displayed without featured credit; precise recording variant unconfirmed"
+    },
+    {
+      "rank": 3,
+      "title": "Somethin' 4 Da Honeyz",
+      "artist": "Montell Jordan",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 4,
+      "title": "What You Want (feat. Jaguar Wright)",
+      "artist": "The Roots",
+      "outcome": "added",
+      "enjoyed": true,
+      "accepted_title": "What You Want (feat. Jaguar)",
+      "version_note": "Screenshot credit"
+    },
+    {
+      "rank": 5,
+      "title": "What Means the World to You",
+      "artist": "Cam'ron",
+      "outcome": "star",
+      "enjoyed": true
+    },
+    {
+      "rank": 6,
+      "title": "Feels So Good",
+      "artist": "Xscape",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 7,
+      "title": "Every Little Thing I Do",
+      "artist": "Soul for Real",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 8,
+      "title": "Candy (feat. Kelis)",
+      "artist": "Foxy Brown",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 9,
+      "title": "Bouncin' Back (Bumpin' Me Against the Wall)",
+      "artist": "Mystikal",
+      "outcome": "added",
+      "enjoyed": true
+    },
+    {
+      "rank": 10,
+      "title": "Everyone Falls in Love",
+      "artist": "Tanto Metro & Devonte",
+      "outcome": "star",
+      "enjoyed": true
+    },
+    {
+      "rank": 11,
+      "title": "I'm Gonna Be Alright (Track Masters Remix) [feat. Nas]",
+      "artist": "Jennifer Lopez",
+      "outcome": "added",
+      "enjoyed": true,
+      "accepted_title": "I'm Gonna Be Alright (Track Masters Remix) [feat. Nas]",
+      "version_note": "Featured credit truncated in screenshot; retained from recommendation"
+    },
+    {
+      "rank": 12,
+      "title": "Hood Boy (feat. Big Boi)",
+      "artist": "Fantasia",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 13,
+      "title": "Don't Walk Away",
+      "artist": "Jade",
+      "outcome": "added",
+      "enjoyed": true
+    },
+    {
+      "rank": 14,
+      "title": "Lights, Camera, Action!",
+      "artist": "Mr. Cheeks",
+      "outcome": "added",
+      "enjoyed": true,
+      "accepted_title": "Lights, Camera, Action! (Remix)",
+      "version_note": "Featured credit truncated; not inferred"
+    },
+    {
+      "rank": 15,
+      "title": "No Matter What They Say",
+      "artist": "Lil' Kim",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 16,
+      "title": "Dude (feat. Ms. Thing)",
+      "artist": "Beenie Man",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 17,
+      "title": "Let's Play House (feat. Michel'le)",
+      "artist": "Tha Dogg Pound",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 18,
+      "title": "Flipside (feat. Peedi Crakk)",
+      "artist": "Freeway",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 19,
+      "title": "Back in the Day",
+      "artist": "Ahmad",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    },
+    {
+      "rank": 20,
+      "title": "Down 4 Whateva",
+      "artist": "Nuttin' Nyce",
+      "outcome": "rejected_for_library",
+      "enjoyed": null
+    }
+  ]
+}

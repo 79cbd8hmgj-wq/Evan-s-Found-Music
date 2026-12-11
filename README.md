@@ -1,6 +1,6 @@
 # Evan's Found Music
 
-A personal music-discovery system built around one rule: **learn the whole taste profile without over-filtering around the latest favorite.**
+A personal music discovery and rediscovery system grounded in the listener's entire musical history. The approved direction is documented in [Rediscovery-first direction](docs/REDISCOVERY_POLICY.md). The existing automated v4 serving policy remains unchanged pending implementation; the first rediscovery pilot is manually curated and recorded separately.
 
 The repository contains multiple screenshot archives of the music library (`Music.zip`, `Archive.zip`, and future ZIP additions) plus a diversity-aware recommendation engine. All source archives are treated as one library corpus and deduplicated into a canonical exclusion set.
 
@@ -109,3 +109,7 @@ Catalog replenishment prioritizes lower-inventory query names and limits new inv
 ## V4 relevance-first policy (supersedes V3 for future serving)
 
 No fixed quotas for familiar artists, unfamiliar artists or exploration. Rank all eligible songs together by taste relevance and existing song-level novelty, with a soft logarithmic penalty for lifetime artist recommendation frequency and a separate recent exposure penalty over the last three issued batch IDs. Familiar library artists are not penalized for being owned or liked. Recent artists remain eligible and can win when their musical fit is strong. Retain within-batch credited-artist cap, recording exclusions and 1989–2016 gate. Record familiarity and reuse as descriptive metrics only. Initial penalty constants are 0.12 and 0.14; these require calibration through listening outcomes. Candidate-pool catalog relevance and artist identity remain separate quality concerns; historical v3 selection remains available for comparison.
+
+## December 2026 rediscovery reset
+
+The five discovery lanes and recognition-first feedback design are documented in `docs/REDISCOVERY_POLICY.md`. See `data/batches/2026-12-11-rediscovery-1.json` for the first manual pilot. It is not an automated scoring result. Earlier catalog draft matches are superseded by the final manifest.

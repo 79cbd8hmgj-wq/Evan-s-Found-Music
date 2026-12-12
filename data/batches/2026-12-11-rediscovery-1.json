@@ -22,8 +22,9 @@
       "catalog_id": "1816084755",
       "discovery_lane": "forgotten_song",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "added",
+      "recognition": null,
+      "enjoyed": true
     },
     {
       "rank": 2,
@@ -34,8 +35,9 @@
       "catalog_id": "926946211",
       "discovery_lane": "forgotten_song",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 3,
@@ -46,8 +48,9 @@
       "catalog_id": "256461806",
       "discovery_lane": "forgotten_song",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 4,
@@ -58,8 +61,9 @@
       "catalog_id": "724885760",
       "discovery_lane": "forgotten_song",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 5,
@@ -70,8 +74,9 @@
       "catalog_id": "203304384",
       "discovery_lane": "forgotten_song",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 6,
@@ -82,8 +87,9 @@
       "catalog_id": "1495355461",
       "discovery_lane": "familiar_artist",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "added",
+      "recognition": null,
+      "enjoyed": true
     },
     {
       "rank": 7,
@@ -94,8 +100,9 @@
       "catalog_id": "400820836",
       "discovery_lane": "familiar_artist",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "star",
+      "recognition": null,
+      "enjoyed": true
     },
     {
       "rank": 8,
@@ -106,8 +113,9 @@
       "catalog_id": "391724146",
       "discovery_lane": "familiar_artist",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 9,
@@ -118,8 +126,9 @@
       "catalog_id": "1440849967",
       "discovery_lane": "familiar_artist",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 10,
@@ -130,8 +139,9 @@
       "catalog_id": "1440661041",
       "discovery_lane": "familiar_artist",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 11,
@@ -142,8 +152,9 @@
       "catalog_id": "484275420",
       "discovery_lane": "forgotten_artist",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 12,
@@ -154,8 +165,9 @@
       "catalog_id": "261634398",
       "discovery_lane": "forgotten_artist",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 13,
@@ -166,8 +178,9 @@
       "catalog_id": "303289584",
       "discovery_lane": "forgotten_artist",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 14,
@@ -178,8 +191,9 @@
       "catalog_id": "254167893",
       "discovery_lane": "forgotten_artist",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 15,
@@ -190,8 +204,9 @@
       "catalog_id": "1440658453",
       "discovery_lane": "new_discovery",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 16,
@@ -202,8 +217,9 @@
       "catalog_id": "1705350073",
       "discovery_lane": "new_discovery",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 17,
@@ -214,8 +230,9 @@
       "catalog_id": "1440842581",
       "discovery_lane": "new_discovery",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 18,
@@ -226,8 +243,9 @@
       "catalog_id": "1194248556",
       "discovery_lane": "new_discovery",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     },
     {
       "rank": 19,
@@ -238,8 +256,9 @@
       "catalog_id": "1440769945",
       "discovery_lane": "collaboration",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "added",
+      "recognition": null,
+      "enjoyed": true
     },
     {
       "rank": 20,
@@ -250,8 +269,16 @@
       "catalog_id": "1451363344",
       "discovery_lane": "collaboration",
       "in_library": false,
-      "outcome": null,
-      "recognition": null
+      "outcome": "rejected_for_library",
+      "recognition": null,
+      "enjoyed": null
     }
-  ]
+  ],
+  "results": {
+    "accepted": 4,
+    "starred": 1,
+    "cut": 16,
+    "recognition_reported": 0,
+    "source": "user screenshot and explicit all others cut"
+  }
 }

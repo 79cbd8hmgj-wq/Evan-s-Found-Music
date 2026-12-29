@@ -8,13 +8,13 @@ The repository contains multiple screenshot archives of the music library (`Musi
 
 The complete Apple Music song export dated 2026-12-29 is now the authoritative current inventory. See [library export](data/library_export.csv), [source and count definitions](docs/LIBRARY_EXPORT.md), and the reproducible [catalog summary](data/catalog_summary.json).
 
-- **1,182 current song items**, including **176 Favorite Songs playlist entries** (the other 1,006 are not presumed disliked).
-- **1,173 current exclusion identities**, with 43 historical-only identities retained for a total of 1,216. The source table preserves every catalog item and its separate ID/ISRC, including multiple versions.
+- **1,189 confirmed current song items**, including **178 playlist favorites** (the original 1,182-item export plus seven confirmed additions; the other 1,011 are not presumed disliked).
+- **1,180 current exclusion identities**, with 43 historical-only identities retained for a total of 1,223. The source table preserves every catalog item and its separate ID/ISRC, including multiple versions.
 - **447 listed artist names** and 491 distinct song artist display credits; private artist/local-song IDs are omitted.
-- **346 historical feedback records** (including 145 stars and 14 special favorites) and 504 tracked recommendation exposures across 30 batches. Playlist membership is separate from historical feedback.
+- **366 historical feedback records** (including 147 stars and 14 special favorites) and 504 tracked recommendation exposures across 30 batches. Playlist membership is separate from historical feedback.
 - **653 eligible inventory records**, including 23 researched but unissued candidates after the first [fast-track round](data/batches/2026-12-29-fast-track-1.json).
 
-The [complete-library taste profile](docs/taste-profile-complete-2026-12-29.md) supersedes the [screenshot-era analysis](docs/taste-profile-2026-12-29.md) for new recommendations. Its [feature table](data/library_taste_features.csv) represents all 1,182 song items in 1,176 ISRC/item groups; exact-ID catalog hydration resolved 1,153 of 1,176 public song IDs. The generated [taste profile JSON](data/taste_profile.json) compares playlist favorites with other current music using catalog metadata and available prior annotations; sonic characteristics remain unknown where unannotated.
+The [complete-library taste profile](docs/taste-profile-complete-2026-12-29.md) supersedes the [screenshot-era analysis](docs/taste-profile-2026-12-29.md) for new recommendations. Its [feature table](data/library_taste_features.csv) represents all 1,189 confirmed song items in 1,183 ISRC/item groups; exact-ID catalog hydration resolved 1,153 of 1,176 public song IDs. The generated [taste profile JSON](data/taste_profile.json) compares playlist favorites with other current music using catalog metadata and available prior annotations; sonic characteristics remain unknown where unannotated.
 
 Regenerate the summary and revalidate candidates after changes:
 

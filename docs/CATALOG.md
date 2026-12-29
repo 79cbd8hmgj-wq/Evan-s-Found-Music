@@ -7,6 +7,7 @@ The dated complete Apple Music export is the current inventory source of truth. 
 | File | Purpose |
 | --- | --- |
 | `data/library_export.csv` | Complete current snapshot: one row per song item with public catalog ID if available, ISRC, album, display credits, favorite-playlist flag and stable exclusion record ID. |
+| `data/library_updates.csv` | Confirmed post-export additions and favorite flags, linked to batch outcomes and catalog metadata; leaves original export unchanged. |
 | `data/library_export_artists.csv` | Listed artist names, without account-scoped IDs. |
 | `data/library_export_reconciliation.json` | Import provenance, historical-only IDs, candidate removals and initial matching methods. |
 | `data/library_catalog_metadata.csv` | Public exact-ID catalog metadata snapshot, with separate checksum/provenance report; no audio. |

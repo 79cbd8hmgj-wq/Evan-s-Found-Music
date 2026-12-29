@@ -2,6 +2,10 @@
 
 **Snapshot: December 29, 2026.** This supersedes the screenshot-era taste analysis for new recommendation decisions, while preserving it as a historical analysis. The complete user-provided export is the source of current ownership and playlist preference. See the [export guide](LIBRARY_EXPORT.md), [reproducible profile](../data/taste_profile.json) and [track-level feature table](../data/library_taste_features.csv).
 
+## Subsequent feedback
+
+Round 1 added seven tracks, including two stars (35% acceptance, 10% starred). The current generated profile includes 1,189 confirmed song items and 178 favorites. The quantitative breakdown below remains the original full-export baseline for comparison. See [batch outcomes](../data/batches/2026-12-29-fast-track-1.json) and [post-export additions](../data/library_updates.csv).
+
 ## What the model now covers
 
 | Evidence | Coverage |

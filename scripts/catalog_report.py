@@ -77,7 +77,9 @@ def export_summary(data, audit, errors):
     source = data / "library_export.csv"
     if not source.exists():
         return None
-    items = read_csv(source)
+    snapshot = read_csv(source)
+    updates = read_csv(data / "library_updates.csv") if (data / "library_updates.csv").exists() else []
+    items = snapshot + updates
     artist_rows = read_csv(data / "library_export_artists.csv")
     reconciliation = json.loads((data / "library_export_reconciliation.json").read_text(encoding="utf-8"))
     audit_by_id = {r["record_id"]: r for r in audit}
@@ -109,11 +111,11 @@ def export_summary(data, audit, errors):
     current = set(groups)
     absent = set(audit_by_id) - current
     favorites = sum(x["favorite_playlist"] == "1" for x in items)
-    if len(items) != reconciliation["song_rows"] or favorites != reconciliation["favorite_playlist_rows"]:
+    if len(snapshot) != reconciliation["song_rows"] or sum(x["favorite_playlist"] == "1" for x in snapshot) != reconciliation["favorite_playlist_rows"]:
         errors.append("Export item/favorite totals do not match provenance report")
     if len(artist_rows) != reconciliation["artist_rows"]:
         errors.append("Export artist-list count does not match provenance report")
-    if len(current) != reconciliation["current_exclusion_identities"]:
+    if len({x["record_id"] for x in snapshot}) != reconciliation["current_exclusion_identities"]:
         errors.append("Export exclusion count differs from reconciliation")
     if sorted(map(int, absent)) != reconciliation["legacy_only_ids"]:
         errors.append("Historical-only records differ from reconciliation")
@@ -142,6 +144,7 @@ def export_summary(data, audit, errors):
     return {
         "snapshot_date": reconciliation["snapshot_date"],
         "current_library_items": len(items),
+        "post_export_confirmed_additions": len(updates),
         "favorite_playlist_items": favorites,
         "nonfavorite_playlist_items": len(items) - favorites,
         "listed_artist_names": len(artist_rows),
@@ -268,7 +271,7 @@ def build_report(root=ROOT):
     source_names = SOURCES + (
         ("library_export.csv", "library_export_artists.csv", "library_export_reconciliation.json")
         if current_export is not None else ()
-    )
+    ) + (("library_updates.csv",) if (data / "library_updates.csv").exists() else ())
     return {
         "schema_version": 2 if current_export is not None else 1,
         "source_sha256": {name: hashlib.sha256((data / name).read_bytes()).hexdigest() for name in source_names},

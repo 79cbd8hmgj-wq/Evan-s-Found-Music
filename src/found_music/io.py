@@ -13,11 +13,13 @@ def read_tracks(path: str | Path) -> list[Track]:
     # aliases to the compatibility inventory, without adding duplicate Tracks.
     path = Path(path)
     export_aliases: dict[str, list[tuple[str, str]]] = defaultdict(list)
-    export_path = path.with_name("library_export.csv")
-    if path.name == "library.csv" and export_path.is_file():
-        with export_path.open(newline="", encoding="utf-8") as stream:
-            for item in csv.DictReader(stream):
-                export_aliases[item["record_id"]].append((item["title"], item["artist"]))
+    if path.name == "library.csv":
+        for name in ("library_export.csv", "library_updates.csv"):
+            export_path = path.with_name(name)
+            if export_path.is_file():
+                with export_path.open(newline="", encoding="utf-8") as stream:
+                    for item in csv.DictReader(stream):
+                        export_aliases[item["record_id"]].append((item["title"], item["artist"]))
     with open(path, newline="", encoding="utf-8") as fh:
         rows = csv.DictReader(fh)
         return [

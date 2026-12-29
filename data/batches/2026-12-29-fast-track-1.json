@@ -8,7 +8,7 @@
     2016
   ],
   "selection_note": "Manually selected from the already researched queue using the complete 1,182-item library export, 176 playlist favorites, historical preference anchors, and diverse musical connections. Exact catalog IDs/ISRCs, inventory and catalog title/credit aliases, and conservative edition normalization checked against current export, historical library, feedback and prior exposures. No audio analysis, automatic ranking or claims of listener recognition. The current playlist and explicit historical ratings are distinct signals. Readiness to recommend does not require annotating the remaining unknown library metadata.",
-  "status": "issued-in-chat-awaiting-feedback",
+  "status": "feedback-recorded",
   "tracks": [
     {
       "rank": 1,
@@ -40,8 +40,9 @@
         }
       ],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 2,
@@ -65,8 +66,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 3,
@@ -89,8 +91,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 4,
@@ -113,8 +116,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 5,
@@ -137,8 +141,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 6,
@@ -161,8 +166,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 7,
@@ -190,8 +196,9 @@
         }
       ],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "starred",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 8,
@@ -215,8 +222,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 9,
@@ -239,8 +247,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 10,
@@ -263,8 +272,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 11,
@@ -300,8 +310,9 @@
         }
       ],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 12,
@@ -335,8 +346,9 @@
         }
       ],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 13,
@@ -359,8 +371,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 14,
@@ -391,8 +404,9 @@
         }
       ],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 15,
@@ -415,8 +429,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 16,
@@ -448,8 +463,9 @@
         }
       ],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 17,
@@ -481,8 +497,9 @@
         }
       ],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 18,
@@ -505,8 +522,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "starred",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 19,
@@ -542,8 +560,9 @@
         }
       ],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 20,
@@ -567,8 +586,17 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     }
-  ]
+  ],
+  "outcomes": {
+    "accepted": 7,
+    "starred": 2,
+    "added_nonstar": 5,
+    "cut": 13,
+    "recognition_reported": 0,
+    "source": "user screenshot and explicit everything else cut; now-playing bar alone is not ownership evidence. Chicago Freestyle and I Owe were already in export."
+  }
 }

@@ -173,7 +173,9 @@ def source_for_group(group, audit_by_id, ambiguous_ids, metadata):
 
 
 def build(data, feature_output, profile_output):
-    items = read_csv(data / "library_export.csv")
+    snapshot = read_csv(data / "library_export.csv")
+    updates = read_csv(data / "library_updates.csv") if (data / "library_updates.csv").exists() else []
+    items = snapshot + updates
     audits = read_csv(data / "library_audit.csv")
     audit_by_id = {x["record_id"]: x for x in audits}
     if len({r["export_item_id"] for r in items}) != len(items):
@@ -191,6 +193,17 @@ def build(data, feature_output, profile_output):
                 raise ValueError("Invalid or duplicate catalog ID")
             metadata[m["catalog_id"]] = m
         source_names += [META, META_REPORT]
+    if updates:
+        source_names.append("library_updates.csv")
+        for r in updates:
+            if not r["catalog_id"] or r["catalog_id"] in metadata:
+                raise ValueError("Post-export catalog ID missing or duplicate")
+            metadata[r["catalog_id"]] = {
+                "catalog_id": r["catalog_id"], "catalog_title": r["title"],
+                "catalog_artist": r["artist"], "catalog_album": r["album"],
+                "catalog_release_date": r["catalog_release_date"],
+                "catalog_genre": r["catalog_genre"], "duration_ms": r["duration_ms"],
+            }
     all_ids = {r["catalog_id"] for r in items if r["catalog_id"]}
     if not metadata.keys() <= all_ids:
         raise ValueError("Metadata ID outside complete export")
@@ -238,7 +251,7 @@ def build(data, feature_output, profile_output):
         "source_sha256": {name: hash_file(data / name) for name in source_names},
         "feature_table_sha256": hash_file(feature_output),
         "counts": {
-            "source_song_items": len(items), "favorite_playlist_items": sum(r["favorite_playlist"] == "1" for r in items),
+            "source_song_items": len(items), "post_export_confirmed_additions": len(updates), "favorite_playlist_items": sum(r["favorite_playlist"] == "1" for r in items),
             "isrc_or_item_groups": len(features), "favorite_groups": len(favorites), "other_groups": len(ordinary),
             "distinct_display_artist_credits": len({r["artist"] for r in items}),
             "unique_album_names": len({r["album"] for r in items}),
@@ -273,7 +286,7 @@ def build(data, feature_output, profile_output):
         "historical_rating_cross_tab_current_groups": dict(Counter(
             (r["historical_preference"] or "unknown") + ("|playlist-favorite" if r["favorite_playlist"] == "1" else "|other") for r in features)),
         "limitations": [
-            "All 1,182 source items are represented. ISRC duplicates are grouped only for musical comparisons; absent codes remain distinct and artist statistics use exact source items.",
+            "All source snapshot items and confirmed post-export additions are represented. ISRC duplicates are grouped only for musical comparisons; absent codes remain distinct and artist statistics use exact source items.",
             "Favorite Songs playlist membership is a preference signal but other library items are not dislikes. Historical feedback/tier ratings are separate and not independent observations.",
             "Catalog genre and date are store metadata, not listening analysis or guaranteed original recording year. Audit year is provisional; catalog edition year is used only as a proxy when audit year is missing.",
             "Unknown sound descriptors remain unknown. The annotated subset may be selection-biased, and comparisons are descriptive rather than measured acoustic similarity or validated prediction accuracy.",

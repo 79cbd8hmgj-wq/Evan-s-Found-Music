@@ -32,6 +32,8 @@ def main():
     quarantine = {(r["requested_title"], r["requested_artist"])
                   for r in read_csv("candidate_quarantine.csv")}
     export_rows = read_csv("library_export.csv") if (DATA / "library_export.csv").is_file() else []
+    if (DATA / "library_updates.csv").is_file():
+        export_rows += read_csv("library_updates.csv")
     export_ids = {r["catalog_id"] for r in export_rows if r["catalog_id"]}
     export_isrcs = {r["isrc"] for r in export_rows if r["isrc"]}
     checked_ids, checked_isrcs, checked_keys = set(), set(), set()

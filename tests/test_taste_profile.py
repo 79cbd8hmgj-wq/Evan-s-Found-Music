@@ -12,6 +12,9 @@ def test_every_export_item_represented_and_profile_reproducible(tmp_path):
     data = ROOT / "data"
     with (data / "library_export.csv").open(newline="", encoding="utf-8") as stream:
         items = list(csv.DictReader(stream))
+    if (data / "library_updates.csv").exists():
+        with (data / "library_updates.csv").open(newline="", encoding="utf-8") as stream:
+            items.extend(csv.DictReader(stream))
     features = tmp_path / "features.csv"
     output = tmp_path / "profile.json"
     profile = module.build(data, features, output)

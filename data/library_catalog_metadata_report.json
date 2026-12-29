@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "3051061740728bc2b3f0e2bcdedd981d22a890159810be15fc0d0dec0cf62caa",
+  "metadata_sha256": "d5b1441d3d65987ce61fc41435c5ef71bbe2758474091e33e012943d06d9013b",
+  "source": "Apple iTunes Store Search API exact-ID lookup, US storefront",
+  "requested_public_ids": 1176,
+  "resolved_exact_song_ids": 1153,
+  "unresolved_ids": [
+    "293395858",
+    "712332149",
+    "919237315",
+    "1035686853",
+    "1360450045",
+    "1440773626",
+    "1440778610",
+    "1440865659",
+    "1440865847",
+    "1444093053",
+    "1448086183",
+    "1485914674",
+    "1550366462",
+    "1573661812",
+    "1582224684",
+    "1585178745",
+    "1635645397",
+    "1636449767",
+    "1684546548",
+    "1690216714",
+    "1690972030",
+    "1731897941",
+    "1757728091"
+  ],
+  "request_errors": [],
+  "limitations": [
+    "Catalog release dates may represent an edition, not the first recording release.",
+    "Catalog genre is a single store taxonomy, not musical characteristics.",
+    "Only exact numeric song IDs were accepted; no alternate catalog matches inferred."
+  ]
+}

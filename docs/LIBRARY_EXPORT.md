@@ -36,7 +36,7 @@ Of 553 pre-import exclusion identities, 510 link to the current export. The rema
 
 The import preserves the 346 historical feedback rows and 484 exposure rows byte-for-byte. Playlist favorites are stored separately rather than generating recommendation ratings. The compatibility loader reads export aliases into the linked exclusion identities so future recommendation checks see alternate catalog credits, while the complete source table keeps separate catalog items.
 
-The original export has no release-year, genre, tempo, energy or track-descriptor fields. Added audit identities leave these blank. The generated report compares current playlist favorites with current nonfavorites at the exclusion-family level, using available linked historical labels and omitting multi-ISRC families from annotation transfer. Presently 460 of 1,173 current exclusion identities have a musical-characteristics annotation. Comparisons are provisional, not listening or audio measurements; the screenshot-era taste profile needs a refresh on this baseline.
+The original export has no release-year, genre, tempo, energy or track-descriptor fields. Added audit identities leave these blank. The generated report compares current playlist favorites with current nonfavorites at the exclusion-family level, using available linked historical labels and omitting multi-ISRC families from annotation transfer. Presently 460 of 1,173 current exclusion identities have a musical-characteristics annotation. Comparisons are provisional, not listening or audio measurements; the subsequent [complete-library profile](taste-profile-complete-2026-12-29.md) uses this source together with separately retrieved exact-ID catalog metadata; the original export remains unchanged.
 
 ## Impact on discovery
 

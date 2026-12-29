@@ -14,7 +14,7 @@ The complete Apple Music song export dated 2026-12-29 is now the authoritative c
 - **346 historical feedback records** (including 145 stars and 14 special favorites) and 504 tracked recommendation exposures across 30 batches. Playlist membership is separate from historical feedback.
 - **653 eligible inventory records**, including 23 researched but unissued candidates after the first [fast-track round](data/batches/2026-12-29-fast-track-1.json).
 
-The screenshot-era [taste profile](docs/taste-profile-2026-12-29.md) remains a dated analysis, not a complete characterization of the newly imported library. The catalog summary now separately compares current playlist favorites with other current items using the available prior annotations; the export itself does not supply years, genres or acoustic tags.
+The [complete-library taste profile](docs/taste-profile-complete-2026-12-29.md) supersedes the [screenshot-era analysis](docs/taste-profile-2026-12-29.md) for new recommendations. Its [feature table](data/library_taste_features.csv) represents all 1,182 song items in 1,176 ISRC/item groups; exact-ID catalog hydration resolved 1,153 of 1,176 public song IDs. The generated [taste profile JSON](data/taste_profile.json) compares playlist favorites with other current music using catalog metadata and available prior annotations; sonic characteristics remain unknown where unannotated.
 
 Regenerate the summary and revalidate candidates after changes:
 
@@ -22,6 +22,7 @@ Regenerate the summary and revalidate candidates after changes:
 python scripts/catalog_report.py --output data/catalog_summary.json
 python scripts/validate_data.py
 python scripts/validate_reviewed_candidates.py
+python scripts/build_taste_profile.py
 ```
 
 ## What v1 does

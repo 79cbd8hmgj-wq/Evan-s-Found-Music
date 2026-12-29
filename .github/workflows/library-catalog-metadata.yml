@@ -22,8 +22,30 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Lookup public song metadata
-        run: python scripts/hydrate_library_catalog.py --print-transport
+      - name: Lookup or validate public song metadata
+        env:
+          EVENT_KIND: ${{ github.event_name }}
+        run: |
+          if [[ "$EVENT_KIND" == "pull_request" ]] && python - <<'PY_CHECK'
+          import hashlib, json
+          from pathlib import Path
+          data = Path("data")
+          try:
+              report = json.loads((data / "library_catalog_metadata_report.json").read_text())
+              valid = (
+                  hashlib.sha256((data / "library_export.csv").read_bytes()).hexdigest() == report["source_sha256"]
+                  and hashlib.sha256((data / "library_catalog_metadata.csv").read_bytes()).hexdigest() == report["metadata_sha256"]
+                  and report["resolved_exact_song_ids"] > 0
+              )
+          except (OSError, KeyError, ValueError):
+              valid = False
+          raise SystemExit(0 if valid else 1)
+          PY_CHECK
+          then
+            echo "Existing exact-ID metadata snapshot matches the source export; no network refresh needed."
+          else
+            python scripts/hydrate_library_catalog.py --print-transport
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:

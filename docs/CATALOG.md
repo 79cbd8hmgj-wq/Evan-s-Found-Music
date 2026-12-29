@@ -9,6 +9,9 @@ The dated complete Apple Music export is the current inventory source of truth. 
 | `data/library_export.csv` | Complete current snapshot: one row per song item with public catalog ID if available, ISRC, album, display credits, favorite-playlist flag and stable exclusion record ID. |
 | `data/library_export_artists.csv` | Listed artist names, without account-scoped IDs. |
 | `data/library_export_reconciliation.json` | Import provenance, historical-only IDs, candidate removals and initial matching methods. |
+| `data/library_catalog_metadata.csv` | Public exact-ID catalog metadata snapshot, with separate checksum/provenance report; no audio. |
+| `data/library_taste_features.csv` | Deterministic ISRC/item-group feature table representing every current export item; current playlist flags and prior annotations remain separate. |
+| `data/taste_profile.json` | Full-library preference comparisons, artist breadth, date/genre coverage and descriptive associations. |
 | `data/library.csv` | Current plus historical exclusion identity compatibility projection. Stable `record_id`, original recorded title/artist, year/genres/tags and optional additional identity alias. |
 | `data/library_audit.csv` | Metadata and taste comparison table, joined by `record_id`. Includes canonical display credits, version, year, genres, provisional musical characteristics, tempo/energy, preference and metadata source/status. |
 | `data/feedback.csv` | Effective explicit feedback, separate from ownership. A star/favorite or addition is positive evidence; a skip is a non-addition or skipped recommendation, not a proven dislike. |

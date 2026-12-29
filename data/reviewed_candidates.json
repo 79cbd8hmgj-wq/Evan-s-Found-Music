@@ -8,39 +8,10 @@
     "Exact catalog inLibrary=false is not proof every version is absent from the user's collection or playlists.",
     "Catalog edition dates are distinct from independently verified original recording dates.",
     "Fit and discovery labels are hypotheses, not measured acoustics or verified recognition. No audio retrieved or analyzed.",
-    "No new batch issued; research creates no exposure or feedback."
+    "No new batch issued; research creates no exposure or feedback.",
+    "Complete library export supersedes earlier exact catalog inLibrary flags; removed overlaps are preserved in the export reconciliation report."
   ],
   "tracks": [
-    {
-      "inventory_title": "The Love You Need (Featuring Rashad)",
-      "inventory_artist": "Mase",
-      "inventory_year": 2004,
-      "inventory_origin": "existing-candidate",
-      "catalog_id": "1515261691",
-      "catalog_title": "The Love You Need (feat. Rashad)",
-      "catalog_artist": "Mase",
-      "catalog_release_date": "2004-08-24",
-      "catalog_url": "https://music.apple.com/us/album/the-love-you-need-feat-rashad/1515261687?i=1515261691",
-      "isrc": "USBB40580596",
-      "album": "R&B Break-Up",
-      "duration_ms": 246307,
-      "catalog_genres": [
-        "Hip-Hop/Rap"
-      ],
-      "composer_credit": "J.Y. Park & Mason Betha",
-      "in_library_at_lookup": false,
-      "year_basis": "tracked inventory year; catalog edition date separately recorded",
-      "taste_lane": "polished-rap-rnb-crossover",
-      "discovery_lane_hypothesis": "familiar-artist",
-      "anchor_record_ids": [
-        34,
-        29
-      ],
-      "fit_hypothesis": "Rashad feature and Mase lead connect to two favorites; test the individual track.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
     {
       "inventory_title": "You Know That I Love You",
       "inventory_artist": "Donell Jones",
@@ -1475,5 +1446,6 @@
       "evidence_sources": [],
       "evidence_level": "catalog-identity-and-fit-hypothesis"
     }
-  ]
+  ],
+  "export_rescreen_date": "2026-12-29"
 }

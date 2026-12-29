@@ -4,6 +4,10 @@
 
 Select songs using track-level evidence and the entire taste profile, not broad genre or favorite-artist gates. This is a research snapshot, **not an issued batch or a prediction of listening outcomes**. The candidate eligibility window remains 1989–2016.
 
+## Complete-export follow-up
+
+This document describes the initial 756 → 707 candidate pass. The subsequent complete [library export](LIBRARY_EXPORT.md) superseded earlier catalog ownership flags: 34 additional inventory candidates, including one of the 44 researched entries, were removed from eligibility. The queue now has 43 unissued tracks and the broader inventory has 673. See the [export reconciliation report](../data/library_export_reconciliation.json) for the preserved records.
+
 ## Inventory reconciliation
 
 | Item | Count |

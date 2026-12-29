@@ -2,11 +2,14 @@
 
 ## Current data contract
 
-The source of truth is the tracked repository evidence, not a live Apple Music account export. Use the generated [catalog summary](../data/catalog_summary.json) when answering questions about the latest tracked collection.
+The dated complete Apple Music export is the current inventory source of truth. The compatibility library and audit tables retain current and historical exclusion identities; see [the export guide](LIBRARY_EXPORT.md). No live account sync is implied. Use the generated [catalog summary](../data/catalog_summary.json) when answering questions about the latest tracked collection.
 
 | File | Purpose |
 | --- | --- |
-| `data/library.csv` | Owned-track inventory, compatibility projection for recommendation exclusions. Stable `record_id`, original recorded title/artist, year/genres/tags and optional additional identity alias. |
+| `data/library_export.csv` | Complete current snapshot: one row per song item with public catalog ID if available, ISRC, album, display credits, favorite-playlist flag and stable exclusion record ID. |
+| `data/library_export_artists.csv` | Listed artist names, without account-scoped IDs. |
+| `data/library_export_reconciliation.json` | Import provenance, historical-only IDs, candidate removals and initial matching methods. |
+| `data/library.csv` | Current plus historical exclusion identity compatibility projection. Stable `record_id`, original recorded title/artist, year/genres/tags and optional additional identity alias. |
 | `data/library_audit.csv` | Metadata and taste comparison table, joined by `record_id`. Includes canonical display credits, version, year, genres, provisional musical characteristics, tempo/energy, preference and metadata source/status. |
 | `data/feedback.csv` | Effective explicit feedback, separate from ownership. A star/favorite or addition is positive evidence; a skip is a non-addition or skipped recommendation, not a proven dislike. |
 | `data/feedback_duplicate_archive.csv` | Exact repeated rows removed from effective feedback; original source line and all fields retained. Identical records lacked independent event IDs. |
@@ -30,6 +33,10 @@ Four confirmed outcomes in [the December 11 rediscovery batch](../data/batches/2
 ### Follow-up evidence pass
 
 The subsequent [candidate evidence pass](CANDIDATE_EVIDENCE.md) added two owned records: the user's explicitly favorited *I'm No Killa* (record 552, interpreted as a star) and exact catalog-owned *You Came Up* (record 553, ordinary ownership only). All sonic fields remain unknown. The current counts are in the generated summary; the taste profile remains a dated analysis of the preceding 551-record snapshot.
+
+## Complete export
+
+The subsequent full import maps 1,182 song items to 1,173 current exclusion identities, retains 43 historical-only identities without claiming they remain owned, and preserves all 346 effective feedback records. All original catalog rows are represented without account-scoped IDs. The 176 playlist favorites are a distinct current preference signal, not new recommendation feedback; use the export summary for current counts. The full export disqualified 34 more candidates, including one researched candidate with an alternate catalog ID for the same ISRC.
 
 ## Adding new evidence
 

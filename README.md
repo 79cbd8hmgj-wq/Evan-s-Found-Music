@@ -6,21 +6,23 @@ The repository contains multiple screenshot archives of the music library (`Musi
 
 ## Current data
 
-The current, reproducible inventory is [data/catalog_summary.json](data/catalog_summary.json). As reconciled on 2026-12-29:
+The complete Apple Music song export dated 2026-12-29 is now the authoritative current inventory. See [library export](data/library_export.csv), [source and count definitions](docs/LIBRARY_EXPORT.md), and the reproducible [catalog summary](data/catalog_summary.json).
 
-- **553 owned tracks** with stable record IDs, including 159 preferred (145 stars and 14 favorites), 76 added, and 318 ordinary owned tracks
-- **346 effective feedback records**, with seven exact repeats preserved in a separate archive
-- **484 tracked recommendation exposures** across 29 batches
-- **707 eligible inventory records**, including 44 researched, unissued candidates (see [candidate evidence](docs/CANDIDATE_EVIDENCE.md))
-- 42 original library screenshots, plus subsequent documented additions and outcomes
+- **1,182 current song items**, including **176 Favorite Songs playlist entries** (the other 1,006 are not presumed disliked).
+- **1,173 current exclusion identities**, with 43 historical-only identities retained for a total of 1,216. The source table preserves every catalog item and its separate ID/ISRC, including multiple versions.
+- **447 listed artist names** and 491 distinct song artist display credits; private artist/local-song IDs are omitted.
+- **346 historical feedback records** (including 145 stars and 14 special favorites) and 484 tracked recommendation exposures across 29 batches. Playlist membership is separate from historical feedback.
+- **673 eligible inventory records**, including 43 researched but unissued candidates after the full export cross-check.
 
-Use [the catalog guide](docs/CATALOG.md) for source definitions, maintenance, metadata coverage, and interpretation. For the recommendation-oriented taste analysis at its reconciliation snapshot, see [the reconciled taste profile](docs/taste-profile-2026-12-29.md). Regenerate the summary after catalog changes:
+The screenshot-era [taste profile](docs/taste-profile-2026-12-29.md) remains a dated analysis, not a complete characterization of the newly imported library. The catalog summary now separately compares current playlist favorites with other current items using the available prior annotations; the export itself does not supply years, genres or acoustic tags.
+
+Regenerate the summary and revalidate candidates after changes:
 
 ```bash
 python scripts/catalog_report.py --output data/catalog_summary.json
+python scripts/validate_data.py
+python scripts/validate_reviewed_candidates.py
 ```
-
-Visible Apple Music favorite stars are treated as strong positive taste evidence. Ordinary library membership is used primarily for deduplication and does not automatically receive the same weight.
 
 ## What v1 does
 

@@ -71,6 +71,106 @@ def compare_tokens(rows, field):
     return {"nonblank_group_sizes": totals, "tokens": output}
 
 
+
+def export_summary(data, audit, errors):
+    """Current snapshot counts; historical preferences remain separate."""
+    source = data / "library_export.csv"
+    if not source.exists():
+        return None
+    items = read_csv(source)
+    artist_rows = read_csv(data / "library_export_artists.csv")
+    reconciliation = json.loads((data / "library_export_reconciliation.json").read_text(encoding="utf-8"))
+    audit_by_id = {r["record_id"]: r for r in audit}
+    groups = defaultdict(list)
+    item_ids = set()
+    catalog_ids = set()
+    isrc_groups = defaultdict(list)
+    for item in items:
+        if item["export_item_id"] in item_ids:
+            errors.append(f"Duplicate export item ID: {item['export_item_id']}")
+        item_ids.add(item["export_item_id"])
+        if not item["title"] or not item["artist"]:
+            errors.append(f"Missing export title/artist: {item['export_item_id']}")
+        if item["record_id"] not in audit_by_id:
+            errors.append(f"Unknown export record ID: {item['record_id']}")
+        if item["favorite_playlist"] not in {"0", "1"}:
+            errors.append(f"Invalid playlist favorite flag: {item['export_item_id']}")
+        catalog_id = item["catalog_id"]
+        if catalog_id:
+            if not catalog_id.isdecimal() or catalog_id in catalog_ids:
+                errors.append(f"Duplicate or nonpublic-format catalog ID: {item['export_item_id']}")
+            catalog_ids.add(catalog_id)
+        if item["isrc"]:
+            isrc_groups[item["isrc"]].append(item)
+        groups[item["record_id"]].append(item)
+    for isrc, entries in isrc_groups.items():
+        if len({x["record_id"] for x in entries}) > 1:
+            errors.append(f"ISRC linked to multiple exclusion identities: {isrc}")
+    current = set(groups)
+    absent = set(audit_by_id) - current
+    favorites = sum(x["favorite_playlist"] == "1" for x in items)
+    if len(items) != reconciliation["song_rows"] or favorites != reconciliation["favorite_playlist_rows"]:
+        errors.append("Export item/favorite totals do not match provenance report")
+    if len(artist_rows) != reconciliation["artist_rows"]:
+        errors.append("Export artist-list count does not match provenance report")
+    if len(current) != reconciliation["current_exclusion_identities"]:
+        errors.append("Export exclusion count differs from reconciliation")
+    if sorted(map(int, absent)) != reconciliation["legacy_only_ids"]:
+        errors.append("Historical-only records differ from reconciliation")
+    # Preserve exact catalog item counts; compare musical annotations at the
+    # exclusion-identity level only where compatible ISRC evidence permits.
+    comparison = []
+    for rid, entries in groups.items():
+        if rid not in audit_by_id:
+            continue
+        a = dict(audit_by_id[rid])
+        a["preference"] = "star" if any(x["favorite_playlist"] == "1" for x in entries) else "owned"
+        if len({x["isrc"] for x in entries if x["isrc"]}) > 1:
+            for field in ("year", "genres", "tempo", "energy", "musical_characteristics"):
+                a[field] = ""
+        comparison.append(a)
+    credit_counts = defaultdict(Counter)
+    for item in items:
+        credit_counts[item["artist"]]["items"] += 1
+        credit_counts[item["artist"]]["favorite_items"] += item["favorite_playlist"] == "1"
+    ranked = sorted(
+        ({"artist": artist, "items": c["items"], "favorite_items": c["favorite_items"],
+          "favorite_rate": round(c["favorite_items"] / c["items"], 4)}
+         for artist, c in credit_counts.items()),
+        key=lambda row: (-row["items"], -row["favorite_items"], row["artist"]),
+    )
+    return {
+        "snapshot_date": reconciliation["snapshot_date"],
+        "current_library_items": len(items),
+        "favorite_playlist_items": favorites,
+        "nonfavorite_playlist_items": len(items) - favorites,
+        "listed_artist_names": len(artist_rows),
+        "distinct_display_song_credits": len(credit_counts),
+        "public_catalog_ids": len(catalog_ids),
+        "private_local_song_ids_omitted": len(items) - len(catalog_ids),
+        "items_with_isrc": sum(bool(x["isrc"]) for x in items),
+        "unique_nonblank_isrcs": len(isrc_groups),
+        "isrc_grouped_items_including_missing_as_separate": len(isrc_groups) + sum(not x["isrc"] for x in items),
+        "duplicate_isrc_groups": sum(len(v) > 1 for v in isrc_groups.values()),
+        "current_exclusion_identities": len(current),
+        "historical_only_exclusion_identities": len(absent),
+        "playlist_favorite_exclusion_identities": sum(a["preference"] == "star" for a in comparison),
+        "historical_and_current_exclusion_identities": len(audit),
+        "top_display_artist_credits": ranked[:40],
+        "top_favorite_playlist_artist_credits": sorted(ranked, key=lambda r: (-r["favorite_items"], -r["items"], r["artist"]))[:40],
+        "match_method_counts": counts(r["match_method"] for r in items),
+        "linked_annotation_coverage": coverage(comparison, ("year", "genres", "tempo", "energy", "musical_characteristics")),
+        "playlist_genre_comparison": compare_tokens(comparison, "genres"),
+        "playlist_descriptor_comparison": compare_tokens(comparison, "musical_characteristics"),
+        "limitations": [
+            "Favorite Songs playlist membership is separate from historical rating tiers; nonmembership is not dislike.",
+            "Catalog item count is exact for this export. ISRC-grouped count is not proof of unique songs where codes are absent or editions differ.",
+            "Source export includes no release dates, genres or audio features. Annotation comparisons use only existing linked metadata, with multi-ISRC groups excluded from transfer.",
+            "Historical-only records are retained for exclusions and feedback but not counted as current library items.",
+        ],
+    }
+
+
 def build_report(root=ROOT):
     data = root / "data"
     rows = {name: read_csv(data / name) for name in SOURCES}
@@ -164,18 +264,26 @@ def build_report(root=ROOT):
         era = str(int(r["year"]) // 5 * 5) if r["year"].isdecimal() else "unknown"
         era_groups[era][r["preference"]] += 1
 
+    current_export = export_summary(data, audit, errors)
+    source_names = SOURCES + (
+        ("library_export.csv", "library_export_artists.csv", "library_export_reconciliation.json")
+        if current_export is not None else ()
+    )
     return {
-        "schema_version": 1,
-        "source_sha256": {name: hashlib.sha256((data / name).read_bytes()).hexdigest() for name in SOURCES},
+        "schema_version": 2 if current_export is not None else 1,
+        "source_sha256": {name: hashlib.sha256((data / name).read_bytes()).hexdigest() for name in source_names},
         "counts": {
-            "owned_tracks": len(library), "audit_tracks": len(audit),
-            "distinct_display_artist_credits": len(artists), "preference": counts(r["preference"] for r in audit),
+            "owned_tracks": current_export["current_library_items"] if current_export is not None else len(library),
+            "exclusion_identities": len(library), "audit_tracks": len(audit),
+            "distinct_display_artist_credits": current_export["distinct_display_song_credits"] if current_export is not None else len(artists),
+            "exclusion_identity_display_credits": len(artists), "preference": counts(r["preference"] for r in audit),
             "feedback_rows": len(feedback), "feedback_outcomes": counts(r["feedback"] for r in feedback),
             "archived_exact_feedback_repeats": len(rows["feedback_duplicate_archive.csv"]),
             "served_rows": len(seen), "distinct_served_normalized_keys": len({key(r) for r in seen}),
             "served_batches": len({r["batch_id"] for r in seen}), "eligible_candidates": len(candidates),
             "historical_outcome_rows": len(rows["historical_rounds.csv"]),
         },
+        "current_export": current_export,
         "metadata_coverage": {
             "library": coverage(library, ("year", "genres", "tags")),
             "audit": coverage(audit, ("year", "genres", "tempo", "energy", "musical_characteristics",
@@ -192,7 +300,7 @@ def build_report(root=ROOT):
         "energy_comparison": compare_tokens(audit, "energy"),
         "validation_errors": errors,
         "limitations": [
-            "Owned records are repository evidence, not a live Apple Music account export.",
+            "The current export is a dated snapshot, not a live Apple Music account; historical and present exclusions coexist in the compatibility tables.",
             "Artist credit strings are display credits, not verified person-level artist identities.",
             "Genres can overlap; audit descriptors and some dates are provisional.",
             "Non-additions/skips do not establish dislike; ordinary ownership is a comparison group, not a negative rating.",

@@ -31,6 +31,9 @@ def main():
     audit_ids = {int(r["record_id"]) for r in read_csv("library_audit.csv")}
     quarantine = {(r["requested_title"], r["requested_artist"])
                   for r in read_csv("candidate_quarantine.csv")}
+    export_rows = read_csv("library_export.csv") if (DATA / "library_export.csv").is_file() else []
+    export_ids = {r["catalog_id"] for r in export_rows if r["catalog_id"]}
+    export_isrcs = {r["isrc"] for r in export_rows if r["isrc"]}
     checked_ids, checked_isrcs, checked_keys = set(), set(), set()
     errors = []
 
@@ -50,6 +53,8 @@ def main():
             errors.append(f"Research row directly matches a quarantine request: {label}")
         if not 1989 <= key[2] <= 2016:
             errors.append(f"Research row outside eligibility window: {label}")
+        if row["catalog_id"] in export_ids or row["isrc"] in export_isrcs:
+            errors.append(f"Research row overlaps complete export ID/ISRC: {label}")
         if row["in_library_at_lookup"] is not False:
             errors.append(f"Research row was owned or its ownership was unknown at lookup: {label}")
         if not row["catalog_id"] or row["catalog_id"] in checked_ids:

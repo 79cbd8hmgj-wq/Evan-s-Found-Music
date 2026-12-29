@@ -21,6 +21,7 @@ class Track:
     year: int | None = None
     genres: tuple[str, ...] = ()
     tags: tuple[str, ...] = ()
+    identity_aliases: tuple[tuple[str, str], ...] = ()
 
     @property
     def key(self) -> str:
@@ -31,6 +32,10 @@ class Track:
         title = normalize_title(self.title)
         aliases = {f"{artist}::{title}" for artist in artist_aliases(self.artist)}
         aliases.add(self.key)
+        for alias_title, alias_artist in self.identity_aliases:
+            normalized_title = normalize_title(alias_title)
+            aliases.update(f"{artist}::{normalized_title}" for artist in artist_aliases(alias_artist))
+            aliases.add(normalize_key(alias_artist, alias_title))
         return frozenset(aliases)
 
     @property

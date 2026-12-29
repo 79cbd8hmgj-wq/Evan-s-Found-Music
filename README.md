@@ -11,8 +11,8 @@ The complete Apple Music song export dated 2026-12-29 is now the authoritative c
 - **1,182 current song items**, including **176 Favorite Songs playlist entries** (the other 1,006 are not presumed disliked).
 - **1,173 current exclusion identities**, with 43 historical-only identities retained for a total of 1,216. The source table preserves every catalog item and its separate ID/ISRC, including multiple versions.
 - **447 listed artist names** and 491 distinct song artist display credits; private artist/local-song IDs are omitted.
-- **346 historical feedback records** (including 145 stars and 14 special favorites) and 484 tracked recommendation exposures across 29 batches. Playlist membership is separate from historical feedback.
-- **673 eligible inventory records**, including 43 researched but unissued candidates after the full export cross-check.
+- **346 historical feedback records** (including 145 stars and 14 special favorites) and 504 tracked recommendation exposures across 30 batches. Playlist membership is separate from historical feedback.
+- **653 eligible inventory records**, including 23 researched but unissued candidates after the first [fast-track round](data/batches/2026-12-29-fast-track-1.json).
 
 The screenshot-era [taste profile](docs/taste-profile-2026-12-29.md) remains a dated analysis, not a complete characterization of the newly imported library. The catalog summary now separately compares current playlist favorites with other current items using the available prior annotations; the export itself does not supply years, genres or acoustic tags.
 

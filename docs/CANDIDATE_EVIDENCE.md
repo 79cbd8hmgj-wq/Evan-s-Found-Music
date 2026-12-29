@@ -6,7 +6,7 @@ Select songs using track-level evidence and the entire taste profile, not broad 
 
 ## Complete-export follow-up
 
-This document describes the initial 756 → 707 candidate pass. The subsequent complete [library export](LIBRARY_EXPORT.md) superseded earlier catalog ownership flags: 34 additional inventory candidates, including one of the 44 researched entries, were removed from eligibility. The queue now has 43 unissued tracks and the broader inventory has 673. See the [export reconciliation report](../data/library_export_reconciliation.json) for the preserved records.
+This document describes the initial 756 → 707 candidate pass. The subsequent complete [library export](LIBRARY_EXPORT.md) superseded earlier catalog ownership flags: 34 additional inventory candidates, including one of the 44 researched entries, were removed from eligibility. At that point the queue had 43 unissued tracks and the broader inventory had 673. The subsequent [first fast-track round](../data/batches/2026-12-29-fast-track-1.json) issued 20 of those tracks, leaving 23 researched and 653 inventory records. See the [export reconciliation report](../data/library_export_reconciliation.json) for the preserved records.
 
 ## Inventory reconciliation
 

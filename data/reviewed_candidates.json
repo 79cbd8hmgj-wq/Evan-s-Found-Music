@@ -13,99 +13,6 @@
   ],
   "tracks": [
     {
-      "inventory_title": "You Know That I Love You",
-      "inventory_artist": "Donell Jones",
-      "inventory_year": 2002,
-      "inventory_origin": "existing-candidate",
-      "catalog_id": "286588613",
-      "catalog_title": "You Know That I Love You",
-      "catalog_artist": "Donell Jones",
-      "catalog_release_date": "2002-04-09",
-      "catalog_url": "https://music.apple.com/us/album/you-know-that-i-love-you/286588608?i=286588613",
-      "isrc": "USAR10200071",
-      "album": "Life Goes On",
-      "duration_ms": 260067,
-      "catalog_genres": [
-        "R&B/Soul",
-        "Rock",
-        "Contemporary R&B"
-      ],
-      "composer_credit": "Jamie Hawkins, Chris Absolam & Richard Smith",
-      "in_library_at_lookup": false,
-      "year_basis": "tracked inventory year; catalog edition date separately recorded",
-      "taste_lane": "smooth-rnb",
-      "discovery_lane_hypothesis": "familiar-artist",
-      "anchor_record_ids": [
-        57
-      ],
-      "fit_hypothesis": "Same artist as a favorite; test the distinct 2002 recording.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
-      "inventory_title": "Good Lovin' (feat. Fabolous & Ryan Leslie)",
-      "inventory_artist": "Slim",
-      "inventory_year": 2008,
-      "inventory_origin": "existing-candidate",
-      "catalog_id": "295694569",
-      "catalog_title": "Good Lovin' (feat. Fabolous & Ryan Leslie)",
-      "catalog_artist": "Slim",
-      "catalog_release_date": "2008-11-18",
-      "catalog_url": "https://music.apple.com/us/album/good-lovin-feat-fabolous-ryan-leslie/295694556?i=295694569",
-      "isrc": "USEA20801175",
-      "album": "Love's Crazy",
-      "duration_ms": 261320,
-      "catalog_genres": [
-        "R&B/Soul",
-        "Contemporary R&B"
-      ],
-      "composer_credit": "Ryan Leslie",
-      "in_library_at_lookup": false,
-      "year_basis": "tracked inventory year; catalog edition date separately recorded",
-      "taste_lane": "polished-rap-rnb-crossover",
-      "discovery_lane_hypothesis": "collaboration",
-      "anchor_record_ids": [
-        25
-      ],
-      "fit_hypothesis": "Fabolous and Ryan Leslie are credited alongside Slim; test the guest-rap crossover.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
-      "inventory_title": "You (feat. Snoop Dogg & Q-TIp)",
-      "inventory_artist": "Lucy Pearl",
-      "inventory_year": 2000,
-      "inventory_origin": "existing-candidate",
-      "catalog_id": "324204919",
-      "catalog_title": "You (feat. Snoop Dogg & Q-TIp)",
-      "catalog_artist": "Lucy Pearl",
-      "catalog_release_date": "2000-05-23",
-      "catalog_url": "https://music.apple.com/us/album/you-feat-snoop-dogg-q-tip/324204773?i=324204919",
-      "isrc": "CAU110013895",
-      "album": "Lucy Pearl",
-      "duration_ms": 266153,
-      "catalog_genres": [
-        "R&B/Soul",
-        "Contemporary R&B",
-        "Electronic",
-        "Dance"
-      ],
-      "composer_credit": "",
-      "in_library_at_lookup": false,
-      "year_basis": "tracked inventory year; catalog edition date separately recorded",
-      "taste_lane": "smooth-rnb",
-      "discovery_lane_hypothesis": "collaboration",
-      "anchor_record_ids": [
-        159
-      ],
-      "fit_hypothesis": "Snoop Dogg and Q-Tip features provide a concrete R&B/rap collaboration lead.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
       "inventory_title": "I Can Love You (feat. Lil' Kim)",
       "inventory_artist": "Mary J. Blige",
       "inventory_year": 1997,
@@ -136,38 +43,6 @@
       "evidence_level": "catalog-identity-and-fit-hypothesis"
     },
     {
-      "inventory_title": "Girls All Pause (feat. Nate Dogg & Roscoe)",
-      "inventory_artist": "Kurupt",
-      "inventory_year": 1999,
-      "inventory_origin": "existing-candidate",
-      "catalog_id": "573209311",
-      "catalog_title": "Girls All Pause (feat. Nate Dogg & Roscoe) [2012 Remaster]",
-      "catalog_artist": "Kurupt",
-      "catalog_release_date": "1999-11-02",
-      "catalog_url": "https://music.apple.com/us/album/girls-all-pause-feat-nate-dogg-roscoe-2012-remaster/573209134?i=573209311",
-      "isrc": "USGZ21243205",
-      "album": "Tha Streetz Iz a Mutha (2012 Remaster)",
-      "duration_ms": 208000,
-      "catalog_genres": [
-        "Hip-Hop/Rap",
-        "Gangsta Rap",
-        "Hardcore Rap",
-        "West Coast Rap"
-      ],
-      "composer_credit": "",
-      "in_library_at_lookup": false,
-      "year_basis": "tracked inventory year; catalog edition date separately recorded",
-      "taste_lane": "harder-lyrical-rap",
-      "discovery_lane_hypothesis": "collaboration",
-      "anchor_record_ids": [
-        398
-      ],
-      "fit_hypothesis": "Nate Dogg and Roscoe features connect to a starred Nate Dogg track.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
       "inventory_title": "Come and Get With Me (feat. Snoop Dogg)",
       "inventory_artist": "Keith Sweat",
       "inventory_year": 1998,
@@ -193,36 +68,6 @@
         57
       ],
       "fit_hypothesis": "Snoop Dogg feature connects the R&B lead to a starred rap credit.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
-      "inventory_title": "A Girl Like You (feat. Treach)",
-      "inventory_artist": "Aaliyah",
-      "inventory_year": 1996,
-      "inventory_origin": "existing-candidate",
-      "catalog_id": "1769721514",
-      "catalog_title": "A Girl Like You (feat. Treach)",
-      "catalog_artist": "Aaliyah",
-      "catalog_release_date": "1996-07-15",
-      "catalog_url": "https://music.apple.com/us/album/a-girl-like-you-feat-treach/1769721510?i=1769721514",
-      "isrc": "USUYG1353138",
-      "album": "One In A Million",
-      "duration_ms": 262707,
-      "catalog_genres": [
-        "R&B/Soul"
-      ],
-      "composer_credit": "Darren Lighty, Keir Lamont Gist & Renee Neufville",
-      "in_library_at_lookup": false,
-      "year_basis": "tracked inventory year; catalog edition date separately recorded",
-      "taste_lane": "polished-rap-rnb-crossover",
-      "discovery_lane_hypothesis": "collaboration",
-      "anchor_record_ids": [
-        171,
-        18
-      ],
-      "fit_hypothesis": "Treach feature suggests another 1990s R&B/rap pairing to test.",
       "sound_descriptors": [],
       "evidence_sources": [],
       "evidence_level": "catalog-identity-and-fit-hypothesis"
@@ -283,35 +128,6 @@
         144
       ],
       "fit_hypothesis": "Janet Jackson and Nelly share the lead credit; test pop/R&B-rap crossover.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
-      "inventory_title": "Gone Be Fine (feat. OutKast)",
-      "inventory_artist": "Monica",
-      "inventory_year": 1998,
-      "inventory_origin": "existing-candidate",
-      "catalog_id": "258595728",
-      "catalog_title": "Gone Be Fine (feat. OutKast)",
-      "catalog_artist": "Monica",
-      "catalog_release_date": "1998-07-14",
-      "catalog_url": "https://music.apple.com/us/album/gone-be-fine-feat-outkast/258594730?i=258595728",
-      "isrc": "USAR19800078",
-      "album": "The Boy Is Mine",
-      "duration_ms": 257133,
-      "catalog_genres": [
-        "R&B/Soul"
-      ],
-      "composer_credit": "Dallas Austin",
-      "in_library_at_lookup": false,
-      "year_basis": "tracked inventory year; catalog edition date separately recorded",
-      "taste_lane": "polished-rap-rnb-crossover",
-      "discovery_lane_hypothesis": "collaboration",
-      "anchor_record_ids": [
-        141
-      ],
-      "fit_hypothesis": "OutKast feature directly connects to a starred artist.",
       "sound_descriptors": [],
       "evidence_sources": [],
       "evidence_level": "catalog-identity-and-fit-hypothesis"
@@ -378,35 +194,6 @@
       "evidence_level": "catalog-identity-and-fit-hypothesis"
     },
     {
-      "inventory_title": "Come Here (feat. Miguel)",
-      "inventory_artist": "Talib Kweli",
-      "inventory_year": 2013,
-      "inventory_origin": "existing-candidate",
-      "catalog_id": "1021686510",
-      "catalog_title": "Come Here (feat. Miguel)",
-      "catalog_artist": "Talib Kweli",
-      "catalog_release_date": "2013-04-23",
-      "catalog_url": "https://music.apple.com/us/album/come-here-feat-miguel/1021686486?i=1021686510",
-      "isrc": "QMJE31300006",
-      "album": "Prisoner of Conscious",
-      "duration_ms": 267921,
-      "catalog_genres": [
-        "Hip-Hop/Rap"
-      ],
-      "composer_credit": "Talib Kweli, Sean C., Levar Coppin & Miguel",
-      "in_library_at_lookup": false,
-      "year_basis": "tracked inventory year; catalog edition date separately recorded",
-      "taste_lane": "atmospheric-reflective-crossover",
-      "discovery_lane_hypothesis": "collaboration",
-      "anchor_record_ids": [
-        464
-      ],
-      "fit_hypothesis": "Miguel is featured on both the candidate and the Wale anchor.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
       "inventory_title": "Drivin' Me Wild (feat. Lily Allen)",
       "inventory_artist": "Common",
       "inventory_year": 2007,
@@ -437,55 +224,6 @@
       "evidence_level": "catalog-identity-and-fit-hypothesis"
     },
     {
-      "inventory_title": "Stylo (feat. Mos Def and Bobby Womack)",
-      "inventory_artist": "Gorillaz",
-      "inventory_year": 2010,
-      "inventory_origin": "existing-candidate",
-      "catalog_id": "850569467",
-      "catalog_title": "Stylo (feat. Mos Def and Bobby Womack)",
-      "catalog_artist": "Gorillaz",
-      "catalog_release_date": "2010-01-26",
-      "catalog_url": "https://music.apple.com/us/album/stylo-feat-mos-def-and-bobby-womack/850569437?i=850569467",
-      "isrc": "GBAYE1400436",
-      "album": "Plastic Beach",
-      "duration_ms": 270520,
-      "catalog_genres": [
-        "Alternative",
-        "Hip-Hop/Rap",
-        "Alternative Rap",
-        "Rock",
-        "Adult Alternative",
-        "Underground Rap",
-        "Rap",
-        "Pop"
-      ],
-      "composer_credit": "Damon Albarn & Mos Def",
-      "in_library_at_lookup": false,
-      "year_basis": "tracked inventory year; catalog edition date separately recorded",
-      "taste_lane": "alternative-pop-crossover",
-      "discovery_lane_hypothesis": "familiar-artist",
-      "anchor_record_ids": [
-        33
-      ],
-      "fit_hypothesis": "Same lead group as a star; credited Mos Def and Bobby Womack offer a different vocal combination.",
-      "sound_descriptors": [
-        "bass-heavy",
-        "electronic",
-        "vocal-interplay"
-      ],
-      "evidence_sources": [
-        {
-          "url": "https://pitchfork.com/reviews/tracks/11734-stylo/",
-          "claim": "Review discusses bass-driven electronic production and Mos Def/Bobby Womack performances."
-        },
-        {
-          "url": "https://www.thefader.com/2010/01/20/stream-gorillaz-f-bobby-womack-mos-def-stylo",
-          "claim": "Review describes midtempo bass and Womack chorus."
-        }
-      ],
-      "evidence_level": "catalog-plus-text-sound-source"
-    },
-    {
       "inventory_title": "Do You Like the Way (feat. Lauryn Hill & Cee-Lo)",
       "inventory_artist": "Santana",
       "inventory_year": 1999,
@@ -511,35 +249,6 @@
         33
       ],
       "fit_hypothesis": "Lauryn Hill and Cee-Lo credits provide a genre-crossing collaboration lead.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
-      "inventory_title": "Damn (Should've Treated U Right)",
-      "inventory_artist": "So Plush & Ja Rule",
-      "inventory_year": 1999,
-      "inventory_origin": "existing-candidate",
-      "catalog_id": "186324969",
-      "catalog_title": "Damn (Should've Treated U Right)",
-      "catalog_artist": "So Plush & Ja Rule",
-      "catalog_release_date": "1999-08-01",
-      "catalog_url": "https://music.apple.com/us/album/damn-shouldve-treated-u-right/186324428?i=186324969",
-      "isrc": "USSM19905847",
-      "album": "Blue Streak (The Album)",
-      "duration_ms": 286333,
-      "catalog_genres": [
-        "Soundtrack"
-      ],
-      "composer_credit": "Rodney Jerkins",
-      "in_library_at_lookup": false,
-      "year_basis": "tracked inventory year; catalog edition date separately recorded",
-      "taste_lane": "polished-rap-rnb-crossover",
-      "discovery_lane_hypothesis": "collaboration",
-      "anchor_record_ids": [
-        50
-      ],
-      "fit_hypothesis": "Ja Rule shares lead credit, connecting to an added Ja Rule/Lloyd crossover.",
       "sound_descriptors": [],
       "evidence_sources": [],
       "evidence_level": "catalog-identity-and-fit-hypothesis"
@@ -638,185 +347,6 @@
       "evidence_level": "catalog-identity-and-fit-hypothesis"
     },
     {
-      "inventory_title": "Chillin (feat. Lady GaGa) [Bonus Track]",
-      "inventory_artist": "Wale",
-      "inventory_year": 2009,
-      "inventory_origin": "new-research",
-      "catalog_id": "1443221555",
-      "catalog_title": "Chillin (feat. Lady GaGa) [Bonus Track]",
-      "catalog_artist": "Wale",
-      "catalog_release_date": "2009-04-14",
-      "catalog_url": "https://music.apple.com/us/album/chillin-feat-lady-gaga-bonus-track/1443221533?i=1443221555",
-      "isrc": "USUM70960487",
-      "album": "Attention Deficit (Bonus Track Version)",
-      "duration_ms": 204533,
-      "catalog_genres": [
-        "Hip-Hop/Rap",
-        "Rap",
-        "Underground Rap",
-        "Hardcore Rap"
-      ],
-      "composer_credit": "Andre Lyon, Marcello Valenzano, Makeba Riddick, Stefani Germanotta & Olubowale Akintimehin",
-      "in_library_at_lookup": false,
-      "year_basis": "catalog edition date; original recording year not independently confirmed",
-      "taste_lane": "rhythmic-pop-dancehall",
-      "discovery_lane_hypothesis": "familiar-artist",
-      "anchor_record_ids": [
-        464,
-        144
-      ],
-      "fit_hypothesis": "Wale and Lady Gaga pairing plus documented hook gives a rap/pop crossover lead.",
-      "sound_descriptors": [
-        "bouncy-hook",
-        "club-oriented"
-      ],
-      "evidence_sources": [
-        {
-          "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2009/BB-2009-07-25.pdf#page=47",
-          "claim": "Contemporary review describes a bouncy hook and club-oriented treatment."
-        }
-      ],
-      "evidence_level": "catalog-plus-text-sound-source"
-    },
-    {
-      "inventory_title": "No Better Love (feat. Rell)",
-      "inventory_artist": "Young Gunz",
-      "inventory_year": 2004,
-      "inventory_origin": "new-research",
-      "catalog_id": "1422901631",
-      "catalog_title": "No Better Love (feat. Rell)",
-      "catalog_artist": "Young Gunz",
-      "catalog_release_date": "2004-01-01",
-      "catalog_url": "https://music.apple.com/us/album/no-better-love-feat-rell/1422901254?i=1422901631",
-      "isrc": "USDJ20301515",
-      "album": "Tough Luv",
-      "duration_ms": 235907,
-      "catalog_genres": [
-        "Hip-Hop/Rap"
-      ],
-      "composer_credit": "Chris Ries, Haneef Muhammad, Chad Hamilton, Ryan Presson, Luther Vandross, Nat Adderley & Gerrell Gaddis",
-      "in_library_at_lookup": false,
-      "year_basis": "catalog edition date; original recording year not independently confirmed",
-      "taste_lane": "polished-rap-rnb-crossover",
-      "discovery_lane_hypothesis": "recognition-unknown",
-      "anchor_record_ids": [
-        34,
-        18
-      ],
-      "fit_hypothesis": "Rell feature and documented Luther Vandross sample/hook support a crossover test.",
-      "sound_descriptors": [
-        "sample-driven",
-        "melodic-hook"
-      ],
-      "evidence_sources": [
-        {
-          "url": "https://www.hotnewhiphop.com/768758-best-luther-vandross-samples-in-hip-hop",
-          "claim": "Identifies a Luther Vandross sample and discusses the upbeat hook."
-        }
-      ],
-      "evidence_level": "catalog-plus-text-sound-source"
-    },
-    {
-      "inventory_title": "Hit the Freeway (feat. Loon) [Radio Version with Rap]",
-      "inventory_artist": "Toni Braxton",
-      "inventory_year": 2002,
-      "inventory_origin": "new-research",
-      "catalog_id": "1523109652",
-      "catalog_title": "Hit the Freeway (feat. Loon) [Radio Version with Rap]",
-      "catalog_artist": "Toni Braxton",
-      "catalog_release_date": "2002-10-15",
-      "catalog_url": "https://music.apple.com/us/album/hit-the-freeway-feat-loon-radio-version-with-rap/1523109441?i=1523109652",
-      "isrc": "USAR10201058",
-      "album": "You're Makin' Me High: The Best of Toni Braxton",
-      "duration_ms": 228560,
-      "catalog_genres": [
-        "R&B/Soul"
-      ],
-      "composer_credit": "Pharrell Williams & Chauncey Hawkins",
-      "in_library_at_lookup": false,
-      "year_basis": "catalog edition date; original recording year not independently confirmed",
-      "taste_lane": "polished-rap-rnb-crossover",
-      "discovery_lane_hypothesis": "collaboration",
-      "anchor_record_ids": [
-        34,
-        18
-      ],
-      "fit_hypothesis": "Loon is featured on this specific Toni Braxton radio version; test the singer/rapper pairing.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
-      "inventory_title": "Can We (feat. Missy Elliott)",
-      "inventory_artist": "SWV",
-      "inventory_year": 1997,
-      "inventory_origin": "new-research",
-      "catalog_id": "253641165",
-      "catalog_title": "Can We (feat. Missy Elliott)",
-      "catalog_artist": "SWV",
-      "catalog_release_date": "1997-02-11",
-      "catalog_url": "https://music.apple.com/us/album/can-we-feat-missy-elliott/253640878?i=253641165",
-      "isrc": "USRC10202261",
-      "album": "Release Some Tension",
-      "duration_ms": 290627,
-      "catalog_genres": [
-        "R&B/Soul",
-        "Contemporary R&B",
-        "Dance",
-        "Hip-Hop/Rap",
-        "Hip-Hop",
-        "House"
-      ],
-      "composer_credit": "Missy Elliott & Timothy Mosley",
-      "in_library_at_lookup": false,
-      "year_basis": "catalog edition date; original recording year not independently confirmed",
-      "taste_lane": "polished-rap-rnb-crossover",
-      "discovery_lane_hypothesis": "collaboration",
-      "anchor_record_ids": [
-        200
-      ],
-      "fit_hypothesis": "Missy Elliott guest and Timbaland production credit link to a starred Timbaland track.",
-      "sound_descriptors": [],
-      "evidence_sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Can_We",
-          "claim": "Documents Missy Elliott's guest performance and Timbaland production."
-        }
-      ],
-      "evidence_level": "catalog-plus-credit-source"
-    },
-    {
-      "inventory_title": "No One Else (feat. Da Brat)",
-      "inventory_artist": "Total",
-      "inventory_year": 1995,
-      "inventory_origin": "new-research",
-      "catalog_id": "578516384",
-      "catalog_title": "No One Else (feat. Da Brat)",
-      "catalog_artist": "Total",
-      "catalog_release_date": "1995-11-27",
-      "catalog_url": "https://music.apple.com/us/album/no-one-else-feat-da-brat/578516369?i=578516384",
-      "isrc": "USBB40581128",
-      "album": "Total",
-      "duration_ms": 260467,
-      "catalog_genres": [
-        "Hip-Hop/Rap",
-        "Rap",
-        "R&B/Soul"
-      ],
-      "composer_credit": "Da Brat, Jean Claude Oliver, Sean Combs & Terri Robinson",
-      "in_library_at_lookup": false,
-      "year_basis": "catalog edition date; original recording year not independently confirmed",
-      "taste_lane": "polished-rap-rnb-crossover",
-      "discovery_lane_hypothesis": "collaboration",
-      "anchor_record_ids": [
-        34
-      ],
-      "fit_hypothesis": "Total appears on the Mase favorite; Da Brat guest credit provides a separate crossover route.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
       "inventory_title": "I Like the Way (The Kissing Game)",
       "inventory_artist": "Hi-Five",
       "inventory_year": 1990,
@@ -841,38 +371,6 @@
         57
       ],
       "fit_hypothesis": "Early-1990s R&B group track, an era alternative to the later R&B anchor; sonic fit unverified.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
-      "inventory_title": "Anywhere",
-      "inventory_artist": "112",
-      "inventory_year": 1998,
-      "inventory_origin": "new-research",
-      "catalog_id": "79039104",
-      "catalog_title": "Anywhere",
-      "catalog_artist": "112",
-      "catalog_release_date": "1998-11-01",
-      "catalog_url": "https://music.apple.com/us/album/anywhere/79039136?i=79039104",
-      "isrc": "USBB40580300",
-      "album": "Room 112",
-      "duration_ms": 244416,
-      "catalog_genres": [
-        "R&B/Soul",
-        "Hip-Hop/Rap",
-        "Hip-Hop"
-      ],
-      "composer_credit": "Daron Jones, lamont maxwell, Lil' Zane, Michael Keith, Quinnes Parker & Slim",
-      "in_library_at_lookup": false,
-      "year_basis": "catalog edition date; original recording year not independently confirmed",
-      "taste_lane": "smooth-rnb",
-      "discovery_lane_hypothesis": "recognition-unknown",
-      "anchor_record_ids": [
-        387,
-        57
-      ],
-      "fit_hypothesis": "112 album recording, a smooth-R&B lane hypothesis; catalog genre does not prove sonic similarity.",
       "sound_descriptors": [],
       "evidence_sources": [],
       "evidence_level": "catalog-identity-and-fit-hypothesis"
@@ -908,49 +406,6 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
-      "inventory_title": "Girls Dem Sugar",
-      "inventory_artist": "Beenie Man",
-      "inventory_year": 2000,
-      "inventory_origin": "new-research",
-      "catalog_id": "723518425",
-      "catalog_title": "Girls Dem Sugar",
-      "catalog_artist": "Beenie Man",
-      "catalog_release_date": "2000-01-01",
-      "catalog_url": "https://music.apple.com/us/album/girls-dem-sugar/723518371?i=723518425",
-      "isrc": "USVI20000026",
-      "album": "Art and Life",
-      "duration_ms": 257893,
-      "catalog_genres": [
-        "Reggae",
-        "Modern Dancehall"
-      ],
-      "composer_credit": "Pharrell Williams, Chad Hugo & Anthony Moses Davis",
-      "in_library_at_lookup": false,
-      "year_basis": "catalog edition date; original recording year not independently confirmed",
-      "taste_lane": "rhythmic-pop-dancehall",
-      "discovery_lane_hypothesis": "recognition-unknown",
-      "anchor_record_ids": [
-        75,
-        144
-      ],
-      "fit_hypothesis": "Mya vocals and documented dancehall/R&B rhythmic treatment support a rhythmic crossover test.",
-      "sound_descriptors": [
-        "syncopated-rhythm",
-        "rnb-dancehall-crossover"
-      ],
-      "evidence_sources": [
-        {
-          "url": "https://www.allmusic.com/song/girls-dem-sugar-t3725548",
-          "claim": "Review describes syncopated dancehall rhythm and Mya's vocals."
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Girls_Dem_Sugar",
-          "claim": "Documents Mya's feature and 2000 release."
-        }
-      ],
-      "evidence_level": "catalog-plus-text-sound-source"
     },
     {
       "inventory_title": "Make It Clap (feat. Sean Paul & Spliff Star) [Remix]",
@@ -1092,92 +547,6 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
-      "inventory_title": "Magic",
-      "inventory_artist": "Robin Thicke",
-      "inventory_year": 2008,
-      "inventory_origin": "new-research",
-      "catalog_id": "1443314340",
-      "catalog_title": "Magic",
-      "catalog_artist": "Robin Thicke",
-      "catalog_release_date": "2008-09-30",
-      "catalog_url": "https://music.apple.com/us/album/magic/1443314198?i=1443314340",
-      "isrc": "USUM70811954",
-      "album": "Something Else (Deluxe Edition)",
-      "duration_ms": 233227,
-      "catalog_genres": [
-        "R&B/Soul",
-        "Soul",
-        "Pop",
-        "Adult Contemporary",
-        "Neo-Soul",
-        "Rock",
-        "Contemporary R&B"
-      ],
-      "composer_credit": "Robin Thicke, James Gass & Max",
-      "in_library_at_lookup": false,
-      "year_basis": "catalog edition date; original recording year not independently confirmed",
-      "taste_lane": "smooth-rnb",
-      "discovery_lane_hypothesis": "recognition-unknown",
-      "anchor_record_ids": [
-        57,
-        141
-      ],
-      "fit_hypothesis": "Documented brass, strings, percussion and smooth vocals offer another groove-oriented R&B lead.",
-      "sound_descriptors": [
-        "strings",
-        "percussion",
-        "horns",
-        "smooth-vocals"
-      ],
-      "evidence_sources": [
-        {
-          "url": "https://soulbounce.com/2008/05/robin_thickes_new_single_is_pure_magic/",
-          "claim": "Contemporary review describes strings, percussion, horns and smooth vocals."
-        }
-      ],
-      "evidence_level": "catalog-plus-text-sound-source"
-    },
-    {
-      "inventory_title": "The Worst",
-      "inventory_artist": "Jhené Aiko",
-      "inventory_year": 2013,
-      "inventory_origin": "new-research",
-      "catalog_id": "1443200606",
-      "catalog_title": "The Worst",
-      "catalog_artist": "Jhené Aiko",
-      "catalog_release_date": "2013-11-12",
-      "catalog_url": "https://music.apple.com/us/album/the-worst/1443200234?i=1443200606",
-      "isrc": "USUM71312791",
-      "album": "Sail Out - EP",
-      "duration_ms": 255463,
-      "catalog_genres": [
-        "R&B/Soul",
-        "Contemporary R&B",
-        "Rock"
-      ],
-      "composer_credit": "Jhené Aiko, Charles Hugo, Maclean Robinson, BRIAN KEITH WARFIELD, Pharrell Williams & Shawn Carter",
-      "in_library_at_lookup": false,
-      "year_basis": "catalog edition date; original recording year not independently confirmed",
-      "taste_lane": "atmospheric-reflective-crossover",
-      "discovery_lane_hypothesis": "recognition-unknown",
-      "anchor_record_ids": [
-        467,
-        224
-      ],
-      "fit_hypothesis": "Documented piano-led reflective track tests the later emotional R&B lane.",
-      "sound_descriptors": [
-        "piano-led",
-        "reflective"
-      ],
-      "evidence_sources": [
-        {
-          "url": "https://lamag.com/music/jhene-aiko-sail-out-interview/",
-          "claim": "Interview discusses the piano intro and reflective breakup subject."
-        }
-      ],
-      "evidence_level": "catalog-plus-text-sound-source"
     },
     {
       "inventory_title": "So Good",
@@ -1347,73 +716,6 @@
       "evidence_level": "catalog-identity-and-fit-hypothesis"
     },
     {
-      "inventory_title": "Breakadawn",
-      "inventory_artist": "De La Soul",
-      "inventory_year": 1993,
-      "inventory_origin": "new-research",
-      "catalog_id": "1664590462",
-      "catalog_title": "Breakadawn",
-      "catalog_artist": "De La Soul",
-      "catalog_release_date": "1993-09-21",
-      "catalog_url": "https://music.apple.com/us/album/breakadawn/1664590204?i=1664590462",
-      "isrc": "QMMEH2200184",
-      "album": "Buhloone Mindstate",
-      "duration_ms": 255008,
-      "catalog_genres": [
-        "Hip-Hop/Rap",
-        "Alternative Rap"
-      ],
-      "composer_credit": "Kelvin Mercer, David Jolicoeur, Vincent Mason, Paul Huston, Rose Ella Jones, William Robinson, Susaye Greene, Stevie Wonder, Duke Ellington, Billy Strayhorn & John Latouche",
-      "in_library_at_lookup": false,
-      "year_basis": "catalog edition date; original recording year not independently confirmed",
-      "taste_lane": "soulful-sample-funk-rap",
-      "discovery_lane_hypothesis": "collaboration",
-      "anchor_record_ids": [
-        33,
-        3
-      ],
-      "fit_hypothesis": "De La Soul is credited on the Gorillaz anchor; museum-documented soul samples provide another route.",
-      "sound_descriptors": [
-        "sample-driven"
-      ],
-      "evidence_sources": [
-        {
-          "url": "https://mopop.emuseum.com/objects/107808/breakadawn--en-focus",
-          "claim": "Museum object record documents Smokey Robinson and Michael Jackson samples."
-        }
-      ],
-      "evidence_level": "catalog-plus-text-sound-source"
-    },
-    {
-      "inventory_title": "The Come Up",
-      "inventory_artist": "AZ",
-      "inventory_year": 2005,
-      "inventory_origin": "new-research",
-      "catalog_id": "1752153365",
-      "catalog_title": "The Come Up",
-      "catalog_artist": "AZ",
-      "catalog_release_date": "2005-04-26",
-      "catalog_url": "https://music.apple.com/us/album/the-come-up/1752151509?i=1752153365",
-      "isrc": "USKO10501983",
-      "album": "G.A.m.E.",
-      "duration_ms": 226373,
-      "catalog_genres": [
-        "Hip-Hop/Rap"
-      ],
-      "composer_credit": "",
-      "in_library_at_lookup": false,
-      "year_basis": "catalog edition date; original recording year not independently confirmed",
-      "taste_lane": "soulful-sample-funk-rap",
-      "discovery_lane_hypothesis": "familiar-artist",
-      "anchor_record_ids": [
-        3
-      ],
-      "fit_hypothesis": "Another distinct AZ recording, linked to a star; test soulful rap.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
       "inventory_title": "Got It Twisted",
       "inventory_artist": "Mobb Deep",
       "inventory_year": 2004,
@@ -1447,5 +749,12 @@
       "evidence_level": "catalog-identity-and-fit-hypothesis"
     }
   ],
-  "export_rescreen_date": "2026-12-29"
+  "export_rescreen_date": "2026-12-29",
+  "issued_batches": [
+    {
+      "batch_id": "2026-12-29-fast-track-1",
+      "issued_count": 20,
+      "remaining_count": 23
+    }
+  ]
 }

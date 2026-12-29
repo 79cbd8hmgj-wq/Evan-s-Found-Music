@@ -5,8 +5,8 @@
     "library_audit.csv": "4caa481db440655df1d3b07107d9b49419a98396d3c544478eca6541a66f3c1c",
     "feedback.csv": "89415817dbb3ae43af50cca2185beb176ed430087ee12d81ee5f7d66d790ef27",
     "feedback_duplicate_archive.csv": "318df5034c0150c6abfda9d7e2ab285f89b1e87f2cc1a524f33a8a65563fe61b",
-    "seen_recommendations.csv": "e322de08297c9894d1d77b5e46447d0bd8d6f1279413f43895e38557d9cd10fd",
-    "candidates.csv": "c87d5b58e14384504e340d55f6d2fb5151e93a308f1f1a5bf9a1e755041e5cfe",
+    "seen_recommendations.csv": "ffe93eae9f79c1aebd4e19f3a474dfab74190b9c9cc29d290f472cfd15d7794b",
+    "candidates.csv": "386adeb47763c714d89ed31c4dafc8abdc20102aab23cfed3252039cc88a6666",
     "historical_rounds.csv": "071f4c48e2dee8fad1e7aa63319dab57fe7b1f8a8389be150b29b3a0220fe03c",
     "library_export.csv": "3051061740728bc2b3f0e2bcdedd981d22a890159810be15fc0d0dec0cf62caa",
     "library_export_artists.csv": "6b58cd89b6d942b4a7287c246a22d71a798f342cbc0f61b034c5c2a37283fdee",
@@ -33,10 +33,10 @@
       "favorite": 14
     },
     "archived_exact_feedback_repeats": 7,
-    "served_rows": 524,
-    "distinct_served_normalized_keys": 524,
-    "served_batches": 31,
-    "eligible_candidates": 651,
+    "served_rows": 544,
+    "distinct_served_normalized_keys": 544,
+    "served_batches": 32,
+    "eligible_candidates": 644,
     "historical_outcome_rows": 152
   },
   "current_export": {

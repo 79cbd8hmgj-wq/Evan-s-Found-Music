@@ -13,36 +13,6 @@
   ],
   "tracks": [
     {
-      "inventory_title": "I Can Love You (feat. Lil' Kim)",
-      "inventory_artist": "Mary J. Blige",
-      "inventory_year": 1997,
-      "inventory_origin": "existing-candidate",
-      "catalog_id": "1440817961",
-      "catalog_title": "I Can Love You (feat. Lil' Kim)",
-      "catalog_artist": "Mary J. Blige",
-      "catalog_release_date": "1997-04-22",
-      "catalog_url": "https://music.apple.com/us/album/i-can-love-you-feat-lil-kim/1440817713?i=1440817961",
-      "isrc": "USMC19651987",
-      "album": "Share My World",
-      "duration_ms": 286400,
-      "catalog_genres": [
-        "R&B/Soul",
-        "Contemporary R&B"
-      ],
-      "composer_credit": "Mary J. Blige, Carlos Broady, Nashiem Myrick, LaTonya Blige-DaCosta, Xenis DaCosta, Rodney Jerkins, Carlos \"Six July\" Daronde Broady, Nashiem Sa Allah Myrick & Kimberly Jones",
-      "in_library_at_lookup": false,
-      "year_basis": "tracked inventory year; catalog edition date separately recorded",
-      "taste_lane": "polished-rap-rnb-crossover",
-      "discovery_lane_hypothesis": "collaboration",
-      "anchor_record_ids": [
-        18
-      ],
-      "fit_hypothesis": "Lil' Kim guest credit suggests a singer/rapper crossover to test.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
       "inventory_title": "Come and Get With Me (feat. Snoop Dogg)",
       "inventory_artist": "Keith Sweat",
       "inventory_year": 1998,
@@ -128,35 +98,6 @@
         144
       ],
       "fit_hypothesis": "Janet Jackson and Nelly share the lead credit; test pop/R&B-rap crossover.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
-      "inventory_title": "Rearview (Ridin') [feat. Ludacris]",
-      "inventory_artist": "Bobby V",
-      "inventory_year": 2007,
-      "inventory_origin": "existing-candidate",
-      "catalog_id": "1444186397",
-      "catalog_title": "Rearview (Ridin') [feat. Ludacris]",
-      "catalog_artist": "Bobby V",
-      "catalog_release_date": "2007-05-08",
-      "catalog_url": "https://music.apple.com/us/album/rearview-ridin-feat-ludacris/1444185716?i=1444186397",
-      "isrc": "USUM70728832",
-      "album": "Special Occasion",
-      "duration_ms": 226387,
-      "catalog_genres": [
-        "Hip-Hop/Rap"
-      ],
-      "composer_credit": "Edna Lewis, P Smith, Balewa Muhammad, C. Nelson, Timothy Mosley, K. Logan, Jerome Harmon & Christopher Bridges",
-      "in_library_at_lookup": false,
-      "year_basis": "tracked inventory year; catalog edition date separately recorded",
-      "taste_lane": "polished-rap-rnb-crossover",
-      "discovery_lane_hypothesis": "collaboration",
-      "anchor_record_ids": [
-        41
-      ],
-      "fit_hypothesis": "Ludacris feature directly connects to a starred artist.",
       "sound_descriptors": [],
       "evidence_sources": [],
       "evidence_level": "catalog-identity-and-fit-hypothesis"
@@ -441,41 +382,6 @@
       "evidence_level": "catalog-identity-and-fit-hypothesis"
     },
     {
-      "inventory_title": "She's Like The Wind",
-      "inventory_artist": "Lumidee & Tony Sunshine",
-      "inventory_year": 2006,
-      "inventory_origin": "new-research",
-      "catalog_id": "311273624",
-      "catalog_title": "She's Like The Wind",
-      "catalog_artist": "Lumidee & Tony Sunshine",
-      "catalog_release_date": "2006-11-28",
-      "catalog_url": "https://music.apple.com/us/album/shes-like-the-wind/311273606?i=311273624",
-      "isrc": "USTV10600515",
-      "album": "She's Like The Wind - Single",
-      "duration_ms": 257533,
-      "catalog_genres": [
-        "Hip-Hop/Rap",
-        "Rap",
-        "Hardcore Rap",
-        "Dirty South",
-        "R&B/Soul",
-        "Contemporary R&B"
-      ],
-      "composer_credit": "",
-      "in_library_at_lookup": false,
-      "year_basis": "catalog edition date; original recording year not independently confirmed",
-      "taste_lane": "rhythmic-pop-dancehall",
-      "discovery_lane_hypothesis": "familiar-artist",
-      "anchor_record_ids": [
-        221,
-        75
-      ],
-      "fit_hypothesis": "Lumidee and Tony Sunshine share the credit; distinct title from the owned Lumidee track.",
-      "sound_descriptors": [],
-      "evidence_sources": [],
-      "evidence_level": "catalog-identity-and-fit-hypothesis"
-    },
-    {
       "inventory_title": "Maneater",
       "inventory_artist": "Nelly Furtado",
       "inventory_year": 2006,
@@ -755,6 +661,11 @@
       "batch_id": "2026-12-29-fast-track-1",
       "issued_count": 20,
       "remaining_count": 23
+    },
+    {
+      "batch_id": "2026-12-29-fast-track-3",
+      "issued_count": 3,
+      "remaining_count": 20
     }
   ]
 }

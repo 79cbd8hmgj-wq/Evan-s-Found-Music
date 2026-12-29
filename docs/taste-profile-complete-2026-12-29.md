@@ -4,7 +4,9 @@
 
 ## Subsequent feedback
 
-Round 1 added seven tracks, including two stars (35% acceptance, 10% starred). The current generated profile includes 1,189 confirmed song items and 178 favorites. The quantitative breakdown below remains the original full-export baseline for comparison. See [batch outcomes](../data/batches/2026-12-29-fast-track-1.json) and [post-export additions](../data/library_updates.csv).
+Round 1 added seven tracks, including two stars (35% acceptance, 10% starred). Round 2 added seven tracks, including three stars (35% acceptance, 15% starred). Combined: 14 additions and five stars across 40 recommendations, with 26 explicit cuts. The current generated profile includes 1,196 confirmed song items and 181 favorites. The quantitative breakdown below remains the original full-export baseline for comparison. See [round 1](../data/batches/2026-12-29-fast-track-1.json), [round 2](../data/batches/2026-12-29-fast-track-2.json) and [post-export additions](../data/library_updates.csv). The screenshot confirms ownership and stars for seven round-2 songs; issued catalog IDs and ISRCs are representative metadata, not verified exact saved-edition IDs. Duration is left unknown where the batch did not retain it.
+
+The second round reinforces a producer/collaborator-based discovery hypothesis: Nicole's “Make It Hot,” Aaliyah's “We Need A Resolution,” and Dru Hill's “In My Bed (So So Def Mix)” are new stars. The accepted Mýa, 3LW, J-Kwon and A Tribe Called Quest tracks show breadth beyond a single genre. Kurupt's follow-up was cut despite his prior star; all four West Coast candidates this round were cut, so reduce emphasis on that particular cluster without imposing a West Coast or genre blacklist. These are manual fit hypotheses from the outcomes, not acoustic measurements, and cuts do not imply dislike.
 
 ## What the model now covers
 

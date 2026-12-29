@@ -8,7 +8,7 @@
     2016
   ],
   "selection_note": "Selected using the entire 1,189-item library and seven most recent additions, including two stars. Checked catalog IDs, ISRCs, artist/title variants and conservative edition aliases against the tracked export, updates, owned and historical records, feedback, exposures, known-not-owned records and quarantine. Catalog dates may be edition dates; all are within the discovery window. Taste lanes and fit hypotheses are manual predictions, not audio measurements. The catalog reports inLibrary=false at lookup; absence from tracked evidence is not proof of unfamiliarity.",
-  "status": "issued-awaiting-feedback",
+  "status": "feedback-recorded",
   "tracks": [
     {
       "rank": 1,
@@ -35,8 +35,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "star",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 2,
@@ -63,8 +64,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 3,
@@ -91,8 +93,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 4,
@@ -119,8 +122,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 5,
@@ -147,8 +151,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "star",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 6,
@@ -175,8 +180,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "star",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 7,
@@ -203,8 +209,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 8,
@@ -231,8 +238,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 9,
@@ -260,8 +268,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 10,
@@ -288,8 +297,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 11,
@@ -316,8 +326,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 12,
@@ -344,8 +355,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 13,
@@ -372,8 +384,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 14,
@@ -400,8 +413,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 15,
@@ -428,8 +442,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 16,
@@ -456,8 +471,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 17,
@@ -484,8 +500,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 18,
@@ -512,8 +529,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 19,
@@ -540,8 +558,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     },
     {
       "rank": 20,
@@ -568,9 +587,17 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
     }
   ],
-  "outcomes": null
+  "outcomes": {
+    "accepted": 7,
+    "starred": 3,
+    "added_nonstar": 4,
+    "cut": 13,
+    "recognition_reported": 0,
+    "source": "User additions screenshot and explicit everything else cut. Catalog IDs/ISRCs identify issued representatives; saved edition IDs not visible in screenshot."
+  }
 }

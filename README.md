@@ -14,7 +14,7 @@ The current, reproducible inventory is [data/catalog_summary.json](data/catalog_
 - **756 eligible candidate records** after removing known or previously served recordings
 - 42 original library screenshots, plus subsequent documented additions and outcomes
 
-Use [the catalog guide](docs/CATALOG.md) for source definitions, maintenance, metadata coverage, and interpretation. Regenerate the summary after catalog changes:
+Use [the catalog guide](docs/CATALOG.md) for source definitions, maintenance, metadata coverage, and interpretation. For the current recommendation-oriented taste analysis, see [the reconciled taste profile](docs/taste-profile-2026-12-29.md). Regenerate the summary after catalog changes:
 
 ```bash
 python scripts/catalog_report.py --output data/catalog_summary.json

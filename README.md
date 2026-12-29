@@ -8,13 +8,13 @@ The repository contains multiple screenshot archives of the music library (`Musi
 
 The current, reproducible inventory is [data/catalog_summary.json](data/catalog_summary.json). As reconciled on 2026-12-29:
 
-- **551 owned tracks** with stable record IDs, including 158 preferred (144 stars and 14 favorites), 76 added, and 317 ordinary owned tracks
-- **345 effective feedback records**, with seven exact repeats preserved in a separate archive
+- **553 owned tracks** with stable record IDs, including 159 preferred (145 stars and 14 favorites), 76 added, and 318 ordinary owned tracks
+- **346 effective feedback records**, with seven exact repeats preserved in a separate archive
 - **484 tracked recommendation exposures** across 29 batches
-- **756 eligible candidate records** after removing known or previously served recordings
+- **707 eligible inventory records**, including 44 researched, unissued candidates (see [candidate evidence](docs/CANDIDATE_EVIDENCE.md))
 - 42 original library screenshots, plus subsequent documented additions and outcomes
 
-Use [the catalog guide](docs/CATALOG.md) for source definitions, maintenance, metadata coverage, and interpretation. For the current recommendation-oriented taste analysis, see [the reconciled taste profile](docs/taste-profile-2026-12-29.md). Regenerate the summary after catalog changes:
+Use [the catalog guide](docs/CATALOG.md) for source definitions, maintenance, metadata coverage, and interpretation. For the recommendation-oriented taste analysis at its reconciliation snapshot, see [the reconciled taste profile](docs/taste-profile-2026-12-29.md). Regenerate the summary after catalog changes:
 
 ```bash
 python scripts/catalog_report.py --output data/catalog_summary.json

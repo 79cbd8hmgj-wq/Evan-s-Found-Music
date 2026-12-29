@@ -13,7 +13,9 @@ The source of truth is the tracked repository evidence, not a live Apple Music a
 | `data/seen_recommendations.csv` | Recommendation exposure, even when the listener has not rated a song. Never re-issue previously surfaced tracks. |
 | `data/batches/*.json` | Issued rounds and their documented outcomes, with available source/catalog evidence. |
 | `data/candidates.csv` | Eligible unserved candidate inventory, not owned music. |
-| `data/candidate_quarantine.csv` | Excluded candidates and reason for exclusion. |
+| `data/candidate_quarantine.csv` | Excluded candidates and reason for exclusion; review holds are not negative preference. |
+| `data/reviewed_candidates.json` | Unissued track-level research snapshot, with catalog identities, source-backed descriptions where available, and owned-anchor references. |
+| `data/candidate_screening_report.json` | Full removed rows, provenance, lookup exclusions and ownership reconciliation for the evidence pass. |
 | `data/catalog_summary.json` | Deterministic, generated statistics and validation report. |
 | `Music.zip`, `Archive.zip` | Original screenshot evidence, retained. |
 
@@ -24,6 +26,10 @@ The 547 original library rows and 547 audit rows were aligned. Every audit ID wa
 Four confirmed outcomes in [the December 11 rediscovery batch](../data/batches/2026-12-11-rediscovery-1.json) had feedback but were absent from the owned inventory: Aaliyah's *Try Again*, Mase's *Do You Remember*, Donell Jones's *Better Start Talking* (star), and Stephen Marley's *Hey Baby*. Each was appended to both library and audit using its batch evidence. Sound descriptors remain blank pending actual evidence. Seven exactly identical feedback records were archived and excluded from effective scoring. Two already-known candidate records were moved to quarantine.
 
 390 missing years and 428 missing genre fields were populated from their linked audit rows; existing nonblank values were preserved. These copied values inherit the audit's metadata quality and are not independently verified. Three pre-existing release-year discrepancies remain explicitly listed in the summary.
+
+### Follow-up evidence pass
+
+The subsequent [candidate evidence pass](CANDIDATE_EVIDENCE.md) added two owned records: the user's explicitly favorited *I'm No Killa* (record 552, interpreted as a star) and exact catalog-owned *You Came Up* (record 553, ordinary ownership only). All sonic fields remain unknown. The current counts are in the generated summary; the taste profile remains a dated analysis of the preceding 551-record snapshot.
 
 ## Adding new evidence
 

@@ -6,13 +6,19 @@ The repository contains multiple screenshot archives of the music library (`Musi
 
 ## Current data
 
-- **42 original library screenshots** indexed and transcribed, plus the November 2026 listening screenshots and round outcomes reconciled into CSV data
-- **426 library rows** in `data/library.csv`
-- **228 feedback rows** in `data/feedback.csv`
-  - stars/favorites and additions as positive evidence
-  - explicit rejections as stronger negatives
-  - skipped recommendations as mild negatives
-- **1,000 catalog-year-eligible candidate records** in `data/candidates.csv`
+The current, reproducible inventory is [data/catalog_summary.json](data/catalog_summary.json). As reconciled on 2026-12-29:
+
+- **551 owned tracks** with stable record IDs, including 158 preferred (144 stars and 14 favorites), 76 added, and 317 ordinary owned tracks
+- **345 effective feedback records**, with seven exact repeats preserved in a separate archive
+- **484 tracked recommendation exposures** across 29 batches
+- **756 eligible candidate records** after removing known or previously served recordings
+- 42 original library screenshots, plus subsequent documented additions and outcomes
+
+Use [the catalog guide](docs/CATALOG.md) for source definitions, maintenance, metadata coverage, and interpretation. Regenerate the summary after catalog changes:
+
+```bash
+python scripts/catalog_report.py --output data/catalog_summary.json
+```
 
 Visible Apple Music favorite stars are treated as strong positive taste evidence. Ordinary library membership is used primarily for deduplication and does not automatically receive the same weight.
 
@@ -43,11 +49,13 @@ found-music \
   --size 15
 ```
 
-`data/candidates.csv` and `data/library.csv` use:
+`data/candidates.csv` uses:
 
 ```text
 title,artist,year,genres,tags
 ```
+
+`data/library.csv` additionally includes `record_id,canonical_title,canonical_artist`; the last two fields hold identity aliases for exclusion. Join the library and its enriched analysis table (`data/library_audit.csv`) on `record_id`. Use the audit table for artist, era, and sound comparisons; it retains metadata sources and uncertainty.
 
 Candidate tracks without a known year are excluded by default so the 1989–2016 boundary cannot be bypassed accidentally. Use `--allow-unknown-year` only for deliberate testing.
 

@@ -16,6 +16,11 @@ def read_tracks(path: str | Path) -> list[Track]:
                 year=int(row["year"]) if row.get("year", "").strip() else None,
                 genres=tuple(x.strip() for x in row.get("genres", "").split("|") if x.strip()),
                 tags=tuple(x.strip() for x in row.get("tags", "").split("|") if x.strip()),
+                identity_aliases=(
+                    ((row["canonical_title"].strip(), row["canonical_artist"].strip()),)
+                    if row.get("canonical_title", "").strip() and row.get("canonical_artist", "").strip()
+                    else ()
+                ),
             )
             for row in rows
         ]

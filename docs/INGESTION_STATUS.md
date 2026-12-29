@@ -1,5 +1,7 @@
 # Library ingestion status
 
+> Historical screenshot-ingestion milestone. For the reconciled current inventory and maintenance workflow, see [CATALOG.md](CATALOG.md) and [catalog_summary.json](../data/catalog_summary.json).
+
 ## Source corpus
 
 The repository currently contains two ZIP source archives:

@@ -129,6 +129,8 @@ This eighth context lane is added because the complete export revealed substanti
 
 ## How to use this profile for recommendations
 
+**Standing user requirement (confirmed after round 3): every recommendation round must draw from the entire established taste profile and full current library, including the favorite playlist, long-standing preference anchors, and historical outcomes. Recent additions and cuts refine this baseline but never replace it or create genre, artist, or era sub-window restrictions. Evaluate the whole profile before selecting, not just the newest feedback.**
+
 - Exclude all current catalog IDs/ISRCs and title/artist aliases, historical-only tracks, and all previously surfaced songs.
 - Source across artists and the entire musical repertoire, including collaborations, deeper cuts, familiar songs and unrecognized artists. Use 1989–2016 as the only hard musical-discovery boundary, subject to recording identity/ownership restrictions.
 - Compare each candidate to concrete songs from multiple lanes. Prefer verified track-level vocal, groove, instrumentation or hook connections where available. Use catalog metadata and preferred era softly; never assume all an artist's music is equally suited.

@@ -8,7 +8,7 @@
     2016
   ],
   "selection_note": "Manual relevance-first selection from complete current library (1,196 songs, 181 playlist favorites), 14 recent additions and five stars. Broader hip-hop, R&B, garage, funk-rock, reggae and pop lanes based on melody and groove hypotheses. Catalog dates range 1994–2008; the only hard era rule remains 1989–2016. Screened exact catalog IDs, ISRCs, request and returned titles and credited artist aliases, conservative version and you/u variants against the complete export, updates, historical ownership, feedback, exposures, known-not-owned records and quarantine. Catalog metadata matched for all 20 tracks. No audio fetched or sonic measurements inferred; inLibrary=false is corroborating but does not prove unfamiliarity.",
-  "status": "issued-awaiting-feedback",
+  "status": "feedback-recorded",
   "tracks": [
     {
       "rank": 1,
@@ -38,8 +38,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 2,
@@ -68,8 +69,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 3,
@@ -98,8 +100,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 4,
@@ -128,8 +131,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "star",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 5,
@@ -158,8 +162,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 6,
@@ -188,8 +193,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 7,
@@ -218,8 +224,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 8,
@@ -248,8 +255,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 9,
@@ -278,8 +286,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 10,
@@ -309,8 +318,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 11,
@@ -339,8 +349,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 12,
@@ -369,8 +380,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 13,
@@ -399,8 +411,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 14,
@@ -429,8 +442,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 15,
@@ -459,8 +473,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 16,
@@ -489,8 +504,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 17,
@@ -519,8 +535,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 18,
@@ -549,8 +566,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 19,
@@ -579,8 +597,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     },
     {
       "rank": 20,
@@ -609,9 +628,30 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else got cut"
     }
   ],
-  "outcomes": null
+  "outcomes": {
+    "accepted": 3,
+    "starred": 1,
+    "added_nonstar": 2,
+    "cut": 17,
+    "recognition_reported": 0,
+    "source": "User additions screenshot and explicit everything else got cut. Prior-round tracks and the now-playing bar are not new additions. Catalog IDs/ISRCs identify issued representatives; saved edition IDs not visible in screenshot."
+  },
+  "prediction_check": {
+    "strongest_favorite_prediction_ranks": [
+      1,
+      2,
+      5,
+      7,
+      10
+    ],
+    "strongest_favorite_predictions_accepted": 0,
+    "wildcard_rank": 17,
+    "wildcard_outcome": "added",
+    "note": "Manual hypotheses only; this round had 15% acceptance versus 35% in each of the prior two."
+  }
 }

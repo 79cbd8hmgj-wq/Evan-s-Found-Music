@@ -4,7 +4,7 @@
     "library_export.csv": "3051061740728bc2b3f0e2bcdedd981d22a890159810be15fc0d0dec0cf62caa",
     "library_audit.csv": "a118fcd65aaf16e26eac9f95fdadc90d1e92c3f8f8979f296452c4c7bc1055fb",
     "feedback.csv": "ab4efb1913dfe4917950a404b478d79d60af6c4e4801b6caabb808c6e2dae35b",
-    "seen_recommendations.csv": "f6a925ff509d4394fe37f2d2f4e5f7845608217a16e6f1fccb4614e4e4e6a33e",
+    "seen_recommendations.csv": "b0f6bffe425e04cc4704a00535cf5f63ba4b32e9e86b3da7844b454839157d81",
     "library_export_artists.csv": "6b58cd89b6d942b4a7287c246a22d71a798f342cbc0f61b034c5c2a37283fdee",
     "library_catalog_metadata.csv": "d5b1441d3d65987ce61fc41435c5ef71bbe2758474091e33e012943d06d9013b",
     "library_catalog_metadata_report.json": "7198fc0b602c99d0c32a046a90d74b67e67b32688e86e4d5f6c00f9e6a46f2ae",
@@ -24,7 +24,7 @@
     "catalog_exact_item_matches": 1181,
     "public_catalog_ids": 1204,
     "historical_feedback_records": 446,
-    "prior_exposures": 584,
+    "prior_exposures": 604,
     "historical_only_exclusion_ids": 43,
     "multi_isrc_exclusion_groups_withheld_from_annotation_transfer": 3
   },

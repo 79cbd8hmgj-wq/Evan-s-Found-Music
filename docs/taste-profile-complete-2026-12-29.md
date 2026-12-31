@@ -14,6 +14,8 @@ Round 4 initially appeared to be a complete miss, but the subsequent screenshot 
 
 Round 5 confirms five new saves: Bow Wow, Faith Evans, Bubba Sparxxx, N.O.R.E. and KAYTRANADA (star). The user confirmed all fifteen remaining round-5 tracks were cut, including Sober; its now-playing bar did not demonstrate ownership. Two of six strongest predictions and one of four exploration tracks were accepted, with the exploration track starred. Non-additions do not establish dislike. Copyrighted audio has not been fetched. Catalog IDs for screenshot-confirmed additions are issued recording representatives, not verified exact saved editions. Continue the standing full-profile approach, treating musical similarities and recent feedback as hypotheses and artist/producer connections as supporting evidence rather than sufficient fit.
 
+Round 6 is an event-specific New Year’s Eve selection of 20 new-to-tracked-history tracks; all outcomes remain pending. This adds 20 exposures without changing current inventory, feedback or taste weighting. The full profile remains the selection baseline, with celebratory grooves and four-act sequencing for this round only. See [round 6](../data/batches/2026-12-31-fast-track-6.json).
+
 ## What the model now covers
 
 | Evidence | Coverage |

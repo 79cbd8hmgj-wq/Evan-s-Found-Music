@@ -8,7 +8,7 @@
     2016
   ],
   "selection_note": "User explicitly requires every round to use the entire established taste profile, with recent feedback refining rather than replacing it. Used all 1,199 current songs including 182 playlist favorites, 14 historical special favorites, 406 historical ratings, 544 prior logged exposures, all annotated musical combinations, artist and era distributions, and all three fast-track rounds. Candidate fit is a manual hypothesis, emphasizing melody plus groove, rap/sung hook interplay, and broader soulful hip-hop, dancehall, pop and electronic lanes. Screened public IDs, ISRCs, titles/credits, request aliases, conservative editions and and/&/you/u title variants against all known history. Catalog dates range 1992–2015; 1989–2016 remains the only hard musical era constraint. No audio fetched or sonic measurements inferred, catalog flag not proof of unfamiliarity. Removed a confirmed served Ja Rule title alias from active pool.",
-  "status": "issued-awaiting-feedback",
+  "status": "feedback-recorded",
   "prediction_check": {
     "strongest_favorite_prediction_ranks": [
       1,
@@ -21,7 +21,13 @@
     "wildcard_ranks": [
       18,
       19
-    ]
+    ],
+    "strongest_favorite_predictions_accepted": 0,
+    "wildcard_outcomes": [
+      "cut",
+      "cut"
+    ],
+    "note": "Zero acceptance across manually curated round; no track-level acoustic measurements or calibrated score."
   },
   "tracks": [
     {
@@ -52,8 +58,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 2,
@@ -83,8 +90,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 3,
@@ -114,8 +122,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 4,
@@ -145,8 +154,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 5,
@@ -176,8 +186,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 6,
@@ -207,8 +218,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 7,
@@ -238,8 +250,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 8,
@@ -269,8 +282,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 9,
@@ -300,8 +314,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 10,
@@ -331,8 +346,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 11,
@@ -362,8 +378,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 12,
@@ -393,8 +410,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 13,
@@ -424,8 +442,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 14,
@@ -455,8 +474,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 15,
@@ -486,8 +506,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 16,
@@ -517,8 +538,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 17,
@@ -548,8 +570,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 18,
@@ -579,8 +602,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 19,
@@ -610,8 +634,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     },
     {
       "rank": 20,
@@ -641,9 +666,17 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
     }
   ],
-  "outcomes": null
+  "outcomes": {
+    "accepted": 0,
+    "starred": 0,
+    "added_nonstar": 0,
+    "cut": 20,
+    "recognition_reported": 0,
+    "source": "User: zero songs were added (2026-12-31). Non-addition does not establish dislike, recognition or prior ownership."
+  }
 }

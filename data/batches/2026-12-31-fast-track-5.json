@@ -8,7 +8,7 @@
     2016
   ],
   "selection_note": "Standing user requirement: use entire taste profile every round, with all 1,199 confirmed items, 182 favorite playlist songs, 426 historical feedback records, 564 previous exposures, and all completed rounds (17 accepts/80, 6 stars). Following the zero-acceptance fourth round, compare individual tracks against two or three distinct owned anchors and a specific hypothesis about groove, vocal lead, hook, or mood. Broaden to early-1990s R&B, 1990s/2000s melodic rap, reflective rap, dancehall, 2014–2016 funk, electronic and alternative crossover. Hypotheses rely on general musical knowledge and catalog metadata, not listening or acoustic measurements. Exact catalog IDs/ISRC and requested/returned title/credit/edition aliases screened against all tracked library and history including conservative u/you, and/& normalization. Rejected Foxy Brown Big Bad Mama (already owned and returned true), Juelz Santana Oh Yes (prior exposure), incorrect/mixed editions. No audio fetched. Catalog flag false is not proof of unfamiliarity.",
-  "status": "issued-awaiting-feedback",
+  "status": "feedback-partially-recorded",
   "prediction_check": {
     "strongest_prediction_ranks": [
       1,
@@ -23,7 +23,10 @@
       18,
       19,
       20
-    ]
+    ],
+    "strongest_predictions_confirmed_accepted": 2,
+    "exploration_confirmed_accepted": 1,
+    "note": "Remaining tracks pending confirmation, not assumed cut."
   },
   "tracks": [
     {
@@ -147,8 +150,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user screenshot confirms current library membership and visible favorite stars"
     },
     {
       "rank": 5,
@@ -209,8 +213,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user screenshot confirms current library membership and visible favorite stars"
     },
     {
       "rank": 7,
@@ -426,8 +431,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user screenshot confirms current library membership and visible favorite stars"
     },
     {
       "rank": 14,
@@ -457,8 +463,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user screenshot confirms current library membership and visible favorite stars"
     },
     {
       "rank": 15,
@@ -581,8 +588,9 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "star",
+      "enjoyed": true,
+      "feedback_source": "user screenshot confirms current library membership and visible favorite stars"
     },
     {
       "rank": 19,
@@ -647,5 +655,13 @@
       "enjoyed": null
     }
   ],
-  "outcomes": null
+  "outcomes": {
+    "accepted": 5,
+    "starred": 1,
+    "added_nonstar": 4,
+    "cut": 0,
+    "pending": 15,
+    "recognition_reported": 0,
+    "source": "Screenshot confirms five Round 5 saves; other songs not explicitly classified. Sober now-playing bar is not evidence of a library addition."
+  }
 }

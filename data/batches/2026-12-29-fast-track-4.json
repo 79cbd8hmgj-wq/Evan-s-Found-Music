@@ -22,12 +22,12 @@
       18,
       19
     ],
-    "strongest_favorite_predictions_accepted": 0,
+    "strongest_favorite_predictions_accepted": 4,
     "wildcard_outcomes": [
       "cut",
       "cut"
     ],
-    "note": "Zero acceptance across manually curated round; no track-level acoustic measurements or calibrated score."
+    "note": "Initial zero acceptance; subsequent screenshot confirms six saved, including four of the six strongest predictions. One starred. Original report preserved in previous_reported_outcomes."
   },
   "tracks": [
     {
@@ -58,9 +58,10 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": "cut",
-      "enjoyed": null,
-      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user screenshot confirms current library membership and visible favorite stars; supersedes earlier zero-addition report",
+      "previous_outcome": "cut"
     },
     {
       "rank": 2,
@@ -90,9 +91,10 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": "cut",
-      "enjoyed": null,
-      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user screenshot confirms current library membership and visible favorite stars; supersedes earlier zero-addition report",
+      "previous_outcome": "cut"
     },
     {
       "rank": 3,
@@ -122,9 +124,10 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": "cut",
-      "enjoyed": null,
-      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user screenshot confirms current library membership and visible favorite stars; supersedes earlier zero-addition report",
+      "previous_outcome": "cut"
     },
     {
       "rank": 4,
@@ -186,9 +189,10 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": "cut",
-      "enjoyed": null,
-      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
+      "outcome": "star",
+      "enjoyed": true,
+      "feedback_source": "user screenshot confirms current library membership and visible favorite stars; supersedes earlier zero-addition report",
+      "previous_outcome": "cut"
     },
     {
       "rank": 6,
@@ -250,9 +254,10 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": "cut",
-      "enjoyed": null,
-      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user screenshot confirms current library membership and visible favorite stars; supersedes earlier zero-addition report",
+      "previous_outcome": "cut"
     },
     {
       "rank": 8,
@@ -442,9 +447,10 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": "cut",
-      "enjoyed": null,
-      "feedback_source": "user explicitly reported zero songs added; non-addition, not confirmed dislike"
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user screenshot confirms current library membership and visible favorite stars; supersedes earlier zero-addition report",
+      "previous_outcome": "cut"
     },
     {
       "rank": 14,
@@ -672,11 +678,21 @@
     }
   ],
   "outcomes": {
-    "accepted": 0,
-    "starred": 0,
-    "added_nonstar": 0,
-    "cut": 20,
+    "accepted": 6,
+    "starred": 1,
+    "added_nonstar": 5,
+    "cut": 14,
     "recognition_reported": 0,
-    "source": "User: zero songs were added (2026-12-31). Non-addition does not establish dislike, recognition or prior ownership."
-  }
+    "source": "Earlier zero-addition report (2026-12-31) superseded by screenshot confirming six saved tracks. Other 14 remain non-additions. Exact saved catalog editions unverified."
+  },
+  "previous_reported_outcomes": [
+    {
+      "accepted": 0,
+      "starred": 0,
+      "added_nonstar": 0,
+      "cut": 20,
+      "recognition_reported": 0,
+      "source": "User: zero songs were added (2026-12-31). Non-addition does not establish dislike, recognition or prior ownership."
+    }
+  ]
 }

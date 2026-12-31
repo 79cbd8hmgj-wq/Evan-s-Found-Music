@@ -2,52 +2,52 @@
   "schema_version": 1,
   "source_sha256": {
     "library_export.csv": "3051061740728bc2b3f0e2bcdedd981d22a890159810be15fc0d0dec0cf62caa",
-    "library_audit.csv": "4dac08ba7eea725c854f5d190e01f0a10e4f1d442d9614eb895d069eed92ca2c",
-    "feedback.csv": "a674a20f1bb47373c9cce1d97e219ff8d3625e7714113b30662bff74dcabab4d",
+    "library_audit.csv": "a118fcd65aaf16e26eac9f95fdadc90d1e92c3f8f8979f296452c4c7bc1055fb",
+    "feedback.csv": "b6f560df498ea9a11241b808b46d8df365e5af8c7799544f2438bd05870320f4",
     "seen_recommendations.csv": "f6a925ff509d4394fe37f2d2f4e5f7845608217a16e6f1fccb4614e4e4e6a33e",
     "library_export_artists.csv": "6b58cd89b6d942b4a7287c246a22d71a798f342cbc0f61b034c5c2a37283fdee",
     "library_catalog_metadata.csv": "d5b1441d3d65987ce61fc41435c5ef71bbe2758474091e33e012943d06d9013b",
     "library_catalog_metadata_report.json": "7198fc0b602c99d0c32a046a90d74b67e67b32688e86e4d5f6c00f9e6a46f2ae",
-    "library_updates.csv": "4008a8fe0a4471d9c74c25d9ac2e206fe8be2eb123c231527be9040f585c033b"
+    "library_updates.csv": "791d9a464f822da97ffa4ba0390fede7882b134c58ffc1c056225ab80443936b"
   },
-  "feature_table_sha256": "ac372c0d8e31633afc499e134920d5fa5344fecbf598e7f95cfb7e7b4bbd4d59",
+  "feature_table_sha256": "d2401de83a1d813d02c26de5cea3158cdb40c3266e1fd682ea0ed1f605b1a78e",
   "counts": {
-    "source_song_items": 1199,
-    "post_export_confirmed_additions": 17,
-    "favorite_playlist_items": 182,
-    "isrc_or_item_groups": 1193,
-    "favorite_groups": 182,
-    "other_groups": 1011,
-    "distinct_display_artist_credits": 505,
-    "unique_album_names": 847,
+    "source_song_items": 1210,
+    "post_export_confirmed_additions": 28,
+    "favorite_playlist_items": 184,
+    "isrc_or_item_groups": 1204,
+    "favorite_groups": 184,
+    "other_groups": 1020,
+    "distinct_display_artist_credits": 510,
+    "unique_album_names": 855,
     "listed_artist_names": 447,
-    "catalog_exact_item_matches": 1170,
-    "public_catalog_ids": 1193,
-    "historical_feedback_records": 426,
+    "catalog_exact_item_matches": 1181,
+    "public_catalog_ids": 1204,
+    "historical_feedback_records": 431,
     "prior_exposures": 584,
     "historical_only_exclusion_ids": 43,
     "multi_isrc_exclusion_groups_withheld_from_annotation_transfer": 3
   },
   "coverage": {
     "catalog_release_date": {
-      "all_known": 1164,
-      "favorite_known": 180,
-      "other_known": 984
+      "all_known": 1175,
+      "favorite_known": 182,
+      "other_known": 993
     },
     "catalog_genre": {
-      "all_known": 1164,
-      "favorite_known": 180,
-      "other_known": 984
+      "all_known": 1175,
+      "favorite_known": 182,
+      "other_known": 993
     },
     "release_year_proxy": {
-      "all_known": 1176,
-      "favorite_known": 182,
-      "other_known": 994
+      "all_known": 1187,
+      "favorite_known": 184,
+      "other_known": 1003
     },
     "audit_genres": {
-      "all_known": 519,
-      "favorite_known": 158,
-      "other_known": 361
+      "all_known": 530,
+      "favorite_known": 160,
+      "other_known": 370
     },
     "descriptors": {
       "all_known": 461,
@@ -65,13 +65,13 @@
       "other_known": 275
     },
     "duration_ms": {
-      "all_known": 1157,
-      "favorite_known": 177,
-      "other_known": 980
+      "all_known": 1168,
+      "favorite_known": 179,
+      "other_known": 989
     }
   },
   "release_year_basis_counts": {
-    "prior-audit-year": 524,
+    "prior-audit-year": 535,
     "catalog-edition-date-proxy": 652,
     "unknown": 17
   },
@@ -79,31 +79,31 @@
   "eras": [
     {
       "label": "2010–2014",
-      "items": 212,
-      "favorite_items": 23,
+      "items": 213,
+      "favorite_items": 24,
       "other_items": 189,
-      "favorite_share": 0.1085
+      "favorite_share": 0.1127
     },
     {
       "label": "2005–2009",
-      "items": 205,
+      "items": 207,
       "favorite_items": 47,
-      "other_items": 158,
-      "favorite_share": 0.2293
+      "other_items": 160,
+      "favorite_share": 0.2271
     },
     {
       "label": "2000–2004",
-      "items": 182,
+      "items": 187,
       "favorite_items": 43,
-      "other_items": 139,
-      "favorite_share": 0.2363
+      "other_items": 144,
+      "favorite_share": 0.2299
     },
     {
       "label": "1995–1999",
-      "items": 156,
+      "items": 158,
       "favorite_items": 46,
-      "other_items": 110,
-      "favorite_share": 0.2949
+      "other_items": 112,
+      "favorite_share": 0.2911
     },
     {
       "label": "2017–2019",
@@ -121,10 +121,10 @@
     },
     {
       "label": "2015–2016",
-      "items": 76,
-      "favorite_items": 7,
+      "items": 77,
+      "favorite_items": 8,
       "other_items": 69,
-      "favorite_share": 0.0921
+      "favorite_share": 0.1039
     },
     {
       "label": "1989–1994",
@@ -158,24 +158,24 @@
   "catalog_genres": [
     {
       "label": "Hip-Hop/Rap",
-      "items": 730,
-      "favorite_items": 97,
-      "other_items": 633,
-      "favorite_share": 0.1329
+      "items": 734,
+      "favorite_items": 98,
+      "other_items": 636,
+      "favorite_share": 0.1335
     },
     {
       "label": "R&B/Soul",
-      "items": 178,
+      "items": 182,
       "favorite_items": 48,
-      "other_items": 130,
-      "favorite_share": 0.2697
+      "other_items": 134,
+      "favorite_share": 0.2637
     },
     {
       "label": "Pop",
-      "items": 146,
+      "items": 147,
       "favorite_items": 20,
-      "other_items": 126,
-      "favorite_share": 0.137
+      "other_items": 127,
+      "favorite_share": 0.1361
     },
     {
       "label": "unknown",
@@ -249,10 +249,10 @@
     },
     {
       "label": "Electronic",
-      "items": 2,
-      "favorite_items": 0,
+      "items": 3,
+      "favorite_items": 1,
       "other_items": 2,
-      "favorite_share": 0.0
+      "favorite_share": 0.3333
     },
     {
       "label": "Holiday",
@@ -311,6 +311,13 @@
       "favorite_share": 0.0
     },
     {
+      "label": "Urbano latino",
+      "items": 1,
+      "favorite_items": 0,
+      "other_items": 1,
+      "favorite_share": 0.0
+    },
+    {
       "label": "Vocal",
       "items": 1,
       "favorite_items": 0,
@@ -328,24 +335,24 @@
   "catalog_genre_families": [
     {
       "label": "Hip-hop/rap",
-      "items": 787,
-      "favorite_items": 104,
-      "other_items": 683,
-      "favorite_share": 0.1321
+      "items": 791,
+      "favorite_items": 105,
+      "other_items": 686,
+      "favorite_share": 0.1327
     },
     {
       "label": "R&B/soul",
-      "items": 179,
+      "items": 183,
       "favorite_items": 48,
-      "other_items": 131,
-      "favorite_share": 0.2682
+      "other_items": 135,
+      "favorite_share": 0.2623
     },
     {
       "label": "Pop",
-      "items": 146,
+      "items": 147,
       "favorite_items": 20,
-      "other_items": 126,
-      "favorite_share": 0.137
+      "other_items": 127,
+      "favorite_share": 0.1361
     },
     {
       "label": "unknown",
@@ -363,10 +370,10 @@
     },
     {
       "label": "Dance/electronic",
-      "items": 16,
-      "favorite_items": 2,
+      "items": 17,
+      "favorite_items": 3,
       "other_items": 14,
-      "favorite_share": 0.125
+      "favorite_share": 0.1765
     },
     {
       "label": "Reggae",
@@ -397,6 +404,13 @@
       "favorite_share": 0.0
     },
     {
+      "label": "Urbano latino",
+      "items": 1,
+      "favorite_items": 0,
+      "other_items": 1,
+      "favorite_share": 0.0
+    },
+    {
       "label": "Vocal",
       "items": 1,
       "favorite_items": 0,
@@ -407,10 +421,10 @@
   "eligible_window_context": [
     {
       "label": "1989–2016 discovery window",
-      "items": 859,
-      "favorite_items": 170,
-      "other_items": 689,
-      "favorite_share": 0.1979
+      "items": 870,
+      "favorite_items": 172,
+      "other_items": 698,
+      "favorite_share": 0.1977
     },
     {
       "label": "outside discovery window",
@@ -428,10 +442,10 @@
     }
   ],
   "historical_feedback_counts": {
-    "star": 151,
-    "added": 87,
+    "star": 153,
+    "added": 96,
     "favorite": 14,
-    "skipped": 174
+    "skipped": 168
   },
   "artist_credit_counts": [
     {
@@ -440,7 +454,7 @@
       "favorite_items": 12,
       "other_items": 18,
       "favorite_share": 0.4,
-      "favorite_lift_over_library": 2.635
+      "favorite_lift_over_library": 2.63
     },
     {
       "label": "Drake",
@@ -448,7 +462,7 @@
       "favorite_items": 2,
       "other_items": 20,
       "favorite_share": 0.0909,
-      "favorite_lift_over_library": 0.599
+      "favorite_lift_over_library": 0.598
     },
     {
       "label": "Kanye West",
@@ -456,7 +470,7 @@
       "favorite_items": 2,
       "other_items": 17,
       "favorite_share": 0.1053,
-      "favorite_lift_over_library": 0.694
+      "favorite_lift_over_library": 0.692
     },
     {
       "label": "BigBabyDrake",
@@ -480,7 +494,15 @@
       "favorite_items": 2,
       "other_items": 12,
       "favorite_share": 0.1429,
-      "favorite_lift_over_library": 0.941
+      "favorite_lift_over_library": 0.94
+    },
+    {
+      "label": "Donell Jones",
+      "items": 12,
+      "favorite_items": 6,
+      "other_items": 6,
+      "favorite_share": 0.5,
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Ludacris",
@@ -488,7 +510,7 @@
       "favorite_items": 3,
       "other_items": 9,
       "favorite_share": 0.25,
-      "favorite_lift_over_library": 1.647
+      "favorite_lift_over_library": 1.644
     },
     {
       "label": "Shoreline Mafia",
@@ -499,12 +521,12 @@
       "favorite_lift_over_library": 0.0
     },
     {
-      "label": "Donell Jones",
+      "label": "Fabolous",
       "items": 11,
-      "favorite_items": 6,
-      "other_items": 5,
-      "favorite_share": 0.5455,
-      "favorite_lift_over_library": 3.594
+      "favorite_items": 7,
+      "other_items": 4,
+      "favorite_share": 0.6364,
+      "favorite_lift_over_library": 4.184
     },
     {
       "label": "Chris Brown",
@@ -512,7 +534,7 @@
       "favorite_items": 1,
       "other_items": 10,
       "favorite_share": 0.0909,
-      "favorite_lift_over_library": 0.599
+      "favorite_lift_over_library": 0.598
     },
     {
       "label": "$NOT",
@@ -523,20 +545,12 @@
       "favorite_lift_over_library": 0.0
     },
     {
-      "label": "Fabolous",
-      "items": 10,
-      "favorite_items": 6,
-      "other_items": 4,
-      "favorite_share": 0.6,
-      "favorite_lift_over_library": 3.953
-    },
-    {
       "label": "J. Cole",
       "items": 10,
       "favorite_items": 3,
       "other_items": 7,
       "favorite_share": 0.3,
-      "favorite_lift_over_library": 1.976
+      "favorite_lift_over_library": 1.972
     },
     {
       "label": "Big Sean",
@@ -544,7 +558,7 @@
       "favorite_items": 1,
       "other_items": 9,
       "favorite_share": 0.1,
-      "favorite_lift_over_library": 0.659
+      "favorite_lift_over_library": 0.657
     },
     {
       "label": "Rihanna",
@@ -552,7 +566,7 @@
       "favorite_items": 1,
       "other_items": 9,
       "favorite_share": 0.1,
-      "favorite_lift_over_library": 0.659
+      "favorite_lift_over_library": 0.657
     },
     {
       "label": "Jack Harlow",
@@ -576,7 +590,7 @@
       "favorite_items": 3,
       "other_items": 6,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "JAŸ-Z",
@@ -587,12 +601,20 @@
       "favorite_lift_over_library": 0.0
     },
     {
+      "label": "Big Punisher",
+      "items": 8,
+      "favorite_items": 2,
+      "other_items": 6,
+      "favorite_share": 0.25,
+      "favorite_lift_over_library": 1.644
+    },
+    {
       "label": "Ariana Grande",
       "items": 8,
       "favorite_items": 1,
       "other_items": 7,
       "favorite_share": 0.125,
-      "favorite_lift_over_library": 0.823
+      "favorite_lift_over_library": 0.822
     },
     {
       "label": "Kodak Black",
@@ -600,7 +622,7 @@
       "favorite_items": 1,
       "other_items": 7,
       "favorite_share": 0.125,
-      "favorite_lift_over_library": 0.823
+      "favorite_lift_over_library": 0.822
     },
     {
       "label": "Eminem",
@@ -643,20 +665,12 @@
       "favorite_lift_over_library": 0.0
     },
     {
-      "label": "Big Punisher",
-      "items": 7,
-      "favorite_items": 2,
-      "other_items": 5,
-      "favorite_share": 0.2857,
-      "favorite_lift_over_library": 1.882
-    },
-    {
       "label": "Ginuwine",
       "items": 7,
       "favorite_items": 2,
       "other_items": 5,
       "favorite_share": 0.2857,
-      "favorite_lift_over_library": 1.882
+      "favorite_lift_over_library": 1.878
     },
     {
       "label": "Sleepy Hallow",
@@ -664,7 +678,7 @@
       "favorite_items": 2,
       "other_items": 5,
       "favorite_share": 0.2857,
-      "favorite_lift_over_library": 1.882
+      "favorite_lift_over_library": 1.878
     },
     {
       "label": "DMX",
@@ -672,7 +686,7 @@
       "favorite_items": 1,
       "other_items": 6,
       "favorite_share": 0.1429,
-      "favorite_lift_over_library": 0.941
+      "favorite_lift_over_library": 0.94
     },
     {
       "label": "Lil Wayne",
@@ -680,7 +694,7 @@
       "favorite_items": 1,
       "other_items": 6,
       "favorite_share": 0.1429,
-      "favorite_lift_over_library": 0.941
+      "favorite_lift_over_library": 0.94
     },
     {
       "label": "21 Savage",
@@ -752,7 +766,7 @@
       "favorite_items": 3,
       "other_items": 3,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Sean Paul",
@@ -760,7 +774,7 @@
       "favorite_items": 3,
       "other_items": 3,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "2Pac",
@@ -768,7 +782,7 @@
       "favorite_items": 2,
       "other_items": 4,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "Outkast",
@@ -776,7 +790,7 @@
       "favorite_items": 2,
       "other_items": 4,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "Trey Songz",
@@ -784,7 +798,7 @@
       "favorite_items": 2,
       "other_items": 4,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "Big Sean & Metro Boomin",
@@ -792,7 +806,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "Jadakiss",
@@ -800,7 +814,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "Lloyd Banks",
@@ -808,7 +822,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "Mac Miller",
@@ -816,7 +830,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "Meek Mill",
@@ -824,7 +838,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "T-Pain",
@@ -832,7 +846,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "Ashanti",
@@ -912,7 +926,7 @@
       "favorite_items": 3,
       "other_items": 2,
       "favorite_share": 0.6,
-      "favorite_lift_over_library": 3.953
+      "favorite_lift_over_library": 3.945
     },
     {
       "label": "AZ",
@@ -920,7 +934,7 @@
       "favorite_items": 2,
       "other_items": 3,
       "favorite_share": 0.4,
-      "favorite_lift_over_library": 2.635
+      "favorite_lift_over_library": 2.63
     },
     {
       "label": "ScHoolboy Q",
@@ -928,7 +942,7 @@
       "favorite_items": 2,
       "other_items": 3,
       "favorite_share": 0.4,
-      "favorite_lift_over_library": 2.635
+      "favorite_lift_over_library": 2.63
     },
     {
       "label": "Snoop Dogg",
@@ -936,7 +950,7 @@
       "favorite_items": 2,
       "other_items": 3,
       "favorite_share": 0.4,
-      "favorite_lift_over_library": 2.635
+      "favorite_lift_over_library": 2.63
     },
     {
       "label": "Flatbush Zombies",
@@ -944,7 +958,7 @@
       "favorite_items": 1,
       "other_items": 4,
       "favorite_share": 0.2,
-      "favorite_lift_over_library": 1.318
+      "favorite_lift_over_library": 1.315
     },
     {
       "label": "Ja Rule",
@@ -952,7 +966,7 @@
       "favorite_items": 1,
       "other_items": 4,
       "favorite_share": 0.2,
-      "favorite_lift_over_library": 1.318
+      "favorite_lift_over_library": 1.315
     },
     {
       "label": "21 Savage & Metro Boomin",
@@ -980,6 +994,14 @@
     },
     {
       "label": "Dr. Dre",
+      "items": 5,
+      "favorite_items": 0,
+      "other_items": 5,
+      "favorite_share": 0.0,
+      "favorite_lift_over_library": 0.0
+    },
+    {
+      "label": "G-Unit",
       "items": 5,
       "favorite_items": 0,
       "other_items": 5,
@@ -1032,7 +1054,7 @@
       "favorite_items": 2,
       "other_items": 2,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Bryson Tiller",
@@ -1040,7 +1062,7 @@
       "favorite_items": 1,
       "other_items": 3,
       "favorite_share": 0.25,
-      "favorite_lift_over_library": 1.647
+      "favorite_lift_over_library": 1.644
     },
     {
       "label": "Cordae",
@@ -1048,7 +1070,7 @@
       "favorite_items": 1,
       "other_items": 3,
       "favorite_share": 0.25,
-      "favorite_lift_over_library": 1.647
+      "favorite_lift_over_library": 1.644
     },
     {
       "label": "Mobb Deep",
@@ -1056,7 +1078,7 @@
       "favorite_items": 1,
       "other_items": 3,
       "favorite_share": 0.25,
-      "favorite_lift_over_library": 1.647
+      "favorite_lift_over_library": 1.644
     },
     {
       "label": "Nelly",
@@ -1064,18 +1086,10 @@
       "favorite_items": 1,
       "other_items": 3,
       "favorite_share": 0.25,
-      "favorite_lift_over_library": 1.647
+      "favorite_lift_over_library": 1.644
     },
     {
       "label": "Fat Joe",
-      "items": 4,
-      "favorite_items": 0,
-      "other_items": 4,
-      "favorite_share": 0.0,
-      "favorite_lift_over_library": 0.0
-    },
-    {
-      "label": "G-Unit",
       "items": 4,
       "favorite_items": 0,
       "other_items": 4,
@@ -1144,7 +1158,7 @@
       "favorite_items": 2,
       "other_items": 1,
       "favorite_share": 0.6667,
-      "favorite_lift_over_library": 4.392
+      "favorite_lift_over_library": 4.383
     },
     {
       "label": "Aaliyah",
@@ -1152,7 +1166,7 @@
       "favorite_items": 1,
       "other_items": 2,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "Baby Bash",
@@ -1160,7 +1174,15 @@
       "favorite_items": 1,
       "other_items": 2,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
+    },
+    {
+      "label": "Bow Wow",
+      "items": 3,
+      "favorite_items": 1,
+      "other_items": 2,
+      "favorite_share": 0.3333,
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "Cam'ron",
@@ -1168,7 +1190,7 @@
       "favorite_items": 1,
       "other_items": 2,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "CamDaGuapo",
@@ -1176,7 +1198,7 @@
       "favorite_items": 1,
       "other_items": 2,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "Fergie",
@@ -1184,7 +1206,7 @@
       "favorite_items": 1,
       "other_items": 2,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "Mario",
@@ -1192,7 +1214,7 @@
       "favorite_items": 1,
       "other_items": 2,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "Miguel",
@@ -1200,7 +1222,7 @@
       "favorite_items": 1,
       "other_items": 2,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "OneRepublic",
@@ -1208,7 +1230,7 @@
       "favorite_items": 1,
       "other_items": 2,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "6ix9ine",
@@ -1347,6 +1369,14 @@
       "favorite_lift_over_library": 0.0
     },
     {
+      "label": "The LOX",
+      "items": 3,
+      "favorite_items": 0,
+      "other_items": 3,
+      "favorite_share": 0.0,
+      "favorite_lift_over_library": 0.0
+    },
+    {
       "label": "The-Dream",
       "items": 3,
       "favorite_items": 0,
@@ -1376,7 +1406,7 @@
       "favorite_items": 2,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Camila Cabello",
@@ -1384,7 +1414,7 @@
       "favorite_items": 2,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Lloyd",
@@ -1392,7 +1422,7 @@
       "favorite_items": 2,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Nelly Furtado",
@@ -1400,7 +1430,7 @@
       "favorite_items": 2,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Tamia",
@@ -1408,7 +1438,7 @@
       "favorite_items": 2,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Blackstreet",
@@ -1416,15 +1446,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
-    },
-    {
-      "label": "Bow Wow",
-      "items": 2,
-      "favorite_items": 1,
-      "other_items": 1,
-      "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Busta Rhymes",
@@ -1432,7 +1454,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Cherish",
@@ -1440,7 +1462,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Eve",
@@ -1448,7 +1470,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Jennifer Lopez",
@@ -1456,7 +1478,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Juelz Santana",
@@ -1464,7 +1486,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Keyshia Cole",
@@ -1472,7 +1494,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Lil Jon & The East Side Boyz",
@@ -1480,7 +1502,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Nate Dogg",
@@ -1488,7 +1510,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Next",
@@ -1496,7 +1518,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Obie Trice",
@@ -1504,7 +1526,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Plies",
@@ -1512,7 +1534,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Pretty Ricky",
@@ -1520,7 +1542,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Puff Daddy & The Family",
@@ -1528,7 +1550,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Rick Ross",
@@ -1536,7 +1558,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Ruff Ryders",
@@ -1544,7 +1566,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Talib Kweli",
@@ -1552,7 +1574,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "The Pussycat Dolls",
@@ -1560,7 +1582,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "The Roots",
@@ -1568,7 +1590,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Yo Gotti",
@@ -1576,7 +1598,7 @@
       "favorite_items": 1,
       "other_items": 1,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "21 Savage, Offset & Metro Boomin",
@@ -1859,14 +1881,6 @@
       "favorite_lift_over_library": 0.0
     },
     {
-      "label": "The LOX",
-      "items": 2,
-      "favorite_items": 0,
-      "other_items": 2,
-      "favorite_share": 0.0,
-      "favorite_lift_over_library": 0.0
-    },
-    {
       "label": "Tiny Meat Gang",
       "items": 2,
       "favorite_items": 0,
@@ -1944,7 +1958,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Atmosphere, Slug & Ant",
@@ -1952,7 +1966,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Bastille",
@@ -1960,7 +1974,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Black Rob",
@@ -1968,7 +1982,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Blackstreet & Mase",
@@ -1976,7 +1990,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Blaque",
@@ -1984,7 +1998,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Blu Cantrell",
@@ -1992,7 +2006,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Brownstone",
@@ -2000,7 +2014,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Calvin Harris & Rihanna",
@@ -2008,7 +2022,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Camp Lo",
@@ -2016,7 +2030,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Chiddy Bang",
@@ -2024,7 +2038,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Chingy featuring Tyrese",
@@ -2032,7 +2046,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Colby O'Donis",
@@ -2040,7 +2054,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "De La Soul",
@@ -2048,7 +2062,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Dru Hill",
@@ -2056,7 +2070,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Faith Evans",
@@ -2064,7 +2078,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Field Mob",
@@ -2072,7 +2086,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Ghostface Killah",
@@ -2080,7 +2094,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Gorillaz & De La Soul",
@@ -2088,7 +2102,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Grits",
@@ -2096,7 +2110,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Heavy D & The Boyz",
@@ -2104,7 +2118,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Horace Brown",
@@ -2112,7 +2126,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Houston, Nate Dogg, I-20 & Chingy",
@@ -2120,7 +2134,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "J. Cole & Lil Baby",
@@ -2128,7 +2142,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Jay Sean",
@@ -2136,7 +2150,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Jeezy",
@@ -2144,7 +2158,15 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
+    },
+    {
+      "label": "KAYTRANADA",
+      "items": 1,
+      "favorite_items": 1,
+      "other_items": 0,
+      "favorite_share": 1.0,
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Kurupt",
@@ -2152,7 +2174,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Kurupt, Nate Dogg & Shade Sheist",
@@ -2160,7 +2182,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Lil' Mo",
@@ -2168,7 +2190,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Limp Bizkit",
@@ -2176,7 +2198,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Lloyd featuring Lil Wayne",
@@ -2184,7 +2206,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Mac Dre",
@@ -2192,7 +2214,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Mase & Mysonne",
@@ -2200,7 +2222,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "McGruff",
@@ -2208,7 +2230,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Monifah",
@@ -2216,7 +2238,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Mos Def",
@@ -2224,7 +2246,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Mos Def & Pharoahe Monch",
@@ -2232,7 +2254,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Musiq Soulchild",
@@ -2240,7 +2262,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Nappy Roots",
@@ -2248,7 +2270,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Nicole",
@@ -2256,7 +2278,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Nina Sky",
@@ -2264,7 +2286,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Nivea",
@@ -2272,7 +2294,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Paula DeAnda",
@@ -2280,7 +2302,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Robin Schulz",
@@ -2288,7 +2310,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Ryan Leslie",
@@ -2296,7 +2318,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "SWV",
@@ -2304,7 +2326,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Shareefa",
@@ -2312,7 +2334,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Styles & Pharoahe Monch",
@@ -2320,7 +2342,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "T-Pain & Trae tha Truth",
@@ -2328,7 +2350,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "TLC",
@@ -2336,7 +2358,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Tanto Metro & Devonte",
@@ -2344,7 +2366,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Total Featuring Mase",
@@ -2352,7 +2374,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Warren G",
@@ -2360,7 +2382,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Wayne Wonder",
@@ -2368,7 +2390,7 @@
       "favorite_items": 1,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "3LW",
@@ -2699,6 +2721,14 @@
       "favorite_lift_over_library": 0.0
     },
     {
+      "label": "Bubba Sparxxx",
+      "items": 1,
+      "favorite_items": 0,
+      "other_items": 1,
+      "favorite_share": 0.0,
+      "favorite_lift_over_library": 0.0
+    },
+    {
       "label": "Busta Rhymes & Mariah Carey",
       "items": 1,
       "favorite_items": 0,
@@ -2780,6 +2810,14 @@
     },
     {
       "label": "Chris Messan",
+      "items": 1,
+      "favorite_items": 0,
+      "other_items": 1,
+      "favorite_share": 0.0,
+      "favorite_lift_over_library": 0.0
+    },
+    {
+      "label": "Christina Milian featuring Young Jeezy",
       "items": 1,
       "favorite_items": 0,
       "other_items": 1,
@@ -3012,6 +3050,14 @@
     },
     {
       "label": "Estelle",
+      "items": 1,
+      "favorite_items": 0,
+      "other_items": 1,
+      "favorite_share": 0.0,
+      "favorite_lift_over_library": 0.0
+    },
+    {
+      "label": "Faith Evans Featuring Loon",
       "items": 1,
       "favorite_items": 0,
       "other_items": 1,
@@ -3779,6 +3825,14 @@
       "favorite_lift_over_library": 0.0
     },
     {
+      "label": "N.O.R.E.",
+      "items": 1,
+      "favorite_items": 0,
+      "other_items": 1,
+      "favorite_share": 0.0,
+      "favorite_lift_over_library": 0.0
+    },
+    {
       "label": "Natasha Bedingfield",
       "items": 1,
       "favorite_items": 0,
@@ -4482,23 +4536,23 @@
       "favorite_items": 12,
       "other_items": 18,
       "favorite_share": 0.4,
-      "favorite_lift_over_library": 2.635
-    },
-    {
-      "label": "Donell Jones",
-      "items": 11,
-      "favorite_items": 6,
-      "other_items": 5,
-      "favorite_share": 0.5455,
-      "favorite_lift_over_library": 3.594
+      "favorite_lift_over_library": 2.63
     },
     {
       "label": "Fabolous",
-      "items": 10,
-      "favorite_items": 6,
+      "items": 11,
+      "favorite_items": 7,
       "other_items": 4,
-      "favorite_share": 0.6,
-      "favorite_lift_over_library": 3.953
+      "favorite_share": 0.6364,
+      "favorite_lift_over_library": 4.184
+    },
+    {
+      "label": "Donell Jones",
+      "items": 12,
+      "favorite_items": 6,
+      "other_items": 6,
+      "favorite_share": 0.5,
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Ludacris",
@@ -4506,7 +4560,7 @@
       "favorite_items": 3,
       "other_items": 9,
       "favorite_share": 0.25,
-      "favorite_lift_over_library": 1.647
+      "favorite_lift_over_library": 1.644
     },
     {
       "label": "J. Cole",
@@ -4514,7 +4568,7 @@
       "favorite_items": 3,
       "other_items": 7,
       "favorite_share": 0.3,
-      "favorite_lift_over_library": 1.976
+      "favorite_lift_over_library": 1.972
     },
     {
       "label": "Nas",
@@ -4522,7 +4576,7 @@
       "favorite_items": 3,
       "other_items": 6,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "Ciara",
@@ -4530,7 +4584,7 @@
       "favorite_items": 3,
       "other_items": 3,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Sean Paul",
@@ -4538,7 +4592,7 @@
       "favorite_items": 3,
       "other_items": 3,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "HEWGOE",
@@ -4546,7 +4600,7 @@
       "favorite_items": 3,
       "other_items": 2,
       "favorite_share": 0.6,
-      "favorite_lift_over_library": 3.953
+      "favorite_lift_over_library": 3.945
     },
     {
       "label": "Drake",
@@ -4554,7 +4608,7 @@
       "favorite_items": 2,
       "other_items": 20,
       "favorite_share": 0.0909,
-      "favorite_lift_over_library": 0.599
+      "favorite_lift_over_library": 0.598
     },
     {
       "label": "Kanye West",
@@ -4562,7 +4616,7 @@
       "favorite_items": 2,
       "other_items": 17,
       "favorite_share": 0.1053,
-      "favorite_lift_over_library": 0.694
+      "favorite_lift_over_library": 0.692
     },
     {
       "label": "50 Cent",
@@ -4570,15 +4624,15 @@
       "favorite_items": 2,
       "other_items": 12,
       "favorite_share": 0.1429,
-      "favorite_lift_over_library": 0.941
+      "favorite_lift_over_library": 0.94
     },
     {
       "label": "Big Punisher",
-      "items": 7,
+      "items": 8,
       "favorite_items": 2,
-      "other_items": 5,
-      "favorite_share": 0.2857,
-      "favorite_lift_over_library": 1.882
+      "other_items": 6,
+      "favorite_share": 0.25,
+      "favorite_lift_over_library": 1.644
     },
     {
       "label": "Ginuwine",
@@ -4586,7 +4640,7 @@
       "favorite_items": 2,
       "other_items": 5,
       "favorite_share": 0.2857,
-      "favorite_lift_over_library": 1.882
+      "favorite_lift_over_library": 1.878
     },
     {
       "label": "Sleepy Hallow",
@@ -4594,7 +4648,7 @@
       "favorite_items": 2,
       "other_items": 5,
       "favorite_share": 0.2857,
-      "favorite_lift_over_library": 1.882
+      "favorite_lift_over_library": 1.878
     },
     {
       "label": "2Pac",
@@ -4602,7 +4656,7 @@
       "favorite_items": 2,
       "other_items": 4,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "Outkast",
@@ -4610,7 +4664,7 @@
       "favorite_items": 2,
       "other_items": 4,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "Trey Songz",
@@ -4618,7 +4672,7 @@
       "favorite_items": 2,
       "other_items": 4,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "AZ",
@@ -4626,7 +4680,7 @@
       "favorite_items": 2,
       "other_items": 3,
       "favorite_share": 0.4,
-      "favorite_lift_over_library": 2.635
+      "favorite_lift_over_library": 2.63
     },
     {
       "label": "ScHoolboy Q",
@@ -4634,7 +4688,7 @@
       "favorite_items": 2,
       "other_items": 3,
       "favorite_share": 0.4,
-      "favorite_lift_over_library": 2.635
+      "favorite_lift_over_library": 2.63
     },
     {
       "label": "Snoop Dogg",
@@ -4642,7 +4696,7 @@
       "favorite_items": 2,
       "other_items": 3,
       "favorite_share": 0.4,
-      "favorite_lift_over_library": 2.635
+      "favorite_lift_over_library": 2.63
     },
     {
       "label": "Wale",
@@ -4650,7 +4704,7 @@
       "favorite_items": 2,
       "other_items": 2,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Timbaland",
@@ -4658,7 +4712,7 @@
       "favorite_items": 2,
       "other_items": 1,
       "favorite_share": 0.6667,
-      "favorite_lift_over_library": 4.392
+      "favorite_lift_over_library": 4.383
     },
     {
       "label": "Amerie",
@@ -4666,7 +4720,7 @@
       "favorite_items": 2,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Camila Cabello",
@@ -4674,7 +4728,7 @@
       "favorite_items": 2,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Lloyd",
@@ -4682,7 +4736,7 @@
       "favorite_items": 2,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Nelly Furtado",
@@ -4690,7 +4744,7 @@
       "favorite_items": 2,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Tamia",
@@ -4698,7 +4752,7 @@
       "favorite_items": 2,
       "other_items": 0,
       "favorite_share": 1.0,
-      "favorite_lift_over_library": 6.588
+      "favorite_lift_over_library": 6.575
     },
     {
       "label": "Chris Brown",
@@ -4706,7 +4760,7 @@
       "favorite_items": 1,
       "other_items": 10,
       "favorite_share": 0.0909,
-      "favorite_lift_over_library": 0.599
+      "favorite_lift_over_library": 0.598
     },
     {
       "label": "Big Sean",
@@ -4714,7 +4768,7 @@
       "favorite_items": 1,
       "other_items": 9,
       "favorite_share": 0.1,
-      "favorite_lift_over_library": 0.659
+      "favorite_lift_over_library": 0.657
     },
     {
       "label": "Rihanna",
@@ -4722,7 +4776,7 @@
       "favorite_items": 1,
       "other_items": 9,
       "favorite_share": 0.1,
-      "favorite_lift_over_library": 0.659
+      "favorite_lift_over_library": 0.657
     },
     {
       "label": "Ariana Grande",
@@ -4730,7 +4784,7 @@
       "favorite_items": 1,
       "other_items": 7,
       "favorite_share": 0.125,
-      "favorite_lift_over_library": 0.823
+      "favorite_lift_over_library": 0.822
     },
     {
       "label": "Kodak Black",
@@ -4738,7 +4792,7 @@
       "favorite_items": 1,
       "other_items": 7,
       "favorite_share": 0.125,
-      "favorite_lift_over_library": 0.823
+      "favorite_lift_over_library": 0.822
     },
     {
       "label": "DMX",
@@ -4746,7 +4800,7 @@
       "favorite_items": 1,
       "other_items": 6,
       "favorite_share": 0.1429,
-      "favorite_lift_over_library": 0.941
+      "favorite_lift_over_library": 0.94
     },
     {
       "label": "Lil Wayne",
@@ -4754,7 +4808,7 @@
       "favorite_items": 1,
       "other_items": 6,
       "favorite_share": 0.1429,
-      "favorite_lift_over_library": 0.941
+      "favorite_lift_over_library": 0.94
     },
     {
       "label": "Big Sean & Metro Boomin",
@@ -4762,7 +4816,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "Jadakiss",
@@ -4770,7 +4824,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "Lloyd Banks",
@@ -4778,7 +4832,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "Mac Miller",
@@ -4786,7 +4840,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "Meek Mill",
@@ -4794,17 +4848,17 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     }
   ],
   "favorite_share_artists_min_5_items": [
     {
       "label": "Fabolous",
-      "items": 10,
-      "favorite_items": 6,
+      "items": 11,
+      "favorite_items": 7,
       "other_items": 4,
-      "favorite_share": 0.6,
-      "favorite_lift_over_library": 3.953
+      "favorite_share": 0.6364,
+      "favorite_lift_over_library": 4.184
     },
     {
       "label": "HEWGOE",
@@ -4812,15 +4866,15 @@
       "favorite_items": 3,
       "other_items": 2,
       "favorite_share": 0.6,
-      "favorite_lift_over_library": 3.953
+      "favorite_lift_over_library": 3.945
     },
     {
       "label": "Donell Jones",
-      "items": 11,
+      "items": 12,
       "favorite_items": 6,
-      "other_items": 5,
-      "favorite_share": 0.5455,
-      "favorite_lift_over_library": 3.594
+      "other_items": 6,
+      "favorite_share": 0.5,
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Ciara",
@@ -4828,7 +4882,7 @@
       "favorite_items": 3,
       "other_items": 3,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Sean Paul",
@@ -4836,7 +4890,7 @@
       "favorite_items": 3,
       "other_items": 3,
       "favorite_share": 0.5,
-      "favorite_lift_over_library": 3.294
+      "favorite_lift_over_library": 3.287
     },
     {
       "label": "Mase",
@@ -4844,7 +4898,7 @@
       "favorite_items": 12,
       "other_items": 18,
       "favorite_share": 0.4,
-      "favorite_lift_over_library": 2.635
+      "favorite_lift_over_library": 2.63
     },
     {
       "label": "AZ",
@@ -4852,7 +4906,7 @@
       "favorite_items": 2,
       "other_items": 3,
       "favorite_share": 0.4,
-      "favorite_lift_over_library": 2.635
+      "favorite_lift_over_library": 2.63
     },
     {
       "label": "ScHoolboy Q",
@@ -4860,7 +4914,7 @@
       "favorite_items": 2,
       "other_items": 3,
       "favorite_share": 0.4,
-      "favorite_lift_over_library": 2.635
+      "favorite_lift_over_library": 2.63
     },
     {
       "label": "Snoop Dogg",
@@ -4868,7 +4922,7 @@
       "favorite_items": 2,
       "other_items": 3,
       "favorite_share": 0.4,
-      "favorite_lift_over_library": 2.635
+      "favorite_lift_over_library": 2.63
     },
     {
       "label": "Nas",
@@ -4876,7 +4930,7 @@
       "favorite_items": 3,
       "other_items": 6,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "2Pac",
@@ -4884,7 +4938,7 @@
       "favorite_items": 2,
       "other_items": 4,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "Outkast",
@@ -4892,7 +4946,7 @@
       "favorite_items": 2,
       "other_items": 4,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "Trey Songz",
@@ -4900,7 +4954,7 @@
       "favorite_items": 2,
       "other_items": 4,
       "favorite_share": 0.3333,
-      "favorite_lift_over_library": 2.196
+      "favorite_lift_over_library": 2.191
     },
     {
       "label": "J. Cole",
@@ -4908,15 +4962,7 @@
       "favorite_items": 3,
       "other_items": 7,
       "favorite_share": 0.3,
-      "favorite_lift_over_library": 1.976
-    },
-    {
-      "label": "Big Punisher",
-      "items": 7,
-      "favorite_items": 2,
-      "other_items": 5,
-      "favorite_share": 0.2857,
-      "favorite_lift_over_library": 1.882
+      "favorite_lift_over_library": 1.972
     },
     {
       "label": "Ginuwine",
@@ -4924,7 +4970,7 @@
       "favorite_items": 2,
       "other_items": 5,
       "favorite_share": 0.2857,
-      "favorite_lift_over_library": 1.882
+      "favorite_lift_over_library": 1.878
     },
     {
       "label": "Sleepy Hallow",
@@ -4932,7 +4978,7 @@
       "favorite_items": 2,
       "other_items": 5,
       "favorite_share": 0.2857,
-      "favorite_lift_over_library": 1.882
+      "favorite_lift_over_library": 1.878
     },
     {
       "label": "Ludacris",
@@ -4940,7 +4986,15 @@
       "favorite_items": 3,
       "other_items": 9,
       "favorite_share": 0.25,
-      "favorite_lift_over_library": 1.647
+      "favorite_lift_over_library": 1.644
+    },
+    {
+      "label": "Big Punisher",
+      "items": 8,
+      "favorite_items": 2,
+      "other_items": 6,
+      "favorite_share": 0.25,
+      "favorite_lift_over_library": 1.644
     },
     {
       "label": "Flatbush Zombies",
@@ -4948,7 +5002,7 @@
       "favorite_items": 1,
       "other_items": 4,
       "favorite_share": 0.2,
-      "favorite_lift_over_library": 1.318
+      "favorite_lift_over_library": 1.315
     },
     {
       "label": "Ja Rule",
@@ -4956,7 +5010,7 @@
       "favorite_items": 1,
       "other_items": 4,
       "favorite_share": 0.2,
-      "favorite_lift_over_library": 1.318
+      "favorite_lift_over_library": 1.315
     },
     {
       "label": "Big Sean & Metro Boomin",
@@ -4964,7 +5018,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "Jadakiss",
@@ -4972,7 +5026,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "Lloyd Banks",
@@ -4980,7 +5034,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "Mac Miller",
@@ -4988,7 +5042,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "Meek Mill",
@@ -4996,7 +5050,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "T-Pain",
@@ -5004,7 +5058,7 @@
       "favorite_items": 1,
       "other_items": 5,
       "favorite_share": 0.1667,
-      "favorite_lift_over_library": 1.098
+      "favorite_lift_over_library": 1.096
     },
     {
       "label": "50 Cent",
@@ -5012,7 +5066,7 @@
       "favorite_items": 2,
       "other_items": 12,
       "favorite_share": 0.1429,
-      "favorite_lift_over_library": 0.941
+      "favorite_lift_over_library": 0.94
     },
     {
       "label": "DMX",
@@ -5020,7 +5074,7 @@
       "favorite_items": 1,
       "other_items": 6,
       "favorite_share": 0.1429,
-      "favorite_lift_over_library": 0.941
+      "favorite_lift_over_library": 0.94
     },
     {
       "label": "Lil Wayne",
@@ -5028,7 +5082,7 @@
       "favorite_items": 1,
       "other_items": 6,
       "favorite_share": 0.1429,
-      "favorite_lift_over_library": 0.941
+      "favorite_lift_over_library": 0.94
     },
     {
       "label": "Ariana Grande",
@@ -5036,7 +5090,7 @@
       "favorite_items": 1,
       "other_items": 7,
       "favorite_share": 0.125,
-      "favorite_lift_over_library": 0.823
+      "favorite_lift_over_library": 0.822
     },
     {
       "label": "Kodak Black",
@@ -5044,7 +5098,7 @@
       "favorite_items": 1,
       "other_items": 7,
       "favorite_share": 0.125,
-      "favorite_lift_over_library": 0.823
+      "favorite_lift_over_library": 0.822
     },
     {
       "label": "Kanye West",
@@ -5052,7 +5106,7 @@
       "favorite_items": 2,
       "other_items": 17,
       "favorite_share": 0.1053,
-      "favorite_lift_over_library": 0.694
+      "favorite_lift_over_library": 0.692
     },
     {
       "label": "Big Sean",
@@ -5060,7 +5114,7 @@
       "favorite_items": 1,
       "other_items": 9,
       "favorite_share": 0.1,
-      "favorite_lift_over_library": 0.659
+      "favorite_lift_over_library": 0.657
     },
     {
       "label": "Rihanna",
@@ -5068,7 +5122,7 @@
       "favorite_items": 1,
       "other_items": 9,
       "favorite_share": 0.1,
-      "favorite_lift_over_library": 0.659
+      "favorite_lift_over_library": 0.657
     },
     {
       "label": "Drake",
@@ -5076,7 +5130,7 @@
       "favorite_items": 2,
       "other_items": 20,
       "favorite_share": 0.0909,
-      "favorite_lift_over_library": 0.599
+      "favorite_lift_over_library": 0.598
     },
     {
       "label": "Chris Brown",
@@ -5084,7 +5138,7 @@
       "favorite_items": 1,
       "other_items": 10,
       "favorite_share": 0.0909,
-      "favorite_lift_over_library": 0.599
+      "favorite_lift_over_library": 0.598
     },
     {
       "label": "BigBabyDrake",
@@ -5142,7 +5196,7 @@
     },
     {
       "credit": "T-Pain",
-      "items": 7,
+      "items": 8,
       "favorites": 3
     },
     {
@@ -5204,6 +5258,11 @@
       "credit": "Keri Hilson",
       "items": 2,
       "favorites": 2
+    },
+    {
+      "credit": "Chris Brown",
+      "items": 8,
+      "favorites": 1
     },
     {
       "credit": "Lil' Kim",
@@ -5312,11 +5371,6 @@
     },
     {
       "credit": "Shawnna",
-      "items": 2,
-      "favorites": 1
-    },
-    {
-      "credit": "Usher",
       "items": 2,
       "favorites": 1
     }
@@ -5656,206 +5710,206 @@
     ]
   },
   "audit_genre_comparison": {
-    "favorite_known": 158,
-    "other_known": 361,
+    "favorite_known": 160,
+    "other_known": 370,
     "features": [
       {
         "feature": "hip-hop",
         "favorite_count": 91,
-        "other_count": 230,
-        "favorite_rate": 0.5759,
-        "other_rate": 0.6371,
-        "favorite_vs_other_lift": 0.904
+        "other_count": 231,
+        "favorite_rate": 0.5687,
+        "other_rate": 0.6243,
+        "favorite_vs_other_lift": 0.911
       },
       {
         "feature": "r&b",
         "favorite_count": 42,
         "other_count": 81,
-        "favorite_rate": 0.2658,
-        "other_rate": 0.2244,
-        "favorite_vs_other_lift": 1.184
+        "favorite_rate": 0.2625,
+        "other_rate": 0.2189,
+        "favorite_vs_other_lift": 1.199
       },
       {
         "feature": "r&b crossover",
         "favorite_count": 36,
         "other_count": 61,
-        "favorite_rate": 0.2278,
-        "other_rate": 0.169,
-        "favorite_vs_other_lift": 1.348
+        "favorite_rate": 0.225,
+        "other_rate": 0.1649,
+        "favorite_vs_other_lift": 1.364
       },
       {
         "feature": "contemporary r&b",
         "favorite_count": 21,
-        "other_count": 36,
-        "favorite_rate": 0.1329,
-        "other_rate": 0.0997,
-        "favorite_vs_other_lift": 1.333
+        "other_count": 38,
+        "favorite_rate": 0.1313,
+        "other_rate": 0.1027,
+        "favorite_vs_other_lift": 1.278
       },
       {
         "feature": "east coast rap",
         "favorite_count": 20,
-        "other_count": 48,
-        "favorite_rate": 0.1266,
-        "other_rate": 0.133,
-        "favorite_vs_other_lift": 0.952
+        "other_count": 50,
+        "favorite_rate": 0.125,
+        "other_rate": 0.1351,
+        "favorite_vs_other_lift": 0.925
       },
       {
         "feature": "hip-hop crossover",
         "favorite_count": 19,
         "other_count": 24,
-        "favorite_rate": 0.1203,
-        "other_rate": 0.0665,
-        "favorite_vs_other_lift": 1.809
+        "favorite_rate": 0.1187,
+        "other_rate": 0.0649,
+        "favorite_vs_other_lift": 1.829
       },
       {
         "feature": "pop",
         "favorite_count": 14,
-        "other_count": 33,
-        "favorite_rate": 0.0886,
-        "other_rate": 0.0914,
-        "favorite_vs_other_lift": 0.969
+        "other_count": 34,
+        "favorite_rate": 0.0875,
+        "other_rate": 0.0919,
+        "favorite_vs_other_lift": 0.952
       },
       {
         "feature": "southern rap",
         "favorite_count": 11,
         "other_count": 18,
-        "favorite_rate": 0.0696,
-        "other_rate": 0.0499,
-        "favorite_vs_other_lift": 1.395
+        "favorite_rate": 0.0688,
+        "other_rate": 0.0486,
+        "favorite_vs_other_lift": 1.416
       },
       {
         "feature": "dance-pop",
         "favorite_count": 10,
         "other_count": 19,
-        "favorite_rate": 0.0633,
-        "other_rate": 0.0526,
-        "favorite_vs_other_lift": 1.203
+        "favorite_rate": 0.0625,
+        "other_rate": 0.0514,
+        "favorite_vs_other_lift": 1.216
       },
       {
         "feature": "pop rap",
         "favorite_count": 5,
         "other_count": 16,
-        "favorite_rate": 0.0316,
-        "other_rate": 0.0443,
-        "favorite_vs_other_lift": 0.713
+        "favorite_rate": 0.0312,
+        "other_rate": 0.0432,
+        "favorite_vs_other_lift": 0.722
       },
       {
         "feature": "dance",
         "favorite_count": 5,
         "other_count": 3,
-        "favorite_rate": 0.0316,
-        "other_rate": 0.0083,
-        "favorite_vs_other_lift": 3.807
+        "favorite_rate": 0.0312,
+        "other_rate": 0.0081,
+        "favorite_vs_other_lift": 3.852
       },
       {
         "feature": "west coast rap",
         "favorite_count": 4,
         "other_count": 15,
-        "favorite_rate": 0.0253,
-        "other_rate": 0.0416,
-        "favorite_vs_other_lift": 0.608
+        "favorite_rate": 0.025,
+        "other_rate": 0.0405,
+        "favorite_vs_other_lift": 0.617
       },
       {
         "feature": "trap",
         "favorite_count": 4,
         "other_count": 12,
-        "favorite_rate": 0.0253,
-        "other_rate": 0.0332,
-        "favorite_vs_other_lift": 0.762
+        "favorite_rate": 0.025,
+        "other_rate": 0.0324,
+        "favorite_vs_other_lift": 0.772
+      },
+      {
+        "feature": "r&b/soul",
+        "favorite_count": 4,
+        "other_count": 10,
+        "favorite_rate": 0.025,
+        "other_rate": 0.027,
+        "favorite_vs_other_lift": 0.926
       },
       {
         "feature": "dancehall",
         "favorite_count": 4,
         "other_count": 5,
-        "favorite_rate": 0.0253,
-        "other_rate": 0.0139,
-        "favorite_vs_other_lift": 1.82
-      },
-      {
-        "feature": "r&b/soul",
-        "favorite_count": 4,
-        "other_count": 5,
-        "favorite_rate": 0.0253,
-        "other_rate": 0.0139,
-        "favorite_vs_other_lift": 1.82
+        "favorite_rate": 0.025,
+        "other_rate": 0.0135,
+        "favorite_vs_other_lift": 1.852
       },
       {
         "feature": "funk crossover",
         "favorite_count": 4,
         "other_count": 1,
-        "favorite_rate": 0.0253,
-        "other_rate": 0.0028,
-        "favorite_vs_other_lift": 9.036
+        "favorite_rate": 0.025,
+        "other_rate": 0.0027,
+        "favorite_vs_other_lift": 9.259
+      },
+      {
+        "feature": "hip-hop/rap",
+        "favorite_count": 3,
+        "other_count": 9,
+        "favorite_rate": 0.0187,
+        "other_rate": 0.0243,
+        "favorite_vs_other_lift": 0.77
       },
       {
         "feature": "hardcore rap",
         "favorite_count": 3,
-        "other_count": 6,
-        "favorite_rate": 0.019,
-        "other_rate": 0.0166,
-        "favorite_vs_other_lift": 1.145
+        "other_count": 7,
+        "favorite_rate": 0.0187,
+        "other_rate": 0.0189,
+        "favorite_vs_other_lift": 0.989
       },
       {
         "feature": "alternative rap",
         "favorite_count": 3,
         "other_count": 2,
-        "favorite_rate": 0.019,
-        "other_rate": 0.0055,
-        "favorite_vs_other_lift": 3.455
+        "favorite_rate": 0.0187,
+        "other_rate": 0.0054,
+        "favorite_vs_other_lift": 3.463
       },
       {
         "feature": "house",
         "favorite_count": 3,
         "other_count": 2,
-        "favorite_rate": 0.019,
-        "other_rate": 0.0055,
-        "favorite_vs_other_lift": 3.455
+        "favorite_rate": 0.0187,
+        "other_rate": 0.0054,
+        "favorite_vs_other_lift": 3.463
       },
       {
         "feature": "dancehall crossover",
         "favorite_count": 2,
         "other_count": 6,
-        "favorite_rate": 0.0127,
-        "other_rate": 0.0166,
-        "favorite_vs_other_lift": 0.765
-      },
-      {
-        "feature": "hip-hop/rap",
-        "favorite_count": 2,
-        "other_count": 4,
-        "favorite_rate": 0.0127,
-        "other_rate": 0.0111,
-        "favorite_vs_other_lift": 1.144
+        "favorite_rate": 0.0125,
+        "other_rate": 0.0162,
+        "favorite_vs_other_lift": 0.772
       },
       {
         "feature": "reggae",
         "favorite_count": 2,
         "other_count": 3,
-        "favorite_rate": 0.0127,
-        "other_rate": 0.0083,
-        "favorite_vs_other_lift": 1.53
+        "favorite_rate": 0.0125,
+        "other_rate": 0.0081,
+        "favorite_vs_other_lift": 1.543
       },
       {
         "feature": "conscious rap",
         "favorite_count": 2,
         "other_count": 2,
-        "favorite_rate": 0.0127,
-        "other_rate": 0.0055,
-        "favorite_vs_other_lift": 2.309
+        "favorite_rate": 0.0125,
+        "other_rate": 0.0054,
+        "favorite_vs_other_lift": 2.315
       },
       {
         "feature": "gangsta rap",
         "favorite_count": 2,
         "other_count": 1,
-        "favorite_rate": 0.0127,
-        "other_rate": 0.0028,
-        "favorite_vs_other_lift": 4.536
+        "favorite_rate": 0.0125,
+        "other_rate": 0.0027,
+        "favorite_vs_other_lift": 4.63
       },
       {
         "feature": "alternative",
         "favorite_count": 2,
         "other_count": 0,
-        "favorite_rate": 0.0127,
+        "favorite_rate": 0.0125,
         "other_rate": 0.0,
         "favorite_vs_other_lift": null
       },
@@ -5864,40 +5918,48 @@
         "favorite_count": 1,
         "other_count": 7,
         "favorite_rate": 0.0063,
-        "other_rate": 0.0194,
-        "favorite_vs_other_lift": 0.325
+        "other_rate": 0.0189,
+        "favorite_vs_other_lift": 0.333
+      },
+      {
+        "feature": "electronic",
+        "favorite_count": 1,
+        "other_count": 4,
+        "favorite_rate": 0.0063,
+        "other_rate": 0.0108,
+        "favorite_vs_other_lift": 0.583
       },
       {
         "feature": "trap soul",
         "favorite_count": 1,
         "other_count": 3,
         "favorite_rate": 0.0063,
-        "other_rate": 0.0083,
-        "favorite_vs_other_lift": 0.759
+        "other_rate": 0.0081,
+        "favorite_vs_other_lift": 0.778
       },
       {
         "feature": "pop crossover",
         "favorite_count": 1,
         "other_count": 2,
         "favorite_rate": 0.0063,
-        "other_rate": 0.0055,
-        "favorite_vs_other_lift": 1.145
+        "other_rate": 0.0054,
+        "favorite_vs_other_lift": 1.167
       },
       {
         "feature": "g-funk",
         "favorite_count": 1,
         "other_count": 1,
         "favorite_rate": 0.0063,
-        "other_rate": 0.0028,
-        "favorite_vs_other_lift": 2.25
+        "other_rate": 0.0027,
+        "favorite_vs_other_lift": 2.333
       },
       {
         "feature": "neo-soul",
         "favorite_count": 1,
         "other_count": 1,
         "favorite_rate": 0.0063,
-        "other_rate": 0.0028,
-        "favorite_vs_other_lift": 2.25
+        "other_rate": 0.0027,
+        "favorite_vs_other_lift": 2.333
       },
       {
         "feature": "christian hip-hop",
@@ -5932,11 +5994,11 @@
         "favorite_vs_other_lift": null
       },
       {
-        "feature": "electronic",
+        "feature": "rock",
         "favorite_count": 0,
         "other_count": 4,
         "favorite_rate": 0.0,
-        "other_rate": 0.0111,
+        "other_rate": 0.0108,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -5944,7 +6006,15 @@
         "favorite_count": 0,
         "other_count": 4,
         "favorite_rate": 0.0,
-        "other_rate": 0.0111,
+        "other_rate": 0.0108,
+        "favorite_vs_other_lift": 0.0
+      },
+      {
+        "feature": "dirty south",
+        "favorite_count": 0,
+        "other_count": 2,
+        "favorite_rate": 0.0,
+        "other_rate": 0.0054,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -5952,7 +6022,7 @@
         "favorite_count": 0,
         "other_count": 2,
         "favorite_rate": 0.0,
-        "other_rate": 0.0055,
+        "other_rate": 0.0054,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -5960,7 +6030,7 @@
         "favorite_count": 0,
         "other_count": 2,
         "favorite_rate": 0.0,
-        "other_rate": 0.0055,
+        "other_rate": 0.0054,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -5968,7 +6038,7 @@
         "favorite_count": 0,
         "other_count": 2,
         "favorite_rate": 0.0,
-        "other_rate": 0.0055,
+        "other_rate": 0.0054,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -5976,7 +6046,7 @@
         "favorite_count": 0,
         "other_count": 2,
         "favorite_rate": 0.0,
-        "other_rate": 0.0055,
+        "other_rate": 0.0054,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -5984,7 +6054,7 @@
         "favorite_count": 0,
         "other_count": 2,
         "favorite_rate": 0.0,
-        "other_rate": 0.0055,
+        "other_rate": 0.0054,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -5992,7 +6062,7 @@
         "favorite_count": 0,
         "other_count": 1,
         "favorite_rate": 0.0,
-        "other_rate": 0.0028,
+        "other_rate": 0.0027,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -6000,7 +6070,15 @@
         "favorite_count": 0,
         "other_count": 1,
         "favorite_rate": 0.0,
-        "other_rate": 0.0028,
+        "other_rate": 0.0027,
+        "favorite_vs_other_lift": 0.0
+      },
+      {
+        "feature": "country",
+        "favorite_count": 0,
+        "other_count": 1,
+        "favorite_rate": 0.0,
+        "other_rate": 0.0027,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -6008,7 +6086,7 @@
         "favorite_count": 0,
         "other_count": 1,
         "favorite_rate": 0.0,
-        "other_rate": 0.0028,
+        "other_rate": 0.0027,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -6016,15 +6094,7 @@
         "favorite_count": 0,
         "other_count": 1,
         "favorite_rate": 0.0,
-        "other_rate": 0.0028,
-        "favorite_vs_other_lift": 0.0
-      },
-      {
-        "feature": "dirty south",
-        "favorite_count": 0,
-        "other_count": 1,
-        "favorite_rate": 0.0,
-        "other_rate": 0.0028,
+        "other_rate": 0.0027,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -6032,7 +6102,7 @@
         "favorite_count": 0,
         "other_count": 1,
         "favorite_rate": 0.0,
-        "other_rate": 0.0028,
+        "other_rate": 0.0027,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -6040,7 +6110,7 @@
         "favorite_count": 0,
         "other_count": 1,
         "favorite_rate": 0.0,
-        "other_rate": 0.0028,
+        "other_rate": 0.0027,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -6048,7 +6118,15 @@
         "favorite_count": 0,
         "other_count": 1,
         "favorite_rate": 0.0,
-        "other_rate": 0.0028,
+        "other_rate": 0.0027,
+        "favorite_vs_other_lift": 0.0
+      },
+      {
+        "feature": "latin",
+        "favorite_count": 0,
+        "other_count": 1,
+        "favorite_rate": 0.0,
+        "other_rate": 0.0027,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -6056,15 +6134,15 @@
         "favorite_count": 0,
         "other_count": 1,
         "favorite_rate": 0.0,
-        "other_rate": 0.0028,
+        "other_rate": 0.0027,
         "favorite_vs_other_lift": 0.0
       },
       {
-        "feature": "rock",
+        "feature": "rap",
         "favorite_count": 0,
         "other_count": 1,
         "favorite_rate": 0.0,
-        "other_rate": 0.0028,
+        "other_rate": 0.0027,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -6072,7 +6150,7 @@
         "favorite_count": 0,
         "other_count": 1,
         "favorite_rate": 0.0,
-        "other_rate": 0.0028,
+        "other_rate": 0.0027,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -6080,7 +6158,7 @@
         "favorite_count": 0,
         "other_count": 1,
         "favorite_rate": 0.0,
-        "other_rate": 0.0028,
+        "other_rate": 0.0027,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -6088,7 +6166,7 @@
         "favorite_count": 0,
         "other_count": 1,
         "favorite_rate": 0.0,
-        "other_rate": 0.0028,
+        "other_rate": 0.0027,
         "favorite_vs_other_lift": 0.0
       },
       {
@@ -6096,7 +6174,15 @@
         "favorite_count": 0,
         "other_count": 1,
         "favorite_rate": 0.0,
-        "other_rate": 0.0028,
+        "other_rate": 0.0027,
+        "favorite_vs_other_lift": 0.0
+      },
+      {
+        "feature": "urbano latino",
+        "favorite_count": 0,
+        "other_count": 1,
+        "favorite_rate": 0.0,
+        "other_rate": 0.0027,
         "favorite_vs_other_lift": 0.0
       }
     ]
@@ -6258,24 +6344,24 @@
   "central_era_genre_families": [
     {
       "label": "Hip-hop/rap",
-      "items": 310,
+      "items": 313,
       "favorite_items": 72,
-      "other_items": 238,
-      "favorite_share": 0.2323
+      "other_items": 241,
+      "favorite_share": 0.23
     },
     {
       "label": "R&B/soul",
-      "items": 142,
+      "items": 146,
       "favorite_items": 43,
-      "other_items": 99,
-      "favorite_share": 0.3028
+      "other_items": 103,
+      "favorite_share": 0.2945
     },
     {
       "label": "Pop",
-      "items": 65,
+      "items": 66,
       "favorite_items": 15,
-      "other_items": 50,
-      "favorite_share": 0.2308
+      "other_items": 51,
+      "favorite_share": 0.2273
     },
     {
       "label": "Alternative/rock",
@@ -6313,6 +6399,13 @@
       "favorite_share": 0.0
     },
     {
+      "label": "Urbano latino",
+      "items": 1,
+      "favorite_items": 0,
+      "other_items": 1,
+      "favorite_share": 0.0
+    },
+    {
       "label": "Vocal",
       "items": 1,
       "favorite_items": 0,
@@ -6323,10 +6416,10 @@
   "other_known_year_genre_families": [
     {
       "label": "Hip-hop/rap",
-      "items": 477,
-      "favorite_items": 32,
+      "items": 478,
+      "favorite_items": 33,
       "other_items": 445,
-      "favorite_share": 0.0671
+      "favorite_share": 0.069
     },
     {
       "label": "Pop",
@@ -6344,10 +6437,10 @@
     },
     {
       "label": "Dance/electronic",
-      "items": 13,
-      "favorite_items": 2,
+      "items": 14,
+      "favorite_items": 3,
       "other_items": 11,
-      "favorite_share": 0.1538
+      "favorite_share": 0.2143
     },
     {
       "label": "Alternative/rock",
@@ -6488,9 +6581,9 @@
   },
   "historical_rating_cross_tab_current_groups": {
     "owned|other": 919,
-    "star|playlist-favorite": 143,
+    "star|playlist-favorite": 145,
     "owned|playlist-favorite": 24,
-    "added|other": 81,
+    "added|other": 90,
     "favorite|playlist-favorite": 11,
     "star|other": 4,
     "unknown|playlist-favorite": 2,

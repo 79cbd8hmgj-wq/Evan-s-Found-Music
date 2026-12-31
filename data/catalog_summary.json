@@ -3,7 +3,7 @@
   "source_sha256": {
     "library.csv": "a061912c4cef509a8fc5aa935a4cb40c28e024d7e564773e3cf46b7834babc38",
     "library_audit.csv": "a118fcd65aaf16e26eac9f95fdadc90d1e92c3f8f8979f296452c4c7bc1055fb",
-    "feedback.csv": "b6f560df498ea9a11241b808b46d8df365e5af8c7799544f2438bd05870320f4",
+    "feedback.csv": "ab4efb1913dfe4917950a404b478d79d60af6c4e4801b6caabb808c6e2dae35b",
     "feedback_duplicate_archive.csv": "318df5034c0150c6abfda9d7e2ab285f89b1e87f2cc1a524f33a8a65563fe61b",
     "seen_recommendations.csv": "f6a925ff509d4394fe37f2d2f4e5f7845608217a16e6f1fccb4614e4e4e6a33e",
     "candidates.csv": "756ad174fdda4305cc944fe02585a4687a259d11e977f02e36831938b7801697",
@@ -25,9 +25,9 @@
       "added": 96,
       "favorite": 14
     },
-    "feedback_rows": 431,
+    "feedback_rows": 446,
     "feedback_outcomes": {
-      "skipped": 168,
+      "skipped": 183,
       "star": 153,
       "added": 96,
       "favorite": 14

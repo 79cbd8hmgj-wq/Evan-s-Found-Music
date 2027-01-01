@@ -1,94 +1,1661 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "source_sha256": {
-    "library.csv": "4d064bd0eaaf33ebecd2faa2d5b8de5ab0cc75738a5ec2bf253b77a31327ac71",
-    "library_audit.csv": "7d0742cac894f55af221eb1d1ada86afccdc38dec4132b1dda5c1c21606b3910",
-    "feedback.csv": "26dbd131a9aba9c24142b52ef1c347c8e4baa15defaebb9dd089c4339c607d4c",
+    "library.csv": "e4c6bd2060b23fab40c4c496cae8ba231bbddb350cec7bae0eee53e7a1703cd6",
+    "library_audit.csv": "be937dc2a2cf03f2586b94909de3f2235527aa1b54cf4477c9cf4c66d6a3f3db",
+    "feedback.csv": "4246b22f6a2aab42f9d3f2ab196e0fb8f24685bf3ef2c9ad2959349bd676e240",
     "feedback_duplicate_archive.csv": "318df5034c0150c6abfda9d7e2ab285f89b1e87f2cc1a524f33a8a65563fe61b",
-    "seen_recommendations.csv": "4d20a1f86aabfd97b1c0aeb643bd57934d720ed6e426e182a61882371882f9eb",
-    "candidates.csv": "06ff42fc02948d8e5f40e419c71fe46ccff5a9249f9ac8a8be1339889d05e380",
-    "historical_rounds.csv": "071f4c48e2dee8fad1e7aa63319dab57fe7b1f8a8389be150b29b3a0220fe03c"
+    "seen_recommendations.csv": "57313a233e9e17c8b64f7f02fb3694024de1216b22b930725bed5e53dcd6abd1",
+    "candidates.csv": "772aca5fc91cd870af1b22f422469efef6c29cc7b13d31ecc6019b935117ef83",
+    "historical_rounds.csv": "071f4c48e2dee8fad1e7aa63319dab57fe7b1f8a8389be150b29b3a0220fe03c",
+    "library_export.csv": "3051061740728bc2b3f0e2bcdedd981d22a890159810be15fc0d0dec0cf62caa",
+    "library_export_artists.csv": "6b58cd89b6d942b4a7287c246a22d71a798f342cbc0f61b034c5c2a37283fdee",
+    "library_export_reconciliation.json": "7aec544ff974aeba41d53bb20989ae42ec09ad97b7fd891ace1483b482c1fb8a",
+    "library_updates.csv": "b99b65d839962d3c28f08246d6069defb7739378090f68966497f0abd84915ec"
   },
   "counts": {
-    "owned_tracks": 551,
-    "audit_tracks": 551,
-    "distinct_display_artist_credits": 302,
+    "owned_tracks": 1213,
+    "exclusion_identities": 1247,
+    "audit_tracks": 1247,
+    "distinct_display_artist_credits": 512,
+    "exclusion_identity_display_credits": 515,
     "preference": {
-      "owned": 317,
-      "star": 144,
-      "added": 76,
+      "owned": 981,
+      "star": 155,
+      "added": 97,
       "favorite": 14
     },
-    "feedback_rows": 345,
+    "feedback_rows": 466,
     "feedback_outcomes": {
-      "star": 144,
-      "skipped": 111,
-      "added": 76,
+      "skipped": 200,
+      "star": 155,
+      "added": 97,
       "favorite": 14
     },
     "archived_exact_feedback_repeats": 7,
-    "served_rows": 484,
-    "distinct_served_normalized_keys": 484,
-    "served_batches": 29,
-    "eligible_candidates": 756,
+    "served_rows": 644,
+    "distinct_served_normalized_keys": 644,
+    "served_batches": 37,
+    "eligible_candidates": 628,
     "historical_outcome_rows": 152
+  },
+  "current_export": {
+    "snapshot_date": "2026-12-29",
+    "current_library_items": 1213,
+    "post_export_confirmed_additions": 31,
+    "favorite_playlist_items": 186,
+    "nonfavorite_playlist_items": 1027,
+    "listed_artist_names": 447,
+    "distinct_display_song_credits": 512,
+    "public_catalog_ids": 1207,
+    "private_local_song_ids_omitted": 6,
+    "items_with_isrc": 1184,
+    "unique_nonblank_isrcs": 1178,
+    "isrc_grouped_items_including_missing_as_separate": 1207,
+    "duplicate_isrc_groups": 6,
+    "current_exclusion_identities": 1204,
+    "historical_only_exclusion_identities": 43,
+    "playlist_favorite_exclusion_identities": 185,
+    "historical_and_current_exclusion_identities": 1247,
+    "top_display_artist_credits": [
+      {
+        "artist": "Mase",
+        "items": 30,
+        "favorite_items": 12,
+        "favorite_rate": 0.4
+      },
+      {
+        "artist": "Drake",
+        "items": 22,
+        "favorite_items": 2,
+        "favorite_rate": 0.0909
+      },
+      {
+        "artist": "Kanye West",
+        "items": 19,
+        "favorite_items": 2,
+        "favorite_rate": 0.1053
+      },
+      {
+        "artist": "BigBabyDrake",
+        "items": 18,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "The Notorious B.I.G.",
+        "items": 17,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "50 Cent",
+        "items": 14,
+        "favorite_items": 2,
+        "favorite_rate": 0.1429
+      },
+      {
+        "artist": "Donell Jones",
+        "items": 12,
+        "favorite_items": 6,
+        "favorite_rate": 0.5
+      },
+      {
+        "artist": "Ludacris",
+        "items": 12,
+        "favorite_items": 3,
+        "favorite_rate": 0.25
+      },
+      {
+        "artist": "Shoreline Mafia",
+        "items": 12,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Fabolous",
+        "items": 11,
+        "favorite_items": 7,
+        "favorite_rate": 0.6364
+      },
+      {
+        "artist": "Chris Brown",
+        "items": 11,
+        "favorite_items": 1,
+        "favorite_rate": 0.0909
+      },
+      {
+        "artist": "$NOT",
+        "items": 11,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "J. Cole",
+        "items": 10,
+        "favorite_items": 3,
+        "favorite_rate": 0.3
+      },
+      {
+        "artist": "Big Sean",
+        "items": 10,
+        "favorite_items": 1,
+        "favorite_rate": 0.1
+      },
+      {
+        "artist": "Rihanna",
+        "items": 10,
+        "favorite_items": 1,
+        "favorite_rate": 0.1
+      },
+      {
+        "artist": "Jack Harlow",
+        "items": 10,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Lil Uzi Vert",
+        "items": 10,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Nas",
+        "items": 9,
+        "favorite_items": 3,
+        "favorite_rate": 0.3333
+      },
+      {
+        "artist": "JAŸ-Z",
+        "items": 9,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Big Punisher",
+        "items": 8,
+        "favorite_items": 2,
+        "favorite_rate": 0.25
+      },
+      {
+        "artist": "Ariana Grande",
+        "items": 8,
+        "favorite_items": 1,
+        "favorite_rate": 0.125
+      },
+      {
+        "artist": "Kodak Black",
+        "items": 8,
+        "favorite_items": 1,
+        "favorite_rate": 0.125
+      },
+      {
+        "artist": "Eminem",
+        "items": 8,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Jonah Raine",
+        "items": 8,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Lady Gaga",
+        "items": 8,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Lil Seeto",
+        "items": 8,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Maroon 5",
+        "items": 8,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Ginuwine",
+        "items": 7,
+        "favorite_items": 2,
+        "favorite_rate": 0.2857
+      },
+      {
+        "artist": "Sleepy Hallow",
+        "items": 7,
+        "favorite_items": 2,
+        "favorite_rate": 0.2857
+      },
+      {
+        "artist": "DMX",
+        "items": 7,
+        "favorite_items": 1,
+        "favorite_rate": 0.1429
+      },
+      {
+        "artist": "Lil Wayne",
+        "items": 7,
+        "favorite_items": 1,
+        "favorite_rate": 0.1429
+      },
+      {
+        "artist": "21 Savage",
+        "items": 7,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Black Eyed Peas",
+        "items": 7,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Enphamus",
+        "items": 7,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Flo Rida",
+        "items": 7,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Ice Cube",
+        "items": 7,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Katy Perry",
+        "items": 7,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Kendrick Lamar",
+        "items": 7,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Ne-Yo",
+        "items": 7,
+        "favorite_items": 0,
+        "favorite_rate": 0.0
+      },
+      {
+        "artist": "Ciara",
+        "items": 6,
+        "favorite_items": 3,
+        "favorite_rate": 0.5
+      }
+    ],
+    "top_favorite_playlist_artist_credits": [
+      {
+        "artist": "Mase",
+        "items": 30,
+        "favorite_items": 12,
+        "favorite_rate": 0.4
+      },
+      {
+        "artist": "Fabolous",
+        "items": 11,
+        "favorite_items": 7,
+        "favorite_rate": 0.6364
+      },
+      {
+        "artist": "Donell Jones",
+        "items": 12,
+        "favorite_items": 6,
+        "favorite_rate": 0.5
+      },
+      {
+        "artist": "Ludacris",
+        "items": 12,
+        "favorite_items": 3,
+        "favorite_rate": 0.25
+      },
+      {
+        "artist": "J. Cole",
+        "items": 10,
+        "favorite_items": 3,
+        "favorite_rate": 0.3
+      },
+      {
+        "artist": "Nas",
+        "items": 9,
+        "favorite_items": 3,
+        "favorite_rate": 0.3333
+      },
+      {
+        "artist": "Ciara",
+        "items": 6,
+        "favorite_items": 3,
+        "favorite_rate": 0.5
+      },
+      {
+        "artist": "Sean Paul",
+        "items": 6,
+        "favorite_items": 3,
+        "favorite_rate": 0.5
+      },
+      {
+        "artist": "HEWGOE",
+        "items": 5,
+        "favorite_items": 3,
+        "favorite_rate": 0.6
+      },
+      {
+        "artist": "Drake",
+        "items": 22,
+        "favorite_items": 2,
+        "favorite_rate": 0.0909
+      },
+      {
+        "artist": "Kanye West",
+        "items": 19,
+        "favorite_items": 2,
+        "favorite_rate": 0.1053
+      },
+      {
+        "artist": "50 Cent",
+        "items": 14,
+        "favorite_items": 2,
+        "favorite_rate": 0.1429
+      },
+      {
+        "artist": "Big Punisher",
+        "items": 8,
+        "favorite_items": 2,
+        "favorite_rate": 0.25
+      },
+      {
+        "artist": "Ginuwine",
+        "items": 7,
+        "favorite_items": 2,
+        "favorite_rate": 0.2857
+      },
+      {
+        "artist": "Sleepy Hallow",
+        "items": 7,
+        "favorite_items": 2,
+        "favorite_rate": 0.2857
+      },
+      {
+        "artist": "2Pac",
+        "items": 6,
+        "favorite_items": 2,
+        "favorite_rate": 0.3333
+      },
+      {
+        "artist": "Outkast",
+        "items": 6,
+        "favorite_items": 2,
+        "favorite_rate": 0.3333
+      },
+      {
+        "artist": "Trey Songz",
+        "items": 6,
+        "favorite_items": 2,
+        "favorite_rate": 0.3333
+      },
+      {
+        "artist": "AZ",
+        "items": 5,
+        "favorite_items": 2,
+        "favorite_rate": 0.4
+      },
+      {
+        "artist": "ScHoolboy Q",
+        "items": 5,
+        "favorite_items": 2,
+        "favorite_rate": 0.4
+      },
+      {
+        "artist": "Snoop Dogg",
+        "items": 5,
+        "favorite_items": 2,
+        "favorite_rate": 0.4
+      },
+      {
+        "artist": "Wale",
+        "items": 4,
+        "favorite_items": 2,
+        "favorite_rate": 0.5
+      },
+      {
+        "artist": "Timbaland",
+        "items": 3,
+        "favorite_items": 2,
+        "favorite_rate": 0.6667
+      },
+      {
+        "artist": "Amerie",
+        "items": 2,
+        "favorite_items": 2,
+        "favorite_rate": 1.0
+      },
+      {
+        "artist": "Camila Cabello",
+        "items": 2,
+        "favorite_items": 2,
+        "favorite_rate": 1.0
+      },
+      {
+        "artist": "Lloyd",
+        "items": 2,
+        "favorite_items": 2,
+        "favorite_rate": 1.0
+      },
+      {
+        "artist": "Nelly Furtado",
+        "items": 2,
+        "favorite_items": 2,
+        "favorite_rate": 1.0
+      },
+      {
+        "artist": "Tamia",
+        "items": 2,
+        "favorite_items": 2,
+        "favorite_rate": 1.0
+      },
+      {
+        "artist": "Chris Brown",
+        "items": 11,
+        "favorite_items": 1,
+        "favorite_rate": 0.0909
+      },
+      {
+        "artist": "Big Sean",
+        "items": 10,
+        "favorite_items": 1,
+        "favorite_rate": 0.1
+      },
+      {
+        "artist": "Rihanna",
+        "items": 10,
+        "favorite_items": 1,
+        "favorite_rate": 0.1
+      },
+      {
+        "artist": "Ariana Grande",
+        "items": 8,
+        "favorite_items": 1,
+        "favorite_rate": 0.125
+      },
+      {
+        "artist": "Kodak Black",
+        "items": 8,
+        "favorite_items": 1,
+        "favorite_rate": 0.125
+      },
+      {
+        "artist": "DMX",
+        "items": 7,
+        "favorite_items": 1,
+        "favorite_rate": 0.1429
+      },
+      {
+        "artist": "Lil Wayne",
+        "items": 7,
+        "favorite_items": 1,
+        "favorite_rate": 0.1429
+      },
+      {
+        "artist": "Big Sean & Metro Boomin",
+        "items": 6,
+        "favorite_items": 1,
+        "favorite_rate": 0.1667
+      },
+      {
+        "artist": "Jadakiss",
+        "items": 6,
+        "favorite_items": 1,
+        "favorite_rate": 0.1667
+      },
+      {
+        "artist": "Lloyd Banks",
+        "items": 6,
+        "favorite_items": 1,
+        "favorite_rate": 0.1667
+      },
+      {
+        "artist": "Mac Miller",
+        "items": 6,
+        "favorite_items": 1,
+        "favorite_rate": 0.1667
+      },
+      {
+        "artist": "Meek Mill",
+        "items": 6,
+        "favorite_items": 1,
+        "favorite_rate": 0.1667
+      }
+    ],
+    "match_method_counts": {
+      "new-export-identity": 664,
+      "engine-alias": 482,
+      "user-confirmed-post-export-addition-issued-catalog-representative": 24,
+      "edition-normalized": 19,
+      "catalog-id": 7,
+      "user-confirmed-post-export-addition": 7,
+      "shared-exclusion-identity-distinct-isrc": 6,
+      "manual-display-alias": 4
+    },
+    "linked_annotation_coverage": {
+      "year": {
+        "known": 538,
+        "total": 1204
+      },
+      "genres": {
+        "known": 533,
+        "total": 1204
+      },
+      "tempo": {
+        "known": 409,
+        "total": 1204
+      },
+      "energy": {
+        "known": 401,
+        "total": 1204
+      },
+      "musical_characteristics": {
+        "known": 461,
+        "total": 1204
+      }
+    },
+    "playlist_genre_comparison": {
+      "nonblank_group_sizes": {
+        "preferred": 162,
+        "added": 0,
+        "owned": 371
+      },
+      "tokens": [
+        {
+          "token": "hip-hop",
+          "preferred": 91,
+          "preferred_rate": 0.5617,
+          "added": 0,
+          "added_rate": null,
+          "owned": 231,
+          "owned_rate": 0.6226,
+          "preferred_vs_owned_lift": 0.902
+        },
+        {
+          "token": "r&b",
+          "preferred": 42,
+          "preferred_rate": 0.2593,
+          "added": 0,
+          "added_rate": null,
+          "owned": 81,
+          "owned_rate": 0.2183,
+          "preferred_vs_owned_lift": 1.188
+        },
+        {
+          "token": "r&b crossover",
+          "preferred": 36,
+          "preferred_rate": 0.2222,
+          "added": 0,
+          "added_rate": null,
+          "owned": 61,
+          "owned_rate": 0.1644,
+          "preferred_vs_owned_lift": 1.352
+        },
+        {
+          "token": "contemporary r&b",
+          "preferred": 21,
+          "preferred_rate": 0.1296,
+          "added": 0,
+          "added_rate": null,
+          "owned": 38,
+          "owned_rate": 0.1024,
+          "preferred_vs_owned_lift": 1.266
+        },
+        {
+          "token": "east coast rap",
+          "preferred": 20,
+          "preferred_rate": 0.1235,
+          "added": 0,
+          "added_rate": null,
+          "owned": 50,
+          "owned_rate": 0.1348,
+          "preferred_vs_owned_lift": 0.916
+        },
+        {
+          "token": "hip-hop crossover",
+          "preferred": 19,
+          "preferred_rate": 0.1173,
+          "added": 0,
+          "added_rate": null,
+          "owned": 24,
+          "owned_rate": 0.0647,
+          "preferred_vs_owned_lift": 1.813
+        },
+        {
+          "token": "pop",
+          "preferred": 14,
+          "preferred_rate": 0.0864,
+          "added": 0,
+          "added_rate": null,
+          "owned": 34,
+          "owned_rate": 0.0916,
+          "preferred_vs_owned_lift": 0.943
+        },
+        {
+          "token": "southern rap",
+          "preferred": 11,
+          "preferred_rate": 0.0679,
+          "added": 0,
+          "added_rate": null,
+          "owned": 18,
+          "owned_rate": 0.0485,
+          "preferred_vs_owned_lift": 1.4
+        },
+        {
+          "token": "dance-pop",
+          "preferred": 10,
+          "preferred_rate": 0.0617,
+          "added": 0,
+          "added_rate": null,
+          "owned": 19,
+          "owned_rate": 0.0512,
+          "preferred_vs_owned_lift": 1.205
+        },
+        {
+          "token": "pop rap",
+          "preferred": 5,
+          "preferred_rate": 0.0309,
+          "added": 0,
+          "added_rate": null,
+          "owned": 16,
+          "owned_rate": 0.0431,
+          "preferred_vs_owned_lift": 0.717
+        },
+        {
+          "token": "r&b/soul",
+          "preferred": 5,
+          "preferred_rate": 0.0309,
+          "added": 0,
+          "added_rate": null,
+          "owned": 10,
+          "owned_rate": 0.027,
+          "preferred_vs_owned_lift": 1.144
+        },
+        {
+          "token": "dance",
+          "preferred": 5,
+          "preferred_rate": 0.0309,
+          "added": 0,
+          "added_rate": null,
+          "owned": 3,
+          "owned_rate": 0.0081,
+          "preferred_vs_owned_lift": 3.815
+        },
+        {
+          "token": "west coast rap",
+          "preferred": 4,
+          "preferred_rate": 0.0247,
+          "added": 0,
+          "added_rate": null,
+          "owned": 15,
+          "owned_rate": 0.0404,
+          "preferred_vs_owned_lift": 0.611
+        },
+        {
+          "token": "trap",
+          "preferred": 4,
+          "preferred_rate": 0.0247,
+          "added": 0,
+          "added_rate": null,
+          "owned": 12,
+          "owned_rate": 0.0323,
+          "preferred_vs_owned_lift": 0.765
+        },
+        {
+          "token": "dancehall",
+          "preferred": 4,
+          "preferred_rate": 0.0247,
+          "added": 0,
+          "added_rate": null,
+          "owned": 5,
+          "owned_rate": 0.0135,
+          "preferred_vs_owned_lift": 1.83
+        },
+        {
+          "token": "funk crossover",
+          "preferred": 4,
+          "preferred_rate": 0.0247,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 9.148
+        },
+        {
+          "token": "hip-hop/rap",
+          "preferred": 3,
+          "preferred_rate": 0.0185,
+          "added": 0,
+          "added_rate": null,
+          "owned": 10,
+          "owned_rate": 0.027,
+          "preferred_vs_owned_lift": 0.685
+        },
+        {
+          "token": "hardcore rap",
+          "preferred": 3,
+          "preferred_rate": 0.0185,
+          "added": 0,
+          "added_rate": null,
+          "owned": 7,
+          "owned_rate": 0.0189,
+          "preferred_vs_owned_lift": 0.979
+        },
+        {
+          "token": "alternative rap",
+          "preferred": 3,
+          "preferred_rate": 0.0185,
+          "added": 0,
+          "added_rate": null,
+          "owned": 2,
+          "owned_rate": 0.0054,
+          "preferred_vs_owned_lift": 3.426
+        },
+        {
+          "token": "house",
+          "preferred": 3,
+          "preferred_rate": 0.0185,
+          "added": 0,
+          "added_rate": null,
+          "owned": 2,
+          "owned_rate": 0.0054,
+          "preferred_vs_owned_lift": 3.426
+        },
+        {
+          "token": "dancehall crossover",
+          "preferred": 2,
+          "preferred_rate": 0.0123,
+          "added": 0,
+          "added_rate": null,
+          "owned": 6,
+          "owned_rate": 0.0162,
+          "preferred_vs_owned_lift": 0.759
+        },
+        {
+          "token": "reggae",
+          "preferred": 2,
+          "preferred_rate": 0.0123,
+          "added": 0,
+          "added_rate": null,
+          "owned": 3,
+          "owned_rate": 0.0081,
+          "preferred_vs_owned_lift": 1.519
+        },
+        {
+          "token": "conscious rap",
+          "preferred": 2,
+          "preferred_rate": 0.0123,
+          "added": 0,
+          "added_rate": null,
+          "owned": 2,
+          "owned_rate": 0.0054,
+          "preferred_vs_owned_lift": 2.278
+        },
+        {
+          "token": "gangsta rap",
+          "preferred": 2,
+          "preferred_rate": 0.0123,
+          "added": 0,
+          "added_rate": null,
+          "owned": 2,
+          "owned_rate": 0.0054,
+          "preferred_vs_owned_lift": 2.278
+        },
+        {
+          "token": "alternative",
+          "preferred": 2,
+          "preferred_rate": 0.0123,
+          "added": 0,
+          "added_rate": null,
+          "owned": 0,
+          "owned_rate": 0.0,
+          "preferred_vs_owned_lift": null
+        },
+        {
+          "token": "pop rock",
+          "preferred": 1,
+          "preferred_rate": 0.0062,
+          "added": 0,
+          "added_rate": null,
+          "owned": 7,
+          "owned_rate": 0.0189,
+          "preferred_vs_owned_lift": 0.328
+        },
+        {
+          "token": "electronic",
+          "preferred": 1,
+          "preferred_rate": 0.0062,
+          "added": 0,
+          "added_rate": null,
+          "owned": 4,
+          "owned_rate": 0.0108,
+          "preferred_vs_owned_lift": 0.574
+        },
+        {
+          "token": "rock",
+          "preferred": 1,
+          "preferred_rate": 0.0062,
+          "added": 0,
+          "added_rate": null,
+          "owned": 4,
+          "owned_rate": 0.0108,
+          "preferred_vs_owned_lift": 0.574
+        },
+        {
+          "token": "trap soul",
+          "preferred": 1,
+          "preferred_rate": 0.0062,
+          "added": 0,
+          "added_rate": null,
+          "owned": 3,
+          "owned_rate": 0.0081,
+          "preferred_vs_owned_lift": 0.765
+        },
+        {
+          "token": "pop crossover",
+          "preferred": 1,
+          "preferred_rate": 0.0062,
+          "added": 0,
+          "added_rate": null,
+          "owned": 2,
+          "owned_rate": 0.0054,
+          "preferred_vs_owned_lift": 1.148
+        },
+        {
+          "token": "g-funk",
+          "preferred": 1,
+          "preferred_rate": 0.0062,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 2.296
+        },
+        {
+          "token": "neo-soul",
+          "preferred": 1,
+          "preferred_rate": 0.0062,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 2.296
+        },
+        {
+          "token": "soundtrack",
+          "preferred": 1,
+          "preferred_rate": 0.0062,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 2.296
+        },
+        {
+          "token": "christian hip-hop",
+          "preferred": 1,
+          "preferred_rate": 0.0062,
+          "added": 0,
+          "added_rate": null,
+          "owned": 0,
+          "owned_rate": 0.0,
+          "preferred_vs_owned_lift": null
+        },
+        {
+          "token": "hyphy",
+          "preferred": 1,
+          "preferred_rate": 0.0062,
+          "added": 0,
+          "added_rate": null,
+          "owned": 0,
+          "owned_rate": 0.0,
+          "preferred_vs_owned_lift": null
+        },
+        {
+          "token": "indie pop",
+          "preferred": 1,
+          "preferred_rate": 0.0062,
+          "added": 0,
+          "added_rate": null,
+          "owned": 0,
+          "owned_rate": 0.0,
+          "preferred_vs_owned_lift": null
+        },
+        {
+          "token": "latin pop",
+          "preferred": 1,
+          "preferred_rate": 0.0062,
+          "added": 0,
+          "added_rate": null,
+          "owned": 0,
+          "owned_rate": 0.0,
+          "preferred_vs_owned_lift": null
+        },
+        {
+          "token": "soul",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 4,
+          "owned_rate": 0.0108,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "dirty south",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 2,
+          "owned_rate": 0.0054,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "drill",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 2,
+          "owned_rate": 0.0054,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "midwest rap",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 2,
+          "owned_rate": 0.0054,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "new jack swing",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 2,
+          "owned_rate": 0.0054,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "rap rock",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 2,
+          "owned_rate": 0.0054,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "reggae crossover",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 2,
+          "owned_rate": 0.0054,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "adult contemporary",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "alternative r&b",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "country",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "crunk",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "dance crossover",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "disco",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "funk",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "gospel crossover",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "latin",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "pop ballad",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "rap",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "soca",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "synth-pop",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "teen pop",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "urbano latino",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0027,
+          "preferred_vs_owned_lift": 0.0
+        }
+      ]
+    },
+    "playlist_descriptor_comparison": {
+      "nonblank_group_sizes": {
+        "preferred": 139,
+        "added": 0,
+        "owned": 322
+      },
+      "tokens": [
+        {
+          "token": "melodic-hook",
+          "preferred": 77,
+          "preferred_rate": 0.554,
+          "added": 0,
+          "added_rate": null,
+          "owned": 142,
+          "owned_rate": 0.441,
+          "preferred_vs_owned_lift": 1.256
+        },
+        {
+          "token": "rap-and-sung-hook",
+          "preferred": 56,
+          "preferred_rate": 0.4029,
+          "added": 0,
+          "added_rate": null,
+          "owned": 80,
+          "owned_rate": 0.2484,
+          "preferred_vs_owned_lift": 1.622
+        },
+        {
+          "token": "bouncy",
+          "preferred": 41,
+          "preferred_rate": 0.295,
+          "added": 0,
+          "added_rate": null,
+          "owned": 67,
+          "owned_rate": 0.2081,
+          "preferred_vs_owned_lift": 1.418
+        },
+        {
+          "token": "smooth",
+          "preferred": 31,
+          "preferred_rate": 0.223,
+          "added": 0,
+          "added_rate": null,
+          "owned": 52,
+          "owned_rate": 0.1615,
+          "preferred_vs_owned_lift": 1.381
+        },
+        {
+          "token": "sample-driven",
+          "preferred": 24,
+          "preferred_rate": 0.1727,
+          "added": 0,
+          "added_rate": null,
+          "owned": 51,
+          "owned_rate": 0.1584,
+          "preferred_vs_owned_lift": 1.09
+        },
+        {
+          "token": "syncopated",
+          "preferred": 22,
+          "preferred_rate": 0.1583,
+          "added": 0,
+          "added_rate": null,
+          "owned": 32,
+          "owned_rate": 0.0994,
+          "preferred_vs_owned_lift": 1.593
+        },
+        {
+          "token": "rhythmic",
+          "preferred": 17,
+          "preferred_rate": 0.1223,
+          "added": 0,
+          "added_rate": null,
+          "owned": 46,
+          "owned_rate": 0.1429,
+          "preferred_vs_owned_lift": 0.856
+        },
+        {
+          "token": "multi-rapper",
+          "preferred": 14,
+          "preferred_rate": 0.1007,
+          "added": 0,
+          "added_rate": null,
+          "owned": 56,
+          "owned_rate": 0.1739,
+          "preferred_vs_owned_lift": 0.579
+        },
+        {
+          "token": "reflective",
+          "preferred": 11,
+          "preferred_rate": 0.0791,
+          "added": 0,
+          "added_rate": null,
+          "owned": 23,
+          "owned_rate": 0.0714,
+          "preferred_vs_owned_lift": 1.108
+        },
+        {
+          "token": "sensual",
+          "preferred": 10,
+          "preferred_rate": 0.0719,
+          "added": 0,
+          "added_rate": null,
+          "owned": 28,
+          "owned_rate": 0.087,
+          "preferred_vs_owned_lift": 0.826
+        },
+        {
+          "token": "funky",
+          "preferred": 9,
+          "preferred_rate": 0.0647,
+          "added": 0,
+          "added_rate": null,
+          "owned": 29,
+          "owned_rate": 0.0901,
+          "preferred_vs_owned_lift": 0.718
+        },
+        {
+          "token": "bass-heavy",
+          "preferred": 8,
+          "preferred_rate": 0.0576,
+          "added": 0,
+          "added_rate": null,
+          "owned": 24,
+          "owned_rate": 0.0745,
+          "preferred_vs_owned_lift": 0.773
+        },
+        {
+          "token": "electronic",
+          "preferred": 8,
+          "preferred_rate": 0.0576,
+          "added": 0,
+          "added_rate": null,
+          "owned": 21,
+          "owned_rate": 0.0652,
+          "preferred_vs_owned_lift": 0.883
+        },
+        {
+          "token": "anthemic",
+          "preferred": 8,
+          "preferred_rate": 0.0576,
+          "added": 0,
+          "added_rate": null,
+          "owned": 20,
+          "owned_rate": 0.0621,
+          "preferred_vs_owned_lift": 0.928
+        },
+        {
+          "token": "soulful",
+          "preferred": 8,
+          "preferred_rate": 0.0576,
+          "added": 0,
+          "added_rate": null,
+          "owned": 7,
+          "owned_rate": 0.0217,
+          "preferred_vs_owned_lift": 2.654
+        },
+        {
+          "token": "repetitive-hook",
+          "preferred": 7,
+          "preferred_rate": 0.0504,
+          "added": 0,
+          "added_rate": null,
+          "owned": 27,
+          "owned_rate": 0.0839,
+          "preferred_vs_owned_lift": 0.601
+        },
+        {
+          "token": "vocal-interplay",
+          "preferred": 7,
+          "preferred_rate": 0.0504,
+          "added": 0,
+          "added_rate": null,
+          "owned": 15,
+          "owned_rate": 0.0466,
+          "preferred_vs_owned_lift": 1.082
+        },
+        {
+          "token": "atmospheric",
+          "preferred": 5,
+          "preferred_rate": 0.036,
+          "added": 0,
+          "added_rate": null,
+          "owned": 19,
+          "owned_rate": 0.059,
+          "preferred_vs_owned_lift": 0.61
+        },
+        {
+          "token": "melodic",
+          "preferred": 5,
+          "preferred_rate": 0.036,
+          "added": 0,
+          "added_rate": null,
+          "owned": 16,
+          "owned_rate": 0.0497,
+          "preferred_vs_owned_lift": 0.724
+        },
+        {
+          "token": "chant-hook",
+          "preferred": 4,
+          "preferred_rate": 0.0288,
+          "added": 0,
+          "added_rate": null,
+          "owned": 17,
+          "owned_rate": 0.0528,
+          "preferred_vs_owned_lift": 0.545
+        },
+        {
+          "token": "dark",
+          "preferred": 4,
+          "preferred_rate": 0.0288,
+          "added": 0,
+          "added_rate": null,
+          "owned": 11,
+          "owned_rate": 0.0342,
+          "preferred_vs_owned_lift": 0.842
+        },
+        {
+          "token": "vocal-harmony",
+          "preferred": 4,
+          "preferred_rate": 0.0288,
+          "added": 0,
+          "added_rate": null,
+          "owned": 8,
+          "owned_rate": 0.0248,
+          "preferred_vs_owned_lift": 1.161
+        },
+        {
+          "token": "rap-led",
+          "preferred": 3,
+          "preferred_rate": 0.0216,
+          "added": 0,
+          "added_rate": null,
+          "owned": 18,
+          "owned_rate": 0.0559,
+          "preferred_vs_owned_lift": 0.386
+        },
+        {
+          "token": "lyrical-rap",
+          "preferred": 3,
+          "preferred_rate": 0.0216,
+          "added": 0,
+          "added_rate": null,
+          "owned": 12,
+          "owned_rate": 0.0373,
+          "preferred_vs_owned_lift": 0.579
+        },
+        {
+          "token": "piano-led",
+          "preferred": 3,
+          "preferred_rate": 0.0216,
+          "added": 0,
+          "added_rate": null,
+          "owned": 2,
+          "owned_rate": 0.0062,
+          "preferred_vs_owned_lift": 3.484
+        },
+        {
+          "token": "aggressive",
+          "preferred": 2,
+          "preferred_rate": 0.0144,
+          "added": 0,
+          "added_rate": null,
+          "owned": 23,
+          "owned_rate": 0.0714,
+          "preferred_vs_owned_lift": 0.202
+        },
+        {
+          "token": "processed-vocals",
+          "preferred": 2,
+          "preferred_rate": 0.0144,
+          "added": 0,
+          "added_rate": null,
+          "owned": 11,
+          "owned_rate": 0.0342,
+          "preferred_vs_owned_lift": 0.421
+        },
+        {
+          "token": "storytelling",
+          "preferred": 2,
+          "preferred_rate": 0.0144,
+          "added": 0,
+          "added_rate": null,
+          "owned": 5,
+          "owned_rate": 0.0155,
+          "preferred_vs_owned_lift": 0.929
+        },
+        {
+          "token": "rapid-rap",
+          "preferred": 1,
+          "preferred_rate": 0.0072,
+          "added": 0,
+          "added_rate": null,
+          "owned": 7,
+          "owned_rate": 0.0217,
+          "preferred_vs_owned_lift": 0.332
+        },
+        {
+          "token": "percussive",
+          "preferred": 1,
+          "preferred_rate": 0.0072,
+          "added": 0,
+          "added_rate": null,
+          "owned": 5,
+          "owned_rate": 0.0155,
+          "preferred_vs_owned_lift": 0.465
+        },
+        {
+          "token": "layered-vocals",
+          "preferred": 1,
+          "preferred_rate": 0.0072,
+          "added": 0,
+          "added_rate": null,
+          "owned": 0,
+          "owned_rate": 0.0,
+          "preferred_vs_owned_lift": null
+        },
+        {
+          "token": "relaxed-rap",
+          "preferred": 1,
+          "preferred_rate": 0.0072,
+          "added": 0,
+          "added_rate": null,
+          "owned": 0,
+          "owned_rate": 0.0,
+          "preferred_vs_owned_lift": null
+        },
+        {
+          "token": "guitar-driven",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 6,
+          "owned_rate": 0.0186,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "minimal-production",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 3,
+          "owned_rate": 0.0093,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "energetic",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0031,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "horns",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0031,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "jazzy",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0031,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "percussion",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0031,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "smooth-vocals",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0031,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "strings",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0031,
+          "preferred_vs_owned_lift": 0.0
+        },
+        {
+          "token": "warm",
+          "preferred": 0,
+          "preferred_rate": 0.0,
+          "added": 0,
+          "added_rate": null,
+          "owned": 1,
+          "owned_rate": 0.0031,
+          "preferred_vs_owned_lift": 0.0
+        }
+      ]
+    },
+    "limitations": [
+      "Favorite Songs playlist membership is separate from historical rating tiers; nonmembership is not dislike.",
+      "Catalog item count is exact for this export. ISRC-grouped count is not proof of unique songs where codes are absent or editions differ.",
+      "Source export includes no release dates, genres or audio features. Annotation comparisons use only existing linked metadata, with multi-ISRC groups excluded from transfer.",
+      "Historical-only records are retained for exclusions and feedback but not counted as current library items."
+    ]
   },
   "metadata_coverage": {
     "library": {
       "year": {
-        "known": 549,
-        "total": 551
+        "known": 582,
+        "total": 1247
       },
       "genres": {
-        "known": 543,
-        "total": 551
+        "known": 576,
+        "total": 1247
       },
       "tags": {
-        "known": 192,
-        "total": 551
+        "known": 888,
+        "total": 1247
       }
     },
     "audit": {
       "year": {
-        "known": 549,
-        "total": 551
+        "known": 582,
+        "total": 1247
       },
       "genres": {
-        "known": 543,
-        "total": 551
+        "known": 576,
+        "total": 1247
       },
       "tempo": {
         "known": 445,
-        "total": 551
+        "total": 1247
       },
       "energy": {
         "known": 437,
-        "total": 551
+        "total": 1247
       },
       "musical_characteristics": {
-        "known": 503,
-        "total": 551
+        "known": 504,
+        "total": 1247
       },
       "metadata_source": {
-        "known": 495,
-        "total": 551
+        "known": 1191,
+        "total": 1247
       },
       "listening_frequency": {
         "known": 0,
-        "total": 551
+        "total": 1247
       }
     },
     "audit_statuses": {
+      "export_identity_metadata_pending": 663,
       "metadata_researched_sound_provisional": 380,
       "metadata_unverified_sound_provisional": 71,
       "metadata_researched_sound_pending": 65,
+      "metadata_catalog_sound_pending": 36,
       "metadata_version_unresolved_sound_provisional": 10,
       "metadata_date_provisional_sound_pending": 7,
       "metadata_incomplete": 5,
-      "metadata_catalog_sound_pending": 4,
       "metadata_unverified_sound_pending": 3,
       "metadata_version_unresolved": 2,
       "metadata_billing_unresolved_sound_pending": 1,
+      "metadata_catalog_text_sound_provisional": 1,
       "metadata_date_conflict_sound_provisional": 1,
       "metadata_date_provisional_sound_provisional": 1,
       "metadata_release_date_ambiguous_sound_provisional": 1
@@ -107,7 +1674,9 @@
       "317",
       "348",
       "381",
-      "426"
+      "426",
+      "1223",
+      "1245"
     ],
     "metadata_conflicts_for_review": [
       {
@@ -139,183 +1708,183 @@
   "top_display_artists": [
     {
       "artist": "Mase",
-      "tracks": 22,
+      "tracks": 31,
       "preferred": 10,
       "added": 4
     },
     {
+      "artist": "Drake",
+      "tracks": 22,
+      "preferred": 1,
+      "added": 1
+    },
+    {
+      "artist": "Kanye West",
+      "tracks": 19,
+      "preferred": 2,
+      "added": 0
+    },
+    {
+      "artist": "BigBabyDrake",
+      "tracks": 18,
+      "preferred": 0,
+      "added": 0
+    },
+    {
+      "artist": "The Notorious B.I.G.",
+      "tracks": 17,
+      "preferred": 0,
+      "added": 0
+    },
+    {
       "artist": "50 Cent",
-      "tracks": 13,
+      "tracks": 15,
       "preferred": 1,
       "added": 1
     },
     {
       "artist": "Donell Jones",
-      "tracks": 10,
+      "tracks": 12,
       "preferred": 6,
-      "added": 2
+      "added": 3
+    },
+    {
+      "artist": "Ludacris",
+      "tracks": 12,
+      "preferred": 3,
+      "added": 1
+    },
+    {
+      "artist": "Shoreline Mafia",
+      "tracks": 12,
+      "preferred": 0,
+      "added": 0
     },
     {
       "artist": "Fabolous",
-      "tracks": 8,
-      "preferred": 6,
+      "tracks": 11,
+      "preferred": 7,
+      "added": 1
+    },
+    {
+      "artist": "J. Cole",
+      "tracks": 11,
+      "preferred": 3,
+      "added": 0
+    },
+    {
+      "artist": "Chris Brown",
+      "tracks": 11,
+      "preferred": 1,
+      "added": 0
+    },
+    {
+      "artist": "$NOT",
+      "tracks": 11,
+      "preferred": 0,
+      "added": 0
+    },
+    {
+      "artist": "Lil Uzi Vert",
+      "tracks": 11,
+      "preferred": 0,
+      "added": 0
+    },
+    {
+      "artist": "Rihanna",
+      "tracks": 10,
+      "preferred": 1,
+      "added": 0
+    },
+    {
+      "artist": "Jack Harlow",
+      "tracks": 10,
+      "preferred": 0,
+      "added": 0
+    },
+    {
+      "artist": "Nas",
+      "tracks": 9,
+      "preferred": 1,
       "added": 1
     },
     {
       "artist": "Kendrick Lamar",
+      "tracks": 9,
+      "preferred": 0,
+      "added": 0
+    },
+    {
+      "artist": "Big Punisher",
+      "tracks": 8,
+      "preferred": 2,
+      "added": 1
+    },
+    {
+      "artist": "Outkast",
+      "tracks": 8,
+      "preferred": 2,
+      "added": 0
+    },
+    {
+      "artist": "Kodak Black",
+      "tracks": 8,
+      "preferred": 1,
+      "added": 0
+    },
+    {
+      "artist": "Ariana Grande",
       "tracks": 8,
       "preferred": 0,
       "added": 0
     },
     {
-      "artist": "Ludacris",
-      "tracks": 7,
-      "preferred": 3,
-      "added": 1
-    },
-    {
-      "artist": "Outkast",
-      "tracks": 6,
-      "preferred": 2,
+      "artist": "Big Sean",
+      "tracks": 8,
+      "preferred": 0,
       "added": 0
     },
     {
+      "artist": "Eminem",
+      "tracks": 8,
+      "preferred": 0,
+      "added": 1
+    },
+    {
+      "artist": "Jonah Raine",
+      "tracks": 8,
+      "preferred": 0,
+      "added": 0
+    },
+    {
+      "artist": "Lil Seeto",
+      "tracks": 8,
+      "preferred": 0,
+      "added": 0
+    },
+    {
+      "artist": "Maroon 5",
+      "tracks": 8,
+      "preferred": 0,
+      "added": 0
+    },
+    {
+      "artist": "Ginuwine",
+      "tracks": 7,
+      "preferred": 2,
+      "added": 2
+    },
+    {
       "artist": "ScHoolboy Q",
-      "tracks": 6,
+      "tracks": 7,
       "preferred": 2,
       "added": 0
     },
     {
       "artist": "Snoop Dogg",
-      "tracks": 6,
+      "tracks": 7,
       "preferred": 2,
       "added": 1
-    },
-    {
-      "artist": "Nas",
-      "tracks": 6,
-      "preferred": 1,
-      "added": 1
-    },
-    {
-      "artist": "T-Pain",
-      "tracks": 6,
-      "preferred": 1,
-      "added": 1
-    },
-    {
-      "artist": "Eminem",
-      "tracks": 6,
-      "preferred": 0,
-      "added": 1
-    },
-    {
-      "artist": "Maroon 5",
-      "tracks": 6,
-      "preferred": 0,
-      "added": 0
-    },
-    {
-      "artist": "Sean Paul",
-      "tracks": 5,
-      "preferred": 2,
-      "added": 0
-    },
-    {
-      "artist": "Trey Songz",
-      "tracks": 5,
-      "preferred": 2,
-      "added": 0
-    },
-    {
-      "artist": "Bryson Tiller",
-      "tracks": 5,
-      "preferred": 1,
-      "added": 0
-    },
-    {
-      "artist": "Meek Mill",
-      "tracks": 5,
-      "preferred": 1,
-      "added": 0
-    },
-    {
-      "artist": "Ne-Yo",
-      "tracks": 5,
-      "preferred": 0,
-      "added": 1
-    },
-    {
-      "artist": "J. Cole",
-      "tracks": 4,
-      "preferred": 3,
-      "added": 0
-    },
-    {
-      "artist": "AZ",
-      "tracks": 4,
-      "preferred": 2,
-      "added": 2
-    },
-    {
-      "artist": "Ginuwine",
-      "tracks": 4,
-      "preferred": 2,
-      "added": 2
-    },
-    {
-      "artist": "Kanye West",
-      "tracks": 4,
-      "preferred": 2,
-      "added": 0
-    },
-    {
-      "artist": "Ashanti",
-      "tracks": 4,
-      "preferred": 1,
-      "added": 2
-    },
-    {
-      "artist": "DMX",
-      "tracks": 4,
-      "preferred": 1,
-      "added": 1
-    },
-    {
-      "artist": "Drake",
-      "tracks": 4,
-      "preferred": 1,
-      "added": 1
-    },
-    {
-      "artist": "Fat Joe",
-      "tracks": 4,
-      "preferred": 1,
-      "added": 0
-    },
-    {
-      "artist": "Ja Rule",
-      "tracks": 4,
-      "preferred": 1,
-      "added": 2
-    },
-    {
-      "artist": "Jadakiss",
-      "tracks": 4,
-      "preferred": 1,
-      "added": 1
-    },
-    {
-      "artist": "Jennifer Lopez",
-      "tracks": 4,
-      "preferred": 1,
-      "added": 1
-    },
-    {
-      "artist": "Lil Wayne",
-      "tracks": 4,
-      "preferred": 1,
-      "added": 0
     }
   ],
   "five_year_eras_by_preference": {
@@ -331,30 +1900,30 @@
       "added": 3
     },
     "1995": {
-      "star": 29,
-      "added": 23,
+      "star": 34,
+      "added": 29,
       "favorite": 9,
-      "owned": 37
+      "owned": 38
     },
     "2000": {
-      "star": 36,
-      "added": 31,
+      "star": 40,
+      "added": 41,
       "favorite": 3,
       "owned": 59
     },
     "2005": {
       "star": 41,
       "favorite": 2,
-      "added": 11,
+      "added": 16,
       "owned": 75
     },
     "2010": {
-      "star": 20,
+      "star": 21,
       "added": 6,
       "owned": 50
     },
     "2015": {
-      "star": 8,
+      "star": 9,
       "added": 2,
       "owned": 69
     },
@@ -367,172 +1936,212 @@
       "owned": 2
     },
     "unknown": {
-      "owned": 2
+      "owned": 665
     }
   },
   "genre_comparison": {
     "nonblank_group_sizes": {
-      "preferred": 158,
-      "added": 76,
-      "owned": 309
+      "preferred": 169,
+      "added": 97,
+      "owned": 310
     },
     "tokens": [
       {
         "token": "hip-hop",
-        "preferred": 91,
-        "preferred_rate": 0.5759,
-        "added": 47,
-        "added_rate": 0.6184,
-        "owned": 207,
-        "owned_rate": 0.6699,
-        "preferred_vs_owned_lift": 0.86
+        "preferred": 93,
+        "preferred_rate": 0.5503,
+        "added": 49,
+        "added_rate": 0.5052,
+        "owned": 208,
+        "owned_rate": 0.671,
+        "preferred_vs_owned_lift": 0.82
       },
       {
         "token": "r&b",
         "preferred": 47,
-        "preferred_rate": 0.2975,
+        "preferred_rate": 0.2781,
         "added": 29,
-        "added_rate": 0.3816,
+        "added_rate": 0.299,
         "owned": 61,
-        "owned_rate": 0.1974,
-        "preferred_vs_owned_lift": 1.507
+        "owned_rate": 0.1968,
+        "preferred_vs_owned_lift": 1.413
       },
       {
         "token": "r&b crossover",
         "preferred": 36,
-        "preferred_rate": 0.2278,
+        "preferred_rate": 0.213,
         "added": 23,
-        "added_rate": 0.3026,
+        "added_rate": 0.2371,
         "owned": 44,
-        "owned_rate": 0.1424,
-        "preferred_vs_owned_lift": 1.6
+        "owned_rate": 0.1419,
+        "preferred_vs_owned_lift": 1.501
       },
       {
         "token": "hip-hop crossover",
         "preferred": 23,
-        "preferred_rate": 0.1456,
+        "preferred_rate": 0.1361,
         "added": 5,
-        "added_rate": 0.0658,
+        "added_rate": 0.0515,
         "owned": 22,
-        "owned_rate": 0.0712,
-        "preferred_vs_owned_lift": 2.045
+        "owned_rate": 0.071,
+        "preferred_vs_owned_lift": 1.917
       },
       {
         "token": "contemporary r&b",
-        "preferred": 20,
-        "preferred_rate": 0.1266,
-        "added": 11,
-        "added_rate": 0.1447,
+        "preferred": 22,
+        "preferred_rate": 0.1302,
+        "added": 16,
+        "added_rate": 0.1649,
         "owned": 24,
-        "owned_rate": 0.0777,
-        "preferred_vs_owned_lift": 1.629
+        "owned_rate": 0.0774,
+        "preferred_vs_owned_lift": 1.682
       },
       {
         "token": "east coast rap",
         "preferred": 19,
-        "preferred_rate": 0.1203,
-        "added": 10,
-        "added_rate": 0.1316,
+        "preferred_rate": 0.1124,
+        "added": 13,
+        "added_rate": 0.134,
         "owned": 39,
-        "owned_rate": 0.1262,
-        "preferred_vs_owned_lift": 0.953
+        "owned_rate": 0.1258,
+        "preferred_vs_owned_lift": 0.893
       },
       {
         "token": "pop",
-        "preferred": 13,
-        "preferred_rate": 0.0823,
-        "added": 1,
-        "added_rate": 0.0132,
+        "preferred": 14,
+        "preferred_rate": 0.0828,
+        "added": 5,
+        "added_rate": 0.0515,
         "owned": 30,
-        "owned_rate": 0.0971,
-        "preferred_vs_owned_lift": 0.848
+        "owned_rate": 0.0968,
+        "preferred_vs_owned_lift": 0.855
       },
       {
         "token": "southern rap",
         "preferred": 11,
-        "preferred_rate": 0.0696,
+        "preferred_rate": 0.0651,
         "added": 4,
-        "added_rate": 0.0526,
+        "added_rate": 0.0412,
         "owned": 22,
-        "owned_rate": 0.0712,
-        "preferred_vs_owned_lift": 0.978
+        "owned_rate": 0.071,
+        "preferred_vs_owned_lift": 0.917
       },
       {
         "token": "dance-pop",
         "preferred": 10,
-        "preferred_rate": 0.0633,
+        "preferred_rate": 0.0592,
         "added": 1,
-        "added_rate": 0.0132,
+        "added_rate": 0.0103,
         "owned": 19,
-        "owned_rate": 0.0615,
-        "preferred_vs_owned_lift": 1.029
+        "owned_rate": 0.0613,
+        "preferred_vs_owned_lift": 0.966
       },
       {
         "token": "pop rap",
         "preferred": 7,
-        "preferred_rate": 0.0443,
+        "preferred_rate": 0.0414,
         "added": 1,
-        "added_rate": 0.0132,
+        "added_rate": 0.0103,
         "owned": 14,
-        "owned_rate": 0.0453,
-        "preferred_vs_owned_lift": 0.978
-      },
-      {
-        "token": "trap",
-        "preferred": 4,
-        "preferred_rate": 0.0253,
-        "added": 1,
-        "added_rate": 0.0132,
-        "owned": 14,
-        "owned_rate": 0.0453,
-        "preferred_vs_owned_lift": 0.558
-      },
-      {
-        "token": "dancehall",
-        "preferred": 4,
-        "preferred_rate": 0.0253,
-        "added": 0,
-        "added_rate": 0.0,
-        "owned": 5,
-        "owned_rate": 0.0162,
-        "preferred_vs_owned_lift": 1.562
-      },
-      {
-        "token": "funk crossover",
-        "preferred": 4,
-        "preferred_rate": 0.0253,
-        "added": 0,
-        "added_rate": 0.0,
-        "owned": 1,
-        "owned_rate": 0.0032,
-        "preferred_vs_owned_lift": 7.906
-      },
-      {
-        "token": "west coast rap",
-        "preferred": 3,
-        "preferred_rate": 0.019,
-        "added": 2,
-        "added_rate": 0.0263,
-        "owned": 16,
-        "owned_rate": 0.0518,
-        "preferred_vs_owned_lift": 0.367
+        "owned_rate": 0.0452,
+        "preferred_vs_owned_lift": 0.916
       },
       {
         "token": "dance",
-        "preferred": 3,
-        "preferred_rate": 0.019,
+        "preferred": 5,
+        "preferred_rate": 0.0296,
         "added": 0,
         "added_rate": 0.0,
         "owned": 4,
         "owned_rate": 0.0129,
-        "preferred_vs_owned_lift": 1.473
+        "preferred_vs_owned_lift": 2.295
+      },
+      {
+        "token": "r&b/soul",
+        "preferred": 5,
+        "preferred_rate": 0.0296,
+        "added": 10,
+        "added_rate": 0.1031,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
+      },
+      {
+        "token": "west coast rap",
+        "preferred": 4,
+        "preferred_rate": 0.0237,
+        "added": 2,
+        "added_rate": 0.0206,
+        "owned": 16,
+        "owned_rate": 0.0516,
+        "preferred_vs_owned_lift": 0.459
+      },
+      {
+        "token": "trap",
+        "preferred": 4,
+        "preferred_rate": 0.0237,
+        "added": 1,
+        "added_rate": 0.0103,
+        "owned": 14,
+        "owned_rate": 0.0452,
+        "preferred_vs_owned_lift": 0.524
+      },
+      {
+        "token": "dancehall",
+        "preferred": 4,
+        "preferred_rate": 0.0237,
+        "added": 0,
+        "added_rate": 0.0,
+        "owned": 5,
+        "owned_rate": 0.0161,
+        "preferred_vs_owned_lift": 1.472
+      },
+      {
+        "token": "funk crossover",
+        "preferred": 4,
+        "preferred_rate": 0.0237,
+        "added": 0,
+        "added_rate": 0.0,
+        "owned": 1,
+        "owned_rate": 0.0032,
+        "preferred_vs_owned_lift": 7.406
+      },
+      {
+        "token": "hardcore rap",
+        "preferred": 3,
+        "preferred_rate": 0.0178,
+        "added": 2,
+        "added_rate": 0.0206,
+        "owned": 5,
+        "owned_rate": 0.0161,
+        "preferred_vs_owned_lift": 1.106
+      },
+      {
+        "token": "house",
+        "preferred": 3,
+        "preferred_rate": 0.0178,
+        "added": 0,
+        "added_rate": 0.0,
+        "owned": 3,
+        "owned_rate": 0.0097,
+        "preferred_vs_owned_lift": 1.835
       },
       {
         "token": "alternative rap",
         "preferred": 3,
-        "preferred_rate": 0.019,
-        "added": 1,
-        "added_rate": 0.0132,
+        "preferred_rate": 0.0178,
+        "added": 2,
+        "added_rate": 0.0206,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
+      },
+      {
+        "token": "hip-hop/rap",
+        "preferred": 3,
+        "preferred_rate": 0.0178,
+        "added": 10,
+        "added_rate": 0.1031,
         "owned": 0,
         "owned_rate": 0.0,
         "preferred_vs_owned_lift": null
@@ -540,57 +2149,47 @@
       {
         "token": "dancehall crossover",
         "preferred": 2,
-        "preferred_rate": 0.0127,
+        "preferred_rate": 0.0118,
         "added": 1,
-        "added_rate": 0.0132,
+        "added_rate": 0.0103,
         "owned": 5,
-        "owned_rate": 0.0162,
-        "preferred_vs_owned_lift": 0.784
-      },
-      {
-        "token": "hardcore rap",
-        "preferred": 2,
-        "preferred_rate": 0.0127,
-        "added": 1,
-        "added_rate": 0.0132,
-        "owned": 5,
-        "owned_rate": 0.0162,
-        "preferred_vs_owned_lift": 0.784
-      },
-      {
-        "token": "house",
-        "preferred": 2,
-        "preferred_rate": 0.0127,
-        "added": 0,
-        "added_rate": 0.0,
-        "owned": 3,
-        "owned_rate": 0.0097,
-        "preferred_vs_owned_lift": 1.309
+        "owned_rate": 0.0161,
+        "preferred_vs_owned_lift": 0.733
       },
       {
         "token": "reggae",
         "preferred": 2,
-        "preferred_rate": 0.0127,
+        "preferred_rate": 0.0118,
         "added": 1,
-        "added_rate": 0.0132,
+        "added_rate": 0.0103,
         "owned": 2,
         "owned_rate": 0.0065,
-        "preferred_vs_owned_lift": 1.954
+        "preferred_vs_owned_lift": 1.815
       },
       {
         "token": "g-funk",
         "preferred": 2,
-        "preferred_rate": 0.0127,
+        "preferred_rate": 0.0118,
         "added": 1,
-        "added_rate": 0.0132,
+        "added_rate": 0.0103,
         "owned": 1,
         "owned_rate": 0.0032,
-        "preferred_vs_owned_lift": 3.969
+        "preferred_vs_owned_lift": 3.687
+      },
+      {
+        "token": "gangsta rap",
+        "preferred": 2,
+        "preferred_rate": 0.0118,
+        "added": 1,
+        "added_rate": 0.0103,
+        "owned": 1,
+        "owned_rate": 0.0032,
+        "preferred_vs_owned_lift": 3.687
       },
       {
         "token": "alternative",
         "preferred": 2,
-        "preferred_rate": 0.0127,
+        "preferred_rate": 0.0118,
         "added": 0,
         "added_rate": 0.0,
         "owned": 0,
@@ -600,9 +2199,9 @@
       {
         "token": "conscious rap",
         "preferred": 2,
-        "preferred_rate": 0.0127,
+        "preferred_rate": 0.0118,
         "added": 2,
-        "added_rate": 0.0263,
+        "added_rate": 0.0206,
         "owned": 0,
         "owned_rate": 0.0,
         "preferred_vs_owned_lift": null
@@ -610,47 +2209,47 @@
       {
         "token": "pop rock",
         "preferred": 1,
-        "preferred_rate": 0.0063,
+        "preferred_rate": 0.0059,
         "added": 0,
         "added_rate": 0.0,
         "owned": 7,
-        "owned_rate": 0.0227,
-        "preferred_vs_owned_lift": 0.278
+        "owned_rate": 0.0226,
+        "preferred_vs_owned_lift": 0.261
+      },
+      {
+        "token": "electronic",
+        "preferred": 1,
+        "preferred_rate": 0.0059,
+        "added": 0,
+        "added_rate": 0.0,
+        "owned": 4,
+        "owned_rate": 0.0129,
+        "preferred_vs_owned_lift": 0.457
       },
       {
         "token": "pop crossover",
         "preferred": 1,
-        "preferred_rate": 0.0063,
+        "preferred_rate": 0.0059,
         "added": 0,
         "added_rate": 0.0,
         "owned": 4,
         "owned_rate": 0.0129,
-        "preferred_vs_owned_lift": 0.488
+        "preferred_vs_owned_lift": 0.457
       },
       {
         "token": "trap soul",
         "preferred": 1,
-        "preferred_rate": 0.0063,
+        "preferred_rate": 0.0059,
         "added": 0,
         "added_rate": 0.0,
         "owned": 4,
         "owned_rate": 0.0129,
-        "preferred_vs_owned_lift": 0.488
-      },
-      {
-        "token": "gangsta rap",
-        "preferred": 1,
-        "preferred_rate": 0.0063,
-        "added": 0,
-        "added_rate": 0.0,
-        "owned": 1,
-        "owned_rate": 0.0032,
-        "preferred_vs_owned_lift": 1.969
+        "preferred_vs_owned_lift": 0.457
       },
       {
         "token": "christian hip-hop",
         "preferred": 1,
-        "preferred_rate": 0.0063,
+        "preferred_rate": 0.0059,
         "added": 0,
         "added_rate": 0.0,
         "owned": 0,
@@ -660,7 +2259,7 @@
       {
         "token": "hyphy",
         "preferred": 1,
-        "preferred_rate": 0.0063,
+        "preferred_rate": 0.0059,
         "added": 0,
         "added_rate": 0.0,
         "owned": 0,
@@ -670,7 +2269,7 @@
       {
         "token": "indie pop",
         "preferred": 1,
-        "preferred_rate": 0.0063,
+        "preferred_rate": 0.0059,
         "added": 0,
         "added_rate": 0.0,
         "owned": 0,
@@ -680,7 +2279,7 @@
       {
         "token": "latin pop",
         "preferred": 1,
-        "preferred_rate": 0.0063,
+        "preferred_rate": 0.0059,
         "added": 0,
         "added_rate": 0.0,
         "owned": 0,
@@ -690,22 +2289,32 @@
       {
         "token": "neo-soul",
         "preferred": 1,
-        "preferred_rate": 0.0063,
-        "added": 0,
-        "added_rate": 0.0,
+        "preferred_rate": 0.0059,
+        "added": 1,
+        "added_rate": 0.0103,
         "owned": 0,
         "owned_rate": 0.0,
         "preferred_vs_owned_lift": null
       },
       {
-        "token": "electronic",
-        "preferred": 0,
-        "preferred_rate": 0.0,
-        "added": 0,
-        "added_rate": 0.0,
-        "owned": 4,
-        "owned_rate": 0.0129,
-        "preferred_vs_owned_lift": 0.0
+        "token": "rock",
+        "preferred": 1,
+        "preferred_rate": 0.0059,
+        "added": 4,
+        "added_rate": 0.0412,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
+      },
+      {
+        "token": "soundtrack",
+        "preferred": 1,
+        "preferred_rate": 0.0059,
+        "added": 1,
+        "added_rate": 0.0103,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
       },
       {
         "token": "melodic rap",
@@ -771,8 +2380,8 @@
         "token": "soul",
         "preferred": 0,
         "preferred_rate": 0.0,
-        "added": 1,
-        "added_rate": 0.0132,
+        "added": 2,
+        "added_rate": 0.0206,
         "owned": 2,
         "owned_rate": 0.0065,
         "preferred_vs_owned_lift": 0.0
@@ -822,7 +2431,7 @@
         "preferred": 0,
         "preferred_rate": 0.0,
         "added": 1,
-        "added_rate": 0.0132,
+        "added_rate": 0.0103,
         "owned": 1,
         "owned_rate": 0.0032,
         "preferred_vs_owned_lift": 0.0
@@ -858,11 +2467,81 @@
         "preferred_vs_owned_lift": 0.0
       },
       {
+        "token": "adult contemporary",
+        "preferred": 0,
+        "preferred_rate": 0.0,
+        "added": 1,
+        "added_rate": 0.0103,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
+      },
+      {
         "token": "alternative r&b",
         "preferred": 0,
         "preferred_rate": 0.0,
         "added": 1,
-        "added_rate": 0.0132,
+        "added_rate": 0.0103,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
+      },
+      {
+        "token": "country",
+        "preferred": 0,
+        "preferred_rate": 0.0,
+        "added": 1,
+        "added_rate": 0.0103,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
+      },
+      {
+        "token": "dirty south",
+        "preferred": 0,
+        "preferred_rate": 0.0,
+        "added": 2,
+        "added_rate": 0.0206,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
+      },
+      {
+        "token": "latin",
+        "preferred": 0,
+        "preferred_rate": 0.0,
+        "added": 1,
+        "added_rate": 0.0103,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
+      },
+      {
+        "token": "rap",
+        "preferred": 0,
+        "preferred_rate": 0.0,
+        "added": 1,
+        "added_rate": 0.0103,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
+      },
+      {
+        "token": "teen pop",
+        "preferred": 0,
+        "preferred_rate": 0.0,
+        "added": 1,
+        "added_rate": 0.0103,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
+      },
+      {
+        "token": "urbano latino",
+        "preferred": 0,
+        "preferred_rate": 0.0,
+        "added": 1,
+        "added_rate": 0.0103,
         "owned": 0,
         "owned_rate": 0.0,
         "preferred_vs_owned_lift": null
@@ -872,7 +2551,7 @@
   "descriptor_comparison": {
     "nonblank_group_sizes": {
       "preferred": 145,
-      "added": 71,
+      "added": 72,
       "owned": 287
     },
     "tokens": [
@@ -881,7 +2560,7 @@
         "preferred": 81,
         "preferred_rate": 0.5586,
         "added": 37,
-        "added_rate": 0.5211,
+        "added_rate": 0.5139,
         "owned": 121,
         "owned_rate": 0.4216,
         "preferred_vs_owned_lift": 1.325
@@ -891,7 +2570,7 @@
         "preferred": 60,
         "preferred_rate": 0.4138,
         "added": 28,
-        "added_rate": 0.3944,
+        "added_rate": 0.3889,
         "owned": 62,
         "owned_rate": 0.216,
         "preferred_vs_owned_lift": 1.916
@@ -901,7 +2580,7 @@
         "preferred": 44,
         "preferred_rate": 0.3034,
         "added": 13,
-        "added_rate": 0.1831,
+        "added_rate": 0.1806,
         "owned": 57,
         "owned_rate": 0.1986,
         "preferred_vs_owned_lift": 1.528
@@ -911,7 +2590,7 @@
         "preferred": 35,
         "preferred_rate": 0.2414,
         "added": 17,
-        "added_rate": 0.2394,
+        "added_rate": 0.2361,
         "owned": 41,
         "owned_rate": 0.1429,
         "preferred_vs_owned_lift": 1.689
@@ -921,7 +2600,7 @@
         "preferred": 28,
         "preferred_rate": 0.1931,
         "added": 10,
-        "added_rate": 0.1408,
+        "added_rate": 0.1389,
         "owned": 42,
         "owned_rate": 0.1463,
         "preferred_vs_owned_lift": 1.32
@@ -931,7 +2610,7 @@
         "preferred": 22,
         "preferred_rate": 0.1517,
         "added": 6,
-        "added_rate": 0.0845,
+        "added_rate": 0.0833,
         "owned": 32,
         "owned_rate": 0.1115,
         "preferred_vs_owned_lift": 1.361
@@ -941,7 +2620,7 @@
         "preferred": 16,
         "preferred_rate": 0.1103,
         "added": 6,
-        "added_rate": 0.0845,
+        "added_rate": 0.0833,
         "owned": 44,
         "owned_rate": 0.1533,
         "preferred_vs_owned_lift": 0.72
@@ -951,7 +2630,7 @@
         "preferred": 13,
         "preferred_rate": 0.0897,
         "added": 4,
-        "added_rate": 0.0563,
+        "added_rate": 0.0556,
         "owned": 61,
         "owned_rate": 0.2125,
         "preferred_vs_owned_lift": 0.422
@@ -961,7 +2640,7 @@
         "preferred": 12,
         "preferred_rate": 0.0828,
         "added": 10,
-        "added_rate": 0.1408,
+        "added_rate": 0.1389,
         "owned": 21,
         "owned_rate": 0.0732,
         "preferred_vs_owned_lift": 1.131
@@ -971,7 +2650,7 @@
         "preferred": 11,
         "preferred_rate": 0.0759,
         "added": 8,
-        "added_rate": 0.1127,
+        "added_rate": 0.1111,
         "owned": 24,
         "owned_rate": 0.0836,
         "preferred_vs_owned_lift": 0.908
@@ -981,7 +2660,7 @@
         "preferred": 10,
         "preferred_rate": 0.069,
         "added": 6,
-        "added_rate": 0.0845,
+        "added_rate": 0.0833,
         "owned": 25,
         "owned_rate": 0.0871,
         "preferred_vs_owned_lift": 0.792
@@ -991,7 +2670,7 @@
         "preferred": 9,
         "preferred_rate": 0.0621,
         "added": 7,
-        "added_rate": 0.0986,
+        "added_rate": 0.0972,
         "owned": 1,
         "owned_rate": 0.0035,
         "preferred_vs_owned_lift": 17.743
@@ -1001,7 +2680,7 @@
         "preferred": 8,
         "preferred_rate": 0.0552,
         "added": 1,
-        "added_rate": 0.0141,
+        "added_rate": 0.0139,
         "owned": 27,
         "owned_rate": 0.0941,
         "preferred_vs_owned_lift": 0.587
@@ -1021,7 +2700,7 @@
         "preferred": 7,
         "preferred_rate": 0.0483,
         "added": 3,
-        "added_rate": 0.0423,
+        "added_rate": 0.0417,
         "owned": 20,
         "owned_rate": 0.0697,
         "preferred_vs_owned_lift": 0.693
@@ -1031,7 +2710,7 @@
         "preferred": 7,
         "preferred_rate": 0.0483,
         "added": 3,
-        "added_rate": 0.0423,
+        "added_rate": 0.0417,
         "owned": 13,
         "owned_rate": 0.0453,
         "preferred_vs_owned_lift": 1.066
@@ -1041,7 +2720,7 @@
         "preferred": 6,
         "preferred_rate": 0.0414,
         "added": 3,
-        "added_rate": 0.0423,
+        "added_rate": 0.0417,
         "owned": 28,
         "owned_rate": 0.0976,
         "preferred_vs_owned_lift": 0.424
@@ -1051,7 +2730,7 @@
         "preferred": 5,
         "preferred_rate": 0.0345,
         "added": 2,
-        "added_rate": 0.0282,
+        "added_rate": 0.0278,
         "owned": 22,
         "owned_rate": 0.0767,
         "preferred_vs_owned_lift": 0.45
@@ -1061,7 +2740,7 @@
         "preferred": 5,
         "preferred_rate": 0.0345,
         "added": 5,
-        "added_rate": 0.0704,
+        "added_rate": 0.0694,
         "owned": 12,
         "owned_rate": 0.0418,
         "preferred_vs_owned_lift": 0.825
@@ -1071,7 +2750,7 @@
         "preferred": 4,
         "preferred_rate": 0.0276,
         "added": 1,
-        "added_rate": 0.0141,
+        "added_rate": 0.0139,
         "owned": 16,
         "owned_rate": 0.0557,
         "preferred_vs_owned_lift": 0.496
@@ -1081,7 +2760,7 @@
         "preferred": 4,
         "preferred_rate": 0.0276,
         "added": 1,
-        "added_rate": 0.0141,
+        "added_rate": 0.0139,
         "owned": 10,
         "owned_rate": 0.0348,
         "preferred_vs_owned_lift": 0.793
@@ -1091,7 +2770,7 @@
         "preferred": 4,
         "preferred_rate": 0.0276,
         "added": 5,
-        "added_rate": 0.0704,
+        "added_rate": 0.0694,
         "owned": 4,
         "owned_rate": 0.0139,
         "preferred_vs_owned_lift": 1.986
@@ -1101,7 +2780,7 @@
         "preferred": 3,
         "preferred_rate": 0.0207,
         "added": 3,
-        "added_rate": 0.0423,
+        "added_rate": 0.0417,
         "owned": 15,
         "owned_rate": 0.0523,
         "preferred_vs_owned_lift": 0.396
@@ -1111,7 +2790,7 @@
         "preferred": 3,
         "preferred_rate": 0.0207,
         "added": 1,
-        "added_rate": 0.0141,
+        "added_rate": 0.0139,
         "owned": 13,
         "owned_rate": 0.0453,
         "preferred_vs_owned_lift": 0.457
@@ -1121,7 +2800,7 @@
         "preferred": 3,
         "preferred_rate": 0.0207,
         "added": 1,
-        "added_rate": 0.0141,
+        "added_rate": 0.0139,
         "owned": 12,
         "owned_rate": 0.0418,
         "preferred_vs_owned_lift": 0.495
@@ -1131,7 +2810,7 @@
         "preferred": 3,
         "preferred_rate": 0.0207,
         "added": 2,
-        "added_rate": 0.0282,
+        "added_rate": 0.0278,
         "owned": 5,
         "owned_rate": 0.0174,
         "preferred_vs_owned_lift": 1.19
@@ -1151,7 +2830,7 @@
         "preferred": 2,
         "preferred_rate": 0.0138,
         "added": 1,
-        "added_rate": 0.0141,
+        "added_rate": 0.0139,
         "owned": 22,
         "owned_rate": 0.0767,
         "preferred_vs_owned_lift": 0.18
@@ -1201,7 +2880,7 @@
         "preferred": 0,
         "preferred_rate": 0.0,
         "added": 2,
-        "added_rate": 0.0282,
+        "added_rate": 0.0278,
         "owned": 4,
         "owned_rate": 0.0139,
         "preferred_vs_owned_lift": 0.0
@@ -1211,7 +2890,7 @@
         "preferred": 0,
         "preferred_rate": 0.0,
         "added": 1,
-        "added_rate": 0.0141,
+        "added_rate": 0.0139,
         "owned": 4,
         "owned_rate": 0.0139,
         "preferred_vs_owned_lift": 0.0
@@ -1247,11 +2926,51 @@
         "preferred_vs_owned_lift": 0.0
       },
       {
+        "token": "horns",
+        "preferred": 0,
+        "preferred_rate": 0.0,
+        "added": 1,
+        "added_rate": 0.0139,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
+      },
+      {
+        "token": "percussion",
+        "preferred": 0,
+        "preferred_rate": 0.0,
+        "added": 1,
+        "added_rate": 0.0139,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
+      },
+      {
+        "token": "smooth-vocals",
+        "preferred": 0,
+        "preferred_rate": 0.0,
+        "added": 1,
+        "added_rate": 0.0139,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
+      },
+      {
+        "token": "strings",
+        "preferred": 0,
+        "preferred_rate": 0.0,
+        "added": 1,
+        "added_rate": 0.0139,
+        "owned": 0,
+        "owned_rate": 0.0,
+        "preferred_vs_owned_lift": null
+      },
+      {
         "token": "warm",
         "preferred": 0,
         "preferred_rate": 0.0,
         "added": 1,
-        "added_rate": 0.0141,
+        "added_rate": 0.0139,
         "owned": 0,
         "owned_rate": 0.0,
         "preferred_vs_owned_lift": null
@@ -1338,7 +3057,7 @@
   },
   "validation_errors": [],
   "limitations": [
-    "Owned records are repository evidence, not a live Apple Music account export.",
+    "The current export is a dated snapshot, not a live Apple Music account; historical and present exclusions coexist in the compatibility tables.",
     "Artist credit strings are display credits, not verified person-level artist identities.",
     "Genres can overlap; audit descriptors and some dates are provisional.",
     "Non-additions/skips do not establish dislike; ordinary ownership is a comparison group, not a negative rating.",

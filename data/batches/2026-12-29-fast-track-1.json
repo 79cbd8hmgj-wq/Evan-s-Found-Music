@@ -1,0 +1,602 @@
+{
+  "batch_id": "2026-12-29-fast-track-1",
+  "method": "manual-full-export-fast-track",
+  "source_commit": "b6593c3d7cd4f5025b4643375e8cb96b3c40e138",
+  "requested_size": 20,
+  "eligibility_window": [
+    1989,
+    2016
+  ],
+  "selection_note": "Manually selected from the already researched queue using the complete 1,182-item library export, 176 playlist favorites, historical preference anchors, and diverse musical connections. Exact catalog IDs/ISRCs, inventory and catalog title/credit aliases, and conservative edition normalization checked against current export, historical library, feedback and prior exposures. No audio analysis, automatic ranking or claims of listener recognition. The current playlist and explicit historical ratings are distinct signals. Readiness to recommend does not require annotating the remaining unknown library metadata.",
+  "status": "feedback-recorded",
+  "tracks": [
+    {
+      "rank": 1,
+      "title": "No Better Love (feat. Rell)",
+      "artist": "Young Gunz",
+      "year": 2004,
+      "inventory_title": "No Better Love (feat. Rell)",
+      "inventory_artist": "Young Gunz",
+      "catalog_id": "1422901631",
+      "isrc": "USDJ20301515",
+      "catalog_url": "https://music.apple.com/us/album/no-better-love-feat-rell/1422901254?i=1422901631",
+      "genres": "Hip-Hop/Rap",
+      "taste_lane": "polished-rap-rnb-crossover",
+      "discovery_lane_hypothesis": "recognition-unknown",
+      "anchor_record_ids": [
+        34,
+        18
+      ],
+      "fit_hypothesis": "Rell feature and documented Luther Vandross sample/hook support a crossover test.",
+      "evidence_level": "catalog-plus-text-sound-source",
+      "sound_descriptors": [
+        "sample-driven",
+        "melodic-hook"
+      ],
+      "evidence_sources": [
+        {
+          "url": "https://www.hotnewhiphop.com/768758-best-luther-vandross-samples-in-hip-hop",
+          "claim": "Identifies a Luther Vandross sample and discusses the upbeat hook."
+        }
+      ],
+      "recognition": null,
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 2,
+      "title": "Hit the Freeway (feat. Loon) [Radio Version with Rap]",
+      "artist": "Toni Braxton",
+      "year": 2002,
+      "inventory_title": "Hit the Freeway (feat. Loon) [Radio Version with Rap]",
+      "inventory_artist": "Toni Braxton",
+      "catalog_id": "1523109652",
+      "isrc": "USAR10201058",
+      "catalog_url": "https://music.apple.com/us/album/hit-the-freeway-feat-loon-radio-version-with-rap/1523109441?i=1523109652",
+      "genres": "R&B/Soul",
+      "taste_lane": "polished-rap-rnb-crossover",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        34,
+        18
+      ],
+      "fit_hypothesis": "Loon is featured on this specific Toni Braxton radio version; test the singer/rapper pairing.",
+      "evidence_level": "catalog-identity-and-fit-hypothesis",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "recognition": null,
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 3,
+      "title": "Good Lovin' (feat. Fabolous & Ryan Leslie)",
+      "artist": "Slim",
+      "year": 2008,
+      "inventory_title": "Good Lovin' (feat. Fabolous & Ryan Leslie)",
+      "inventory_artist": "Slim",
+      "catalog_id": "295694569",
+      "isrc": "USEA20801175",
+      "catalog_url": "https://music.apple.com/us/album/good-lovin-feat-fabolous-ryan-leslie/295694556?i=295694569",
+      "genres": "R&B/Soul",
+      "taste_lane": "polished-rap-rnb-crossover",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        25
+      ],
+      "fit_hypothesis": "Fabolous and Ryan Leslie are credited alongside Slim; test the guest-rap crossover.",
+      "evidence_level": "catalog-identity-and-fit-hypothesis",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "recognition": null,
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 4,
+      "title": "You (feat. Snoop Dogg & Q-TIp)",
+      "artist": "Lucy Pearl",
+      "year": 2000,
+      "inventory_title": "You (feat. Snoop Dogg & Q-TIp)",
+      "inventory_artist": "Lucy Pearl",
+      "catalog_id": "324204919",
+      "isrc": "CAU110013895",
+      "catalog_url": "https://music.apple.com/us/album/you-feat-snoop-dogg-q-tip/324204773?i=324204919",
+      "genres": "R&B/Soul",
+      "taste_lane": "smooth-rnb",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        159
+      ],
+      "fit_hypothesis": "Snoop Dogg and Q-Tip features provide a concrete R&B/rap collaboration lead.",
+      "evidence_level": "catalog-identity-and-fit-hypothesis",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "recognition": null,
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 5,
+      "title": "No One Else (feat. Da Brat)",
+      "artist": "Total",
+      "year": 1995,
+      "inventory_title": "No One Else (feat. Da Brat)",
+      "inventory_artist": "Total",
+      "catalog_id": "578516384",
+      "isrc": "USBB40581128",
+      "catalog_url": "https://music.apple.com/us/album/no-one-else-feat-da-brat/578516369?i=578516384",
+      "genres": "Hip-Hop/Rap|Rap|R&B/Soul",
+      "taste_lane": "polished-rap-rnb-crossover",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        34
+      ],
+      "fit_hypothesis": "Total appears on the Mase favorite; Da Brat guest credit provides a separate crossover route.",
+      "evidence_level": "catalog-identity-and-fit-hypothesis",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "recognition": null,
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 6,
+      "title": "You Know That I Love You",
+      "artist": "Donell Jones",
+      "year": 2002,
+      "inventory_title": "You Know That I Love You",
+      "inventory_artist": "Donell Jones",
+      "catalog_id": "286588613",
+      "isrc": "USAR10200071",
+      "catalog_url": "https://music.apple.com/us/album/you-know-that-i-love-you/286588608?i=286588613",
+      "genres": "R&B/Soul",
+      "taste_lane": "smooth-rnb",
+      "discovery_lane_hypothesis": "familiar-artist",
+      "anchor_record_ids": [
+        57
+      ],
+      "fit_hypothesis": "Same artist as a favorite; test the distinct 2002 recording.",
+      "evidence_level": "catalog-identity-and-fit-hypothesis",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "recognition": null,
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 7,
+      "title": "Can We (feat. Missy Elliott)",
+      "artist": "SWV",
+      "year": 1997,
+      "inventory_title": "Can We (feat. Missy Elliott)",
+      "inventory_artist": "SWV",
+      "catalog_id": "253641165",
+      "isrc": "USRC10202261",
+      "catalog_url": "https://music.apple.com/us/album/can-we-feat-missy-elliott/253640878?i=253641165",
+      "genres": "R&B/Soul|Contemporary R&B|Dance|Hip-Hop/Rap|Hip-Hop|House",
+      "taste_lane": "polished-rap-rnb-crossover",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        200
+      ],
+      "fit_hypothesis": "Missy Elliott guest and Timbaland production credit link to a starred Timbaland track.",
+      "evidence_level": "catalog-plus-credit-source",
+      "sound_descriptors": [],
+      "evidence_sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Can_We",
+          "claim": "Documents Missy Elliott's guest performance and Timbaland production."
+        }
+      ],
+      "recognition": null,
+      "outcome": "starred",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 8,
+      "title": "A Girl Like You (feat. Treach)",
+      "artist": "Aaliyah",
+      "year": 1996,
+      "inventory_title": "A Girl Like You (feat. Treach)",
+      "inventory_artist": "Aaliyah",
+      "catalog_id": "1769721514",
+      "isrc": "USUYG1353138",
+      "catalog_url": "https://music.apple.com/us/album/a-girl-like-you-feat-treach/1769721510?i=1769721514",
+      "genres": "R&B/Soul",
+      "taste_lane": "polished-rap-rnb-crossover",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        171,
+        18
+      ],
+      "fit_hypothesis": "Treach feature suggests another 1990s R&B/rap pairing to test.",
+      "evidence_level": "catalog-identity-and-fit-hypothesis",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "recognition": null,
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 9,
+      "title": "Damn (Should've Treated U Right)",
+      "artist": "So Plush & Ja Rule",
+      "year": 1999,
+      "inventory_title": "Damn (Should've Treated U Right)",
+      "inventory_artist": "So Plush & Ja Rule",
+      "catalog_id": "186324969",
+      "isrc": "USSM19905847",
+      "catalog_url": "https://music.apple.com/us/album/damn-shouldve-treated-u-right/186324428?i=186324969",
+      "genres": "Soundtrack",
+      "taste_lane": "polished-rap-rnb-crossover",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        50
+      ],
+      "fit_hypothesis": "Ja Rule shares lead credit, connecting to an added Ja Rule/Lloyd crossover.",
+      "evidence_level": "catalog-identity-and-fit-hypothesis",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "recognition": null,
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 10,
+      "title": "Gone Be Fine (feat. OutKast)",
+      "artist": "Monica",
+      "year": 1998,
+      "inventory_title": "Gone Be Fine (feat. OutKast)",
+      "inventory_artist": "Monica",
+      "catalog_id": "258595728",
+      "isrc": "USAR19800078",
+      "catalog_url": "https://music.apple.com/us/album/gone-be-fine-feat-outkast/258594730?i=258595728",
+      "genres": "R&B/Soul",
+      "taste_lane": "polished-rap-rnb-crossover",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        141
+      ],
+      "fit_hypothesis": "OutKast feature directly connects to a starred artist.",
+      "evidence_level": "catalog-identity-and-fit-hypothesis",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "recognition": null,
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 11,
+      "title": "Girls Dem Sugar",
+      "artist": "Beenie Man",
+      "year": 2000,
+      "inventory_title": "Girls Dem Sugar",
+      "inventory_artist": "Beenie Man",
+      "catalog_id": "723518425",
+      "isrc": "USVI20000026",
+      "catalog_url": "https://music.apple.com/us/album/girls-dem-sugar/723518371?i=723518425",
+      "genres": "Reggae|Modern Dancehall",
+      "taste_lane": "rhythmic-pop-dancehall",
+      "discovery_lane_hypothesis": "recognition-unknown",
+      "anchor_record_ids": [
+        75,
+        144
+      ],
+      "fit_hypothesis": "Mya vocals and documented dancehall/R&B rhythmic treatment support a rhythmic crossover test.",
+      "evidence_level": "catalog-plus-text-sound-source",
+      "sound_descriptors": [
+        "syncopated-rhythm",
+        "rnb-dancehall-crossover"
+      ],
+      "evidence_sources": [
+        {
+          "url": "https://www.allmusic.com/song/girls-dem-sugar-t3725548",
+          "claim": "Review describes syncopated dancehall rhythm and Mya's vocals."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Girls_Dem_Sugar",
+          "claim": "Documents Mya's feature and 2000 release."
+        }
+      ],
+      "recognition": null,
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 12,
+      "title": "Magic",
+      "artist": "Robin Thicke",
+      "year": 2008,
+      "inventory_title": "Magic",
+      "inventory_artist": "Robin Thicke",
+      "catalog_id": "1443314340",
+      "isrc": "USUM70811954",
+      "catalog_url": "https://music.apple.com/us/album/magic/1443314198?i=1443314340",
+      "genres": "R&B/Soul|Soul|Pop|Adult Contemporary|Neo-Soul|Rock|Contemporary R&B",
+      "taste_lane": "smooth-rnb",
+      "discovery_lane_hypothesis": "recognition-unknown",
+      "anchor_record_ids": [
+        57,
+        141
+      ],
+      "fit_hypothesis": "Documented brass, strings, percussion and smooth vocals offer another groove-oriented R&B lead.",
+      "evidence_level": "catalog-plus-text-sound-source",
+      "sound_descriptors": [
+        "strings",
+        "percussion",
+        "horns",
+        "smooth-vocals"
+      ],
+      "evidence_sources": [
+        {
+          "url": "https://soulbounce.com/2008/05/robin_thickes_new_single_is_pure_magic/",
+          "claim": "Contemporary review describes strings, percussion, horns and smooth vocals."
+        }
+      ],
+      "recognition": null,
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 13,
+      "title": "Come Here (feat. Miguel)",
+      "artist": "Talib Kweli",
+      "year": 2013,
+      "inventory_title": "Come Here (feat. Miguel)",
+      "inventory_artist": "Talib Kweli",
+      "catalog_id": "1021686510",
+      "isrc": "QMJE31300006",
+      "catalog_url": "https://music.apple.com/us/album/come-here-feat-miguel/1021686486?i=1021686510",
+      "genres": "Hip-Hop/Rap",
+      "taste_lane": "atmospheric-reflective-crossover",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        464
+      ],
+      "fit_hypothesis": "Miguel is featured on both the candidate and the Wale anchor.",
+      "evidence_level": "catalog-identity-and-fit-hypothesis",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "recognition": null,
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 14,
+      "title": "Breakadawn",
+      "artist": "De La Soul",
+      "year": 1993,
+      "inventory_title": "Breakadawn",
+      "inventory_artist": "De La Soul",
+      "catalog_id": "1664590462",
+      "isrc": "QMMEH2200184",
+      "catalog_url": "https://music.apple.com/us/album/breakadawn/1664590204?i=1664590462",
+      "genres": "Hip-Hop/Rap|Alternative Rap",
+      "taste_lane": "soulful-sample-funk-rap",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        33,
+        3
+      ],
+      "fit_hypothesis": "De La Soul is credited on the Gorillaz anchor; museum-documented soul samples provide another route.",
+      "evidence_level": "catalog-plus-text-sound-source",
+      "sound_descriptors": [
+        "sample-driven"
+      ],
+      "evidence_sources": [
+        {
+          "url": "https://mopop.emuseum.com/objects/107808/breakadawn--en-focus",
+          "claim": "Museum object record documents Smokey Robinson and Michael Jackson samples."
+        }
+      ],
+      "recognition": null,
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 15,
+      "title": "The Come Up",
+      "artist": "AZ",
+      "year": 2005,
+      "inventory_title": "The Come Up",
+      "inventory_artist": "AZ",
+      "catalog_id": "1752153365",
+      "isrc": "USKO10501983",
+      "catalog_url": "https://music.apple.com/us/album/the-come-up/1752151509?i=1752153365",
+      "genres": "Hip-Hop/Rap",
+      "taste_lane": "soulful-sample-funk-rap",
+      "discovery_lane_hypothesis": "familiar-artist",
+      "anchor_record_ids": [
+        3
+      ],
+      "fit_hypothesis": "Another distinct AZ recording, linked to a star; test soulful rap.",
+      "evidence_level": "catalog-identity-and-fit-hypothesis",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "recognition": null,
+      "outcome": "added",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 16,
+      "title": "Chillin (feat. Lady GaGa) [Bonus Track]",
+      "artist": "Wale",
+      "year": 2009,
+      "inventory_title": "Chillin (feat. Lady GaGa) [Bonus Track]",
+      "inventory_artist": "Wale",
+      "catalog_id": "1443221555",
+      "isrc": "USUM70960487",
+      "catalog_url": "https://music.apple.com/us/album/chillin-feat-lady-gaga-bonus-track/1443221533?i=1443221555",
+      "genres": "Hip-Hop/Rap|Rap|Underground Rap|Hardcore Rap",
+      "taste_lane": "rhythmic-pop-dancehall",
+      "discovery_lane_hypothesis": "familiar-artist",
+      "anchor_record_ids": [
+        464,
+        144
+      ],
+      "fit_hypothesis": "Wale and Lady Gaga pairing plus documented hook gives a rap/pop crossover lead.",
+      "evidence_level": "catalog-plus-text-sound-source",
+      "sound_descriptors": [
+        "bouncy-hook",
+        "club-oriented"
+      ],
+      "evidence_sources": [
+        {
+          "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2009/BB-2009-07-25.pdf#page=47",
+          "claim": "Contemporary review describes a bouncy hook and club-oriented treatment."
+        }
+      ],
+      "recognition": null,
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 17,
+      "title": "The Worst",
+      "artist": "Jhené Aiko",
+      "year": 2013,
+      "inventory_title": "The Worst",
+      "inventory_artist": "Jhené Aiko",
+      "catalog_id": "1443200606",
+      "isrc": "USUM71312791",
+      "catalog_url": "https://music.apple.com/us/album/the-worst/1443200234?i=1443200606",
+      "genres": "R&B/Soul|Contemporary R&B|Rock",
+      "taste_lane": "atmospheric-reflective-crossover",
+      "discovery_lane_hypothesis": "recognition-unknown",
+      "anchor_record_ids": [
+        467,
+        224
+      ],
+      "fit_hypothesis": "Documented piano-led reflective track tests the later emotional R&B lane.",
+      "evidence_level": "catalog-plus-text-sound-source",
+      "sound_descriptors": [
+        "piano-led",
+        "reflective"
+      ],
+      "evidence_sources": [
+        {
+          "url": "https://lamag.com/music/jhene-aiko-sail-out-interview/",
+          "claim": "Interview discusses the piano intro and reflective breakup subject."
+        }
+      ],
+      "recognition": null,
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 18,
+      "title": "Girls All Pause (feat. Nate Dogg & Roscoe) [2012 Remaster]",
+      "artist": "Kurupt",
+      "year": 1999,
+      "inventory_title": "Girls All Pause (feat. Nate Dogg & Roscoe)",
+      "inventory_artist": "Kurupt",
+      "catalog_id": "573209311",
+      "isrc": "USGZ21243205",
+      "catalog_url": "https://music.apple.com/us/album/girls-all-pause-feat-nate-dogg-roscoe-2012-remaster/573209134?i=573209311",
+      "genres": "Hip-Hop/Rap",
+      "taste_lane": "harder-lyrical-rap",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        398
+      ],
+      "fit_hypothesis": "Nate Dogg and Roscoe features connect to a starred Nate Dogg track.",
+      "evidence_level": "catalog-identity-and-fit-hypothesis",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "recognition": null,
+      "outcome": "starred",
+      "enjoyed": true,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 19,
+      "title": "Stylo (feat. Mos Def and Bobby Womack)",
+      "artist": "Gorillaz",
+      "year": 2010,
+      "inventory_title": "Stylo (feat. Mos Def and Bobby Womack)",
+      "inventory_artist": "Gorillaz",
+      "catalog_id": "850569467",
+      "isrc": "GBAYE1400436",
+      "catalog_url": "https://music.apple.com/us/album/stylo-feat-mos-def-and-bobby-womack/850569437?i=850569467",
+      "genres": "Alternative",
+      "taste_lane": "alternative-pop-crossover",
+      "discovery_lane_hypothesis": "familiar-artist",
+      "anchor_record_ids": [
+        33
+      ],
+      "fit_hypothesis": "Same lead group as a star; credited Mos Def and Bobby Womack offer a different vocal combination.",
+      "evidence_level": "catalog-plus-text-sound-source",
+      "sound_descriptors": [
+        "bass-heavy",
+        "electronic",
+        "vocal-interplay"
+      ],
+      "evidence_sources": [
+        {
+          "url": "https://pitchfork.com/reviews/tracks/11734-stylo/",
+          "claim": "Review discusses bass-driven electronic production and Mos Def/Bobby Womack performances."
+        },
+        {
+          "url": "https://www.thefader.com/2010/01/20/stream-gorillaz-f-bobby-womack-mos-def-stylo",
+          "claim": "Review describes midtempo bass and Womack chorus."
+        }
+      ],
+      "recognition": null,
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    },
+    {
+      "rank": 20,
+      "title": "Anywhere",
+      "artist": "112",
+      "year": 1998,
+      "inventory_title": "Anywhere",
+      "inventory_artist": "112",
+      "catalog_id": "79039104",
+      "isrc": "USBB40580300",
+      "catalog_url": "https://music.apple.com/us/album/anywhere/79039136?i=79039104",
+      "genres": "R&B/Soul|Hip-Hop/Rap|Hip-Hop",
+      "taste_lane": "smooth-rnb",
+      "discovery_lane_hypothesis": "recognition-unknown",
+      "anchor_record_ids": [
+        387,
+        57
+      ],
+      "fit_hypothesis": "112 album recording, a smooth-R&B lane hypothesis; catalog genre does not prove sonic similarity.",
+      "evidence_level": "catalog-identity-and-fit-hypothesis",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "recognition": null,
+      "outcome": "cut",
+      "enjoyed": null,
+      "feedback_source": "user additions screenshot and explicit everything else cut"
+    }
+  ],
+  "outcomes": {
+    "accepted": 7,
+    "starred": 2,
+    "added_nonstar": 5,
+    "cut": 13,
+    "recognition_reported": 0,
+    "source": "user screenshot and explicit everything else cut; now-playing bar alone is not ownership evidence. Chicago Freestyle and I Owe were already in export."
+  }
+}

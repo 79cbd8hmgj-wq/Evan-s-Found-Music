@@ -1,0 +1,663 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-29",
+  "source_sha256": "4433258fb81fdf26ec0adce25f85e0b95c4bfeef40f7d481b6c71684121cee9d",
+  "source_rows": 1805,
+  "song_rows": 1182,
+  "favorite_playlist_rows": 176,
+  "artist_rows": 447,
+  "private_song_ids_omitted": 6,
+  "private_artist_ids_omitted": 447,
+  "legacy_identity_count": 553,
+  "legacy_current_identities": 510,
+  "legacy_only_ids": [
+    6,
+    58,
+    130,
+    131,
+    158,
+    333,
+    348,
+    371,
+    372,
+    373,
+    388,
+    391,
+    392,
+    393,
+    394,
+    398,
+    427,
+    429,
+    430,
+    431,
+    432,
+    433,
+    434,
+    435,
+    441,
+    444,
+    445,
+    446,
+    449,
+    451,
+    457,
+    458,
+    461,
+    462,
+    463,
+    470,
+    499,
+    502,
+    514,
+    527,
+    529,
+    531,
+    543
+  ],
+  "new_exclusion_identities": 663,
+  "current_exclusion_identities": 1173,
+  "historical_and_current_exclusion_identities": 1216,
+  "match_method_counts": {
+    "engine-alias": 482,
+    "new-export-identity": 664,
+    "edition-normalized": 19,
+    "catalog-id": 7,
+    "manual-display-alias": 4,
+    "shared-exclusion-identity-distinct-isrc": 6
+  },
+  "candidate_count_before_export": 707,
+  "candidate_count_after_export": 673,
+  "removed_candidates": [
+    {
+      "candidate": {
+        "title": "The Love You Need (Featuring Rashad)",
+        "artist": "Mase",
+        "year": "2004",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0596"
+      ],
+      "matched_record_ids": [
+        883
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Ms. Jackson (Radio Mix)",
+        "artist": "Outkast",
+        "year": "2000",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0643"
+      ],
+      "matched_record_ids": [
+        911
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Playa Cardz Right (feat. 2Pac)",
+        "artist": "Keyshia Cole",
+        "year": "2008",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0800"
+      ],
+      "matched_record_ids": [
+        1002
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "California Love (feat. Roger Troutman & Dr. Dre)",
+        "artist": "2Pac",
+        "year": "1995",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0138"
+      ],
+      "matched_record_ids": [
+        632
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "By My Side (feat. Ne-Yo)",
+        "artist": "Jadakiss",
+        "year": "2009",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0132"
+      ],
+      "matched_record_ids": [
+        628
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "California Gurls (feat. Snoop Dogg)",
+        "artist": "Katy Perry",
+        "year": "2010",
+        "genres": "Pop",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0137"
+      ],
+      "matched_record_ids": [
+        631
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Still D.R.E. (feat. Snoop Dogg)",
+        "artist": "Dr. Dre",
+        "year": "1999",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0925"
+      ],
+      "matched_record_ids": [
+        1083
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "The Next Episode (feat. Snoop Dogg)",
+        "artist": "Dr. Dre",
+        "year": "1999",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0680"
+      ],
+      "matched_record_ids": [
+        934
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Nuthin' but a \"G\" Thang (feat. Snoop Dogg)",
+        "artist": "Dr. Dre",
+        "year": "2016",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0713"
+      ],
+      "matched_record_ids": [
+        953
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Low (feat. T-Pain)",
+        "artist": "Flo Rida",
+        "year": "2007",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0582"
+      ],
+      "matched_record_ids": [
+        881
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "The World Is Yours",
+        "artist": "Nas",
+        "year": "1994",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E1139"
+      ],
+      "matched_record_ids": [
+        1192
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Nas Is Like",
+        "artist": "Nas",
+        "year": "1999",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0714"
+      ],
+      "matched_record_ids": [
+        954
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "None of Ur Friends Business",
+        "artist": "Ginuwine",
+        "year": "1999",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0725"
+      ],
+      "matched_record_ids": [
+        962
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "None of Ur Friends Business (Radio Edit)",
+        "artist": "Ginuwine",
+        "year": "1999",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0725"
+      ],
+      "matched_record_ids": [
+        962
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Down On Me (feat. 50 Cent)",
+        "artist": "Jeremih",
+        "year": "2010",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0236"
+      ],
+      "matched_record_ids": [
+        692
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "How We Do (feat. 50 Cent)",
+        "artist": "The Game",
+        "year": "2004",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0426"
+      ],
+      "matched_record_ids": [
+        805
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Yeah! (feat. Lil Jon & Ludacris)",
+        "artist": "USHER",
+        "year": "2004",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E1143"
+      ],
+      "matched_record_ids": [
+        1196
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Break Your Heart (feat. Ludacris)",
+        "artist": "Taio Cruz",
+        "year": "2009",
+        "genres": "Pop",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0101"
+      ],
+      "matched_record_ids": [
+        613
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Ride (feat. Ludacris)",
+        "artist": "Ciara",
+        "year": "2010",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0829"
+      ],
+      "matched_record_ids": [
+        1020
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Glamorous (feat. Ludacris)",
+        "artist": "Fergie",
+        "year": "2006",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0350"
+      ],
+      "matched_record_ids": [
+        757
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Area Codes (feat. Nate Dogg)",
+        "artist": "Ludacris",
+        "year": "2001",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0026"
+      ],
+      "matched_record_ids": [
+        568
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "My Chick Bad (feat. Nicki Minaj)",
+        "artist": "Ludacris",
+        "year": "2010",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0647"
+      ],
+      "matched_record_ids": [
+        915
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Ex-Factor",
+        "artist": "Lauryn Hill",
+        "year": "1998",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0273"
+      ],
+      "matched_record_ids": [
+        709
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Doo Wop (That Thing)",
+        "artist": "Lauryn Hill",
+        "year": "1998",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0230"
+      ],
+      "matched_record_ids": [
+        687
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "4 Ever (feat. Fabolous)",
+        "artist": "Lil' Mo",
+        "year": "2003",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E1181"
+      ],
+      "matched_record_ids": [
+        1215
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Addiction (feat. Cassie & Fabolous)",
+        "artist": "Ryan Leslie",
+        "year": "2008",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0032"
+      ],
+      "matched_record_ids": [
+        571
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Omg (feat. will.i.am)",
+        "artist": "USHER",
+        "year": "2010",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0730"
+      ],
+      "matched_record_ids": [
+        965
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "'Till I Collapse (feat. Nate Dogg)",
+        "artist": "Eminem",
+        "year": "2002",
+        "genres": "Soundtrack",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E1162"
+      ],
+      "matched_record_ids": [
+        1205
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Party We Will Throw Now!",
+        "artist": "Warren G, Nate Dogg & The Game",
+        "year": "2012",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0764"
+      ],
+      "matched_record_ids": [
+        979
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Telephone (feat. Beyoncé)",
+        "artist": "Lady Gaga",
+        "year": "2009",
+        "genres": "Pop",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0991"
+      ],
+      "matched_record_ids": [
+        1112
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Foolish",
+        "artist": "Ashanti",
+        "year": "2002",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0297"
+      ],
+      "matched_record_ids": [
+        728
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "Happy",
+        "artist": "Ashanti",
+        "year": "2002",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0395"
+      ],
+      "matched_record_ids": [
+        784
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "I'm Real (feat. Jennifer Lopez) [Murder Remix]",
+        "artist": "Ja Rule",
+        "year": "2001",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0509"
+      ],
+      "matched_record_ids": [
+        842
+      ],
+      "reason": "complete-library-export-overlap"
+    },
+    {
+      "candidate": {
+        "title": "New York",
+        "artist": "Fat Joe, Ja Rule & Jadakiss",
+        "year": "2004",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "matched_export_item_ids": [
+        "E0679"
+      ],
+      "matched_record_ids": [
+        933
+      ],
+      "reason": "complete-library-export-overlap"
+    }
+  ],
+  "removed_research": [
+    {
+      "research": {
+        "inventory_title": "The Love You Need (Featuring Rashad)",
+        "inventory_artist": "Mase",
+        "inventory_year": 2004,
+        "inventory_origin": "existing-candidate",
+        "catalog_id": "1515261691",
+        "catalog_title": "The Love You Need (feat. Rashad)",
+        "catalog_artist": "Mase",
+        "catalog_release_date": "2004-08-24",
+        "catalog_url": "https://music.apple.com/us/album/the-love-you-need-feat-rashad/1515261687?i=1515261691",
+        "isrc": "USBB40580596",
+        "album": "R&B Break-Up",
+        "duration_ms": 246307,
+        "catalog_genres": [
+          "Hip-Hop/Rap"
+        ],
+        "composer_credit": "J.Y. Park & Mason Betha",
+        "in_library_at_lookup": false,
+        "year_basis": "tracked inventory year; catalog edition date separately recorded",
+        "taste_lane": "polished-rap-rnb-crossover",
+        "discovery_lane_hypothesis": "familiar-artist",
+        "anchor_record_ids": [
+          34,
+          29
+        ],
+        "fit_hypothesis": "Rashad feature and Mase lead connect to two favorites; test the individual track.",
+        "sound_descriptors": [],
+        "evidence_sources": [],
+        "evidence_level": "catalog-identity-and-fit-hypothesis"
+      },
+      "matched_export_item_ids": [
+        "E0596"
+      ]
+    }
+  ],
+  "reviewed_count_after_export": 43,
+  "limitations": [
+    "Library Songs rows are the authoritative current inventory; Type=Favorite on those rows is an exporter category, not an independent preference rating.",
+    "Favorite Songs is a separate explicit playlist membership snapshot; it is not inserted as synthetic historical recommendation feedback.",
+    "Legacy-only identities remain exclusions and historical evidence, not current ownership assertions.",
+    "ISRC duplicates and overlapping aliases can share an exclusion identity; all exact source items and distinct ISRCs remain preserved. Shared identities are not proof of identical recordings.",
+    "The raw export supplied no year, genre or acoustic fields. New owned identities leave those unknown.",
+    "Account-scoped artist and local-song IDs are omitted; only public numeric catalog IDs are stored."
+  ]
+}

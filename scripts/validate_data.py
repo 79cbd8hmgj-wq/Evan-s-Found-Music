@@ -42,7 +42,7 @@ def main() -> None:
 
     print(
         f"validated {len(candidates)} candidates against "
-        f"{len(library)} library tracks, {len(history)} feedback events, "
+        f"{len(library)} library exclusion identities, {len(history)} feedback events, "
         f"and {len(seen)} served recommendations"
     )
 

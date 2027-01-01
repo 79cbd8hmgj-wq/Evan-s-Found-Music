@@ -1,0 +1,671 @@
+{
+  "schema_version": 1,
+  "status": "unissued-candidate-research",
+  "source_commit": "cc3217e2a752058c03b6d99556138cbd5309153e",
+  "catalog_access_date": "2026-12-29",
+  "catalog_source": "Apple Music US catalog metadata and exact catalog inLibrary field",
+  "limitations": [
+    "Exact catalog inLibrary=false is not proof every version is absent from the user's collection or playlists.",
+    "Catalog edition dates are distinct from independently verified original recording dates.",
+    "Fit and discovery labels are hypotheses, not measured acoustics or verified recognition. No audio retrieved or analyzed.",
+    "No new batch issued; research creates no exposure or feedback.",
+    "Complete library export supersedes earlier exact catalog inLibrary flags; removed overlaps are preserved in the export reconciliation report."
+  ],
+  "tracks": [
+    {
+      "inventory_title": "Come and Get With Me (feat. Snoop Dogg)",
+      "inventory_artist": "Keith Sweat",
+      "inventory_year": 1998,
+      "inventory_origin": "existing-candidate",
+      "catalog_id": "1064327289",
+      "catalog_title": "Come and Get with Me (feat. Snoop Dogg)",
+      "catalog_artist": "Keith Sweat",
+      "catalog_release_date": "1998-05-26",
+      "catalog_url": "https://music.apple.com/us/album/come-and-get-with-me-feat-snoop-dogg/1064327153?i=1064327289",
+      "isrc": "FR0Z50026871",
+      "album": "Premium R&B",
+      "duration_ms": 293779,
+      "catalog_genres": [
+        "R&B/Soul"
+      ],
+      "composer_credit": "",
+      "in_library_at_lookup": false,
+      "year_basis": "tracked inventory year; catalog edition date separately recorded",
+      "taste_lane": "smooth-rnb",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        159,
+        57
+      ],
+      "fit_hypothesis": "Snoop Dogg feature connects the R&B lead to a starred rap credit.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "Talk About Our Love",
+      "inventory_artist": "Brandy featuring Kanye West",
+      "inventory_year": 2004,
+      "inventory_origin": "existing-candidate",
+      "catalog_id": "1068719453",
+      "catalog_title": "Talk About Our Love (feat. Kanye West)",
+      "catalog_artist": "Brandy",
+      "catalog_release_date": "2004-03-28",
+      "catalog_url": "https://music.apple.com/us/album/talk-about-our-love-feat-kanye-west/1068718976?i=1068719453",
+      "isrc": "USAT20400463",
+      "album": "The Best of Brandy",
+      "duration_ms": 214960,
+      "catalog_genres": [
+        "Pop"
+      ],
+      "composer_credit": "Carlos Wilson, Claude Cave Ii, Harold Lilly, Kanye West, Louis Wilson & Ricardo A. Wilson",
+      "in_library_at_lookup": false,
+      "year_basis": "tracked inventory year; catalog edition date separately recorded",
+      "taste_lane": "polished-rap-rnb-crossover",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        171,
+        143
+      ],
+      "fit_hypothesis": "Brandy and featured Kanye West both have positive anchors.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "Call On Me",
+      "inventory_artist": "Janet Jackson & Nelly",
+      "inventory_year": 2006,
+      "inventory_origin": "existing-candidate",
+      "catalog_id": "724640553",
+      "catalog_title": "Call On Me",
+      "catalog_artist": "Janet Jackson & Nelly",
+      "catalog_release_date": "2006-06-19",
+      "catalog_url": "https://music.apple.com/us/album/call-on-me/724639781?i=724640553",
+      "isrc": "USVI20600358",
+      "album": "20 Y.O.",
+      "duration_ms": 204267,
+      "catalog_genres": [
+        "Pop"
+      ],
+      "composer_credit": "Jermaine Dupri, Johnta Austin, James Phillips, Cornell Haynes, Terry Lewis & James Harris",
+      "in_library_at_lookup": false,
+      "year_basis": "tracked inventory year; catalog edition date separately recorded",
+      "taste_lane": "polished-rap-rnb-crossover",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        132,
+        144
+      ],
+      "fit_hypothesis": "Janet Jackson and Nelly share the lead credit; test pop/R&B-rap crossover.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "SupaStar (feat. Common) [Featuring Common]",
+      "inventory_artist": "Floetry",
+      "inventory_year": 2005,
+      "inventory_origin": "existing-candidate",
+      "catalog_id": "1444213050",
+      "catalog_title": "SupaStar (feat. Common) [Featuring Common]",
+      "catalog_artist": "Floetry",
+      "catalog_release_date": "2005-11-08",
+      "catalog_url": "https://music.apple.com/us/album/supastar-feat-common-featuring-common/1444212744?i=1444213050",
+      "isrc": "USUM70502504",
+      "album": "Flo'Ology",
+      "duration_ms": 252347,
+      "catalog_genres": [
+        "R&B/Soul",
+        "Soul",
+        "Neo-Soul",
+        "Rock"
+      ],
+      "composer_credit": "Natalie Stewart, Marsha Ambrosius, Scott Storch & Lonnie Lynn",
+      "in_library_at_lookup": false,
+      "year_basis": "tracked inventory year; catalog edition date separately recorded",
+      "taste_lane": "soulful-sample-funk-rap",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        8
+      ],
+      "fit_hypothesis": "Common feature connects to an explicitly added track.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "Drivin' Me Wild (feat. Lily Allen)",
+      "inventory_artist": "Common",
+      "inventory_year": 2007,
+      "inventory_origin": "existing-candidate",
+      "catalog_id": "1443274182",
+      "catalog_title": "Drivin' Me Wild (feat. Lily Allen)",
+      "catalog_artist": "Common",
+      "catalog_release_date": "2007-07-31",
+      "catalog_url": "https://music.apple.com/us/album/drivin-me-wild-feat-lily-allen/1443273958?i=1443274182",
+      "isrc": "USUM70742366",
+      "album": "Finding Forever",
+      "duration_ms": 222533,
+      "catalog_genres": [
+        "Hip-Hop/Rap"
+      ],
+      "composer_credit": "Kanye West, Lonnie Lynn, Charles Stepney & Andrew Lloyd Webber",
+      "in_library_at_lookup": false,
+      "year_basis": "tracked inventory year; catalog edition date separately recorded",
+      "taste_lane": "alternative-pop-crossover",
+      "discovery_lane_hypothesis": "familiar-artist",
+      "anchor_record_ids": [
+        8,
+        33
+      ],
+      "fit_hypothesis": "Common and Lily Allen credits suggest a pop/rap bridge to test.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "Do You Like the Way (feat. Lauryn Hill & Cee-Lo)",
+      "inventory_artist": "Santana",
+      "inventory_year": 1999,
+      "inventory_origin": "existing-candidate",
+      "catalog_id": "354579341",
+      "catalog_title": "Do You Like the Way (feat. Lauryn Hill & Cee-Lo)",
+      "catalog_artist": "Santana",
+      "catalog_release_date": "1999-06-15",
+      "catalog_url": "https://music.apple.com/us/album/do-you-like-the-way-feat-lauryn-hill-cee-lo/354579273?i=354579341",
+      "isrc": "USAR19900034",
+      "album": "Supernatural (Remastered) [Bonus Track Version]",
+      "duration_ms": 353507,
+      "catalog_genres": [
+        "Rock"
+      ],
+      "composer_credit": "Lauryn Hill",
+      "in_library_at_lookup": false,
+      "year_basis": "tracked inventory year; catalog edition date separately recorded",
+      "taste_lane": "alternative-pop-crossover",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        140,
+        33
+      ],
+      "fit_hypothesis": "Lauryn Hill and Cee-Lo credits provide a genre-crossing collaboration lead.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "How Do U Want It (feat. K-Ci & JoJo) [Edit]",
+      "inventory_artist": "2Pac",
+      "inventory_year": 1996,
+      "inventory_origin": "existing-candidate",
+      "catalog_id": "1440661834",
+      "catalog_title": "How Do U Want It (feat. K-Ci & JoJo) [Edit]",
+      "catalog_artist": "2Pac",
+      "catalog_release_date": "1996-02-13",
+      "catalog_url": "https://music.apple.com/us/album/how-do-u-want-it-feat-k-ci-jojo-edit/1440661662?i=1440661834",
+      "isrc": "USUG10801478",
+      "album": "Greatest Hits",
+      "duration_ms": 239160,
+      "catalog_genres": [
+        "Hip-Hop/Rap",
+        "West Coast Rap",
+        "Hardcore Rap",
+        "Gangsta Rap"
+      ],
+      "composer_credit": "2Pac & Johnny Jackson",
+      "in_library_at_lookup": false,
+      "year_basis": "tracked inventory year; catalog edition date separately recorded",
+      "taste_lane": "harder-lyrical-rap",
+      "discovery_lane_hypothesis": "familiar-artist",
+      "anchor_record_ids": [
+        139,
+        398
+      ],
+      "fit_hypothesis": "2Pac with K-Ci & JoJo offers a different singer/rapper combination.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "Take Away (featuring Ginuwine) (Amended LP Version)",
+      "inventory_artist": "Missy Elliott",
+      "inventory_year": 2001,
+      "inventory_origin": "existing-candidate",
+      "catalog_id": "83134258",
+      "catalog_title": "Take Away (feat. Ginuwine)",
+      "catalog_artist": "Missy Elliott",
+      "catalog_release_date": "2001-05-15",
+      "catalog_url": "https://music.apple.com/us/album/take-away-feat-ginuwine/83134338?i=83134258",
+      "isrc": "USEW20100198",
+      "album": "Miss E... So Addictive",
+      "duration_ms": 298093,
+      "catalog_genres": [
+        "R&B/Soul"
+      ],
+      "composer_credit": "Missy Elliott & Timbaland",
+      "in_library_at_lookup": false,
+      "year_basis": "tracked inventory year; catalog edition date separately recorded",
+      "taste_lane": "smooth-rnb",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        13
+      ],
+      "fit_hypothesis": "Ginuwine guest credit connects to a starred track.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "Prototype",
+      "inventory_artist": "Outkast",
+      "inventory_year": 2003,
+      "inventory_origin": "existing-candidate",
+      "catalog_id": "1774799815",
+      "catalog_title": "Prototype",
+      "catalog_artist": "Outkast",
+      "catalog_release_date": "2003-09-23",
+      "catalog_url": "https://music.apple.com/us/album/prototype/1774798661?i=1774799815",
+      "isrc": "USAR10300998",
+      "album": "Speakerboxxx/The Love Below",
+      "duration_ms": 326240,
+      "catalog_genres": [
+        "Hip-Hop/Rap",
+        "Rap"
+      ],
+      "composer_credit": "André Benjamin",
+      "in_library_at_lookup": false,
+      "year_basis": "tracked inventory year; catalog edition date separately recorded",
+      "taste_lane": "smooth-rnb",
+      "discovery_lane_hypothesis": "familiar-artist",
+      "anchor_record_ids": [
+        141,
+        140
+      ],
+      "fit_hypothesis": "Test another Outkast title in their broader repertoire.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "I Like the Way (The Kissing Game)",
+      "inventory_artist": "Hi-Five",
+      "inventory_year": 1990,
+      "inventory_origin": "new-research",
+      "catalog_id": "298546463",
+      "catalog_title": "I Like the Way (The Kissing Game)",
+      "catalog_artist": "Hi-Five",
+      "catalog_release_date": "1990-09-25",
+      "catalog_url": "https://music.apple.com/us/album/i-like-the-way-the-kissing-game/298546400?i=298546463",
+      "isrc": "USJI19400017",
+      "album": "Greatest Hits",
+      "duration_ms": 350267,
+      "catalog_genres": [
+        "R&B/Soul"
+      ],
+      "composer_credit": "Teddy Riley, Bernard Belle & David Way",
+      "in_library_at_lookup": false,
+      "year_basis": "catalog edition date; original recording year not independently confirmed",
+      "taste_lane": "smooth-rnb",
+      "discovery_lane_hypothesis": "recognition-unknown",
+      "anchor_record_ids": [
+        57
+      ],
+      "fit_hypothesis": "Early-1990s R&B group track, an era alternative to the later R&B anchor; sonic fit unverified.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "Sweetest Girl (Dollar Bill) [feat. Akon, Lil Wayne & Niia]",
+      "inventory_artist": "Wyclef Jean",
+      "inventory_year": 2007,
+      "inventory_origin": "new-research",
+      "catalog_id": "6791684796",
+      "catalog_title": "Sweetest Girl (Dollar Bill) [feat. Akon, Lil Wayne & Niia]",
+      "catalog_artist": "Wyclef Jean",
+      "catalog_release_date": "2007-08-07",
+      "catalog_url": "https://music.apple.com/us/album/sweetest-girl-dollar-bill-feat-akon-lil-wayne-niia/6791684609?i=6791684796",
+      "isrc": "USSM10703185",
+      "album": "CARNIVAL VOL. II...Memoirs of an Immigrant",
+      "duration_ms": 239440,
+      "catalog_genres": [
+        "R&B/Soul",
+        "Hip-Hop/Rap",
+        "Rap"
+      ],
+      "composer_credit": "Wyclef Jean, Jerry Duplessis, Devon Golder, Lamont Coleman, Aliaune Thiam, Dwayne Carter, Keith Lancaster, Ghostface Killah, Robert Diggs, Gary E. Grice, Lamont Hawkins, Isaac Hayes, Jason Hunter, Russell Jones, David Porter, Clifford Smith, Corey Woods, N. Jean & J. Duplessis",
+      "in_library_at_lookup": false,
+      "year_basis": "catalog edition date; original recording year not independently confirmed",
+      "taste_lane": "polished-rap-rnb-crossover",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        150,
+        387
+      ],
+      "fit_hypothesis": "Akon, Lil Wayne and Niia features provide a multi-voice crossover lead anchored by the owned Akon credit.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "Make It Clap (feat. Sean Paul & Spliff Star) [Remix]",
+      "inventory_artist": "Busta Rhymes",
+      "inventory_year": 2002,
+      "inventory_origin": "new-research",
+      "catalog_id": "255358627",
+      "catalog_title": "Make It Clap (feat. Sean Paul & Spliff Star) [Remix]",
+      "catalog_artist": "Busta Rhymes",
+      "catalog_release_date": "2002-11-26",
+      "catalog_url": "https://music.apple.com/us/album/make-it-clap-feat-sean-paul-spliff-star-remix/255357071?i=255358627",
+      "isrc": "USJAY0200457",
+      "album": "It Ain't Safe No More...",
+      "duration_ms": 243040,
+      "catalog_genres": [
+        "Hip-Hop/Rap",
+        "Hardcore Rap",
+        "Hip-Hop",
+        "East Coast Rap",
+        "Rock"
+      ],
+      "composer_credit": "T. Smith, S. Henriquez, William Lewis & R. Thomas",
+      "in_library_at_lookup": false,
+      "year_basis": "catalog edition date; original recording year not independently confirmed",
+      "taste_lane": "rhythmic-pop-dancehall",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        75
+      ],
+      "fit_hypothesis": "Sean Paul credited on this specific remix, linking to a starred track.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "Maneater",
+      "inventory_artist": "Nelly Furtado",
+      "inventory_year": 2006,
+      "inventory_origin": "new-research",
+      "catalog_id": "1442463828",
+      "catalog_title": "Maneater",
+      "catalog_artist": "Nelly Furtado",
+      "catalog_release_date": "2006-05-26",
+      "catalog_url": "https://music.apple.com/us/album/maneater/1442463545?i=1442463828",
+      "isrc": "USUM70601449",
+      "album": "Loose",
+      "duration_ms": 258893,
+      "catalog_genres": [
+        "Pop",
+        "Rock",
+        "Adult Alternative",
+        "Pop/Rock",
+        "R&B/Soul",
+        "Dance"
+      ],
+      "composer_credit": "Nelly Furtado, Tim Mosley, Jim Beanz & Nate Hills",
+      "in_library_at_lookup": false,
+      "year_basis": "catalog edition date; original recording year not independently confirmed",
+      "taste_lane": "rhythmic-pop-dancehall",
+      "discovery_lane_hypothesis": "familiar-artist",
+      "anchor_record_ids": [
+        144,
+        200
+      ],
+      "fit_hypothesis": "Same album as Promiscuous; documented synth-driven dance-rock treatment supports a rhythmic crossover test.",
+      "sound_descriptors": [
+        "synth-driven",
+        "dance-rock"
+      ],
+      "evidence_sources": [
+        {
+          "url": "https://www.cbsnews.com/news/furtado-top-notch-in-loose/",
+          "claim": "Review describes Maneater as synth-driven dance rock and discusses Timbaland collaboration."
+        }
+      ],
+      "evidence_level": "catalog-plus-text-sound-source"
+    },
+    {
+      "inventory_title": "Scream (feat. Keri Hilson & Nicole Scherzinger) [Radio Edit]",
+      "inventory_artist": "Timbaland",
+      "inventory_year": 2007,
+      "inventory_origin": "new-research",
+      "catalog_id": "1445035300",
+      "catalog_title": "Scream (feat. Keri Hilson & Nicole Scherzinger) [Radio Edit]",
+      "catalog_artist": "Timbaland",
+      "catalog_release_date": "2007-01-01",
+      "catalog_url": "https://music.apple.com/us/album/scream-feat-keri-hilson-nicole-scherzinger-radio-edit/1445035299?i=1445035300",
+      "isrc": "USUM70763475",
+      "album": "Scream (feat. Keri Hilson & Nicole Scherzinger) - Single",
+      "duration_ms": 225067,
+      "catalog_genres": [
+        "Pop",
+        "R&B/Soul"
+      ],
+      "composer_credit": "Keri Hilson, Timothy Mosley & Nathaniel Hills",
+      "in_library_at_lookup": false,
+      "year_basis": "catalog edition date; original recording year not independently confirmed",
+      "taste_lane": "rhythmic-pop-dancehall",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        200
+      ],
+      "fit_hypothesis": "Timbaland and Keri Hilson recur in the starred track's credits.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "So Good",
+      "inventory_artist": "B.o.B",
+      "inventory_year": 2012,
+      "inventory_origin": "new-research",
+      "catalog_id": "519566892",
+      "catalog_title": "So Good",
+      "catalog_artist": "B.o.B",
+      "catalog_release_date": "2012-02-21",
+      "catalog_url": "https://music.apple.com/us/album/so-good/519566884?i=519566892",
+      "isrc": "USAT21200255",
+      "album": "Strange Clouds",
+      "duration_ms": 210280,
+      "catalog_genres": [
+        "Hip-Hop/Rap",
+        "Hardcore Rap",
+        "Rap",
+        "Rock",
+        "Dirty South"
+      ],
+      "composer_credit": "Bobby Ray Simmons, Jr, Brent Kutzle & Ryan Tedder",
+      "in_library_at_lookup": false,
+      "year_basis": "catalog edition date; original recording year not independently confirmed",
+      "taste_lane": "alternative-pop-crossover",
+      "discovery_lane_hypothesis": "recognition-unknown",
+      "anchor_record_ids": [
+        172,
+        38
+      ],
+      "fit_hypothesis": "Later allowed-era catalog pop/rap candidate; sound connection remains a hypothesis.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "Cupid's Chokehold / Breakfast in America (Radio Mix) [feat. Patrick Stump]",
+      "inventory_artist": "Gym Class Heroes featuring Patrick Stump",
+      "inventory_year": 2005,
+      "inventory_origin": "new-research",
+      "catalog_id": "207930338",
+      "catalog_title": "Cupid's Chokehold / Breakfast in America (Radio Mix) [feat. Patrick Stump]",
+      "catalog_artist": "Gym Class Heroes featuring Patrick Stump",
+      "catalog_release_date": "2005-03-01",
+      "catalog_url": "https://music.apple.com/us/album/cupids-chokehold-breakfast-in-america-radio-mix-feat/207930337?i=207930338",
+      "isrc": "USAT20621892",
+      "album": "Cupid's Chokehold - Single",
+      "duration_ms": 238147,
+      "catalog_genres": [
+        "Rock",
+        "Alternative",
+        "Indie Rock",
+        "Hip-Hop/Rap",
+        "Alternative Rap"
+      ],
+      "composer_credit": "Rick Davies, Roger Hodgson & Sam Hollander",
+      "in_library_at_lookup": false,
+      "year_basis": "catalog edition date; original recording year not independently confirmed",
+      "taste_lane": "alternative-pop-crossover",
+      "discovery_lane_hypothesis": "recognition-unknown",
+      "anchor_record_ids": [
+        38,
+        33
+      ],
+      "fit_hypothesis": "Patrick Stump's documented hook and reworked Supertramp idea provide a rap/pop crossover connection.",
+      "sound_descriptors": [
+        "sung-hook",
+        "interpolation"
+      ],
+      "evidence_sources": [
+        {
+          "url": "https://www.altpress.com/gym-class-heroes-the-papercut-chronicles-song-breakdown/",
+          "claim": "Artist interview describes Patrick Stump's hook and reworking the Supertramp idea rather than using the intended direct sample."
+        }
+      ],
+      "evidence_level": "catalog-plus-text-sound-source"
+    },
+    {
+      "inventory_title": "Crazy",
+      "inventory_artist": "Gnarls Barkley",
+      "inventory_year": 2005,
+      "inventory_origin": "new-research",
+      "catalog_id": "1741403966",
+      "catalog_title": "Crazy",
+      "catalog_artist": "Gnarls Barkley",
+      "catalog_release_date": "2005-01-01",
+      "catalog_url": "https://music.apple.com/us/album/crazy/1741403959?i=1741403966",
+      "isrc": "USAT20611041",
+      "album": "St. Elsewhere",
+      "duration_ms": 182066,
+      "catalog_genres": [
+        "Alternative"
+      ],
+      "composer_credit": "CeeLo Green, Danger Mouse, Gian Franco Reverberi & Gian Piero Reverberi",
+      "in_library_at_lookup": false,
+      "year_basis": "catalog edition date; original recording year not independently confirmed",
+      "taste_lane": "alternative-pop-crossover",
+      "discovery_lane_hypothesis": "recognition-unknown",
+      "anchor_record_ids": [
+        33,
+        140
+      ],
+      "fit_hypothesis": "Test a different 2000s alternative crossover title against starred Gorillaz and Outkast tracks.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "Heard 'Em Say (feat. Adam Levine)",
+      "inventory_artist": "Kanye West",
+      "inventory_year": 2005,
+      "inventory_origin": "new-research",
+      "catalog_id": "1440763829",
+      "catalog_title": "Heard 'Em Say (feat. Adam Levine)",
+      "catalog_artist": "Kanye West",
+      "catalog_release_date": "2005-08-29",
+      "catalog_url": "https://music.apple.com/us/album/heard-em-say-feat-adam-levine/1440763821?i=1440763829",
+      "isrc": "USUM70502837",
+      "album": "Late Registration",
+      "duration_ms": 203733,
+      "catalog_genres": [
+        "Hip-Hop/Rap",
+        "East Coast Rap",
+        "Alternative Rap"
+      ],
+      "composer_credit": "Kanye West, Adam Levine, M. Masser & Gerry Goffin",
+      "in_library_at_lookup": false,
+      "year_basis": "catalog edition date; original recording year not independently confirmed",
+      "taste_lane": "soulful-sample-funk-rap",
+      "discovery_lane_hypothesis": "collaboration",
+      "anchor_record_ids": [
+        143,
+        33
+      ],
+      "fit_hypothesis": "Kanye West features Adam Levine; compare with the Kanye anchor and alternative crossover lane.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "Kick, Push",
+      "inventory_artist": "Lupe Fiasco",
+      "inventory_year": 2006,
+      "inventory_origin": "new-research",
+      "catalog_id": "189225213",
+      "catalog_title": "Kick, Push",
+      "catalog_artist": "Lupe Fiasco",
+      "catalog_release_date": "2006-04-18",
+      "catalog_url": "https://music.apple.com/us/album/kick-push/189225199?i=189225213",
+      "isrc": "USAT20610039",
+      "album": "Lupe Fiasco's Food & Liquor",
+      "duration_ms": 253533,
+      "catalog_genres": [
+        "R&B/Soul"
+      ],
+      "composer_credit": "Rudolph Lopez & Wasalu Jaco",
+      "in_library_at_lookup": false,
+      "year_basis": "catalog edition date; original recording year not independently confirmed",
+      "taste_lane": "soulful-sample-funk-rap",
+      "discovery_lane_hypothesis": "familiar-artist",
+      "anchor_record_ids": [
+        172
+      ],
+      "fit_hypothesis": "Another distinct Lupe Fiasco recording; test the soulful rap lane.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    },
+    {
+      "inventory_title": "Got It Twisted",
+      "inventory_artist": "Mobb Deep",
+      "inventory_year": 2004,
+      "inventory_origin": "new-research",
+      "catalog_id": "253145579",
+      "catalog_title": "Got It Twisted",
+      "catalog_artist": "Mobb Deep",
+      "catalog_release_date": "2004-03-30",
+      "catalog_url": "https://music.apple.com/us/album/got-it-twisted/253145542?i=253145579",
+      "isrc": "USJI10400101",
+      "album": "Amerikaz Nightmare",
+      "duration_ms": 224627,
+      "catalog_genres": [
+        "Hip-Hop/Rap",
+        "Rock",
+        "East Coast Rap",
+        "Gangsta Rap",
+        "Hardcore Rap"
+      ],
+      "composer_credit": "Thomas Dolby, Jonathan Kerr, Albert Johnson, A. Maman & Kejuan Muchita",
+      "in_library_at_lookup": false,
+      "year_basis": "catalog edition date; original recording year not independently confirmed",
+      "taste_lane": "harder-lyrical-rap",
+      "discovery_lane_hypothesis": "familiar-artist",
+      "anchor_record_ids": [
+        90
+      ],
+      "fit_hypothesis": "Another track from an explicitly added artist; test harder rap without forcing crossover.",
+      "sound_descriptors": [],
+      "evidence_sources": [],
+      "evidence_level": "catalog-identity-and-fit-hypothesis"
+    }
+  ],
+  "export_rescreen_date": "2026-12-29",
+  "issued_batches": [
+    {
+      "batch_id": "2026-12-29-fast-track-1",
+      "issued_count": 20,
+      "remaining_count": 23
+    },
+    {
+      "batch_id": "2026-12-29-fast-track-3",
+      "issued_count": 3,
+      "remaining_count": 20
+    }
+  ]
+}

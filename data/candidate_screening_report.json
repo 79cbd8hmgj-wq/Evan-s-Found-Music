@@ -1,0 +1,1491 @@
+{
+  "schema_version": 1,
+  "source_commit": "cc3217e2a752058c03b6d99556138cbd5309153e",
+  "date": "2026-12-29",
+  "initial_inventory": 756,
+  "removed_count": 72,
+  "new_count": 23,
+  "final_inventory": 707,
+  "quarantine_reasons": {
+    "known-recording-alternate-edition": 9,
+    "previous-catalog-ownership-exclusion": 3,
+    "query-title-collision-unreviewed": 48,
+    "nonstandard-track-version-review": 7,
+    "known-title-version-review": 2,
+    "competing-unissued-version-review": 2,
+    "confirmed-owned-catalog-and-user": 1
+  },
+  "confirmed_owned": [
+    {
+      "record_id": 552,
+      "catalog_id": "80969504",
+      "title": "I'm No Killa (feat. P. Diddy)",
+      "artist": "P. Diddy & Mase",
+      "isrc": "USBB40581168",
+      "catalog_url": "https://music.apple.com/us/album/im-no-killa-feat-p-diddy/80969514?i=80969504",
+      "preference": "star",
+      "basis": "User stated favorited on 2026-12-20; catalog inLibrary=true. Interpreted as ordinary positive star rather than promotion to special favorite tier."
+    },
+    {
+      "record_id": 553,
+      "catalog_id": "253532638",
+      "title": "You Came Up (feat. Noreaga)",
+      "artist": "Big Punisher",
+      "isrc": "USLR59900124",
+      "catalog_url": "https://music.apple.com/us/album/you-came-up-feat-noreaga/253530902?i=253532638",
+      "preference": "owned",
+      "basis": "Catalog inLibrary=true; no preference inferred."
+    }
+  ],
+  "lookup_exclusions": [
+    {
+      "title": "Big Bad Mama (feat. Dru Hill) [Radio Edit]",
+      "artist": "Foxy Brown",
+      "catalog_id": "1440811355",
+      "catalog_url": "https://music.apple.com/us/album/big-bad-mama-feat-dru-hill-radio-edit/1440811338?i=1440811355",
+      "reason": "Existing owned and served recording (record 420); different catalog radio edition returned inLibrary=false."
+    }
+  ],
+  "removed_candidates": [
+    {
+      "candidate": {
+        "title": "Only You (feat. The Notorious B.I.G. & Mase) [Bad Boy Remix] [2016 Remaster]",
+        "artist": "112",
+        "year": "1996",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "reason": "known-recording-alternate-edition",
+      "matched_title": "Only You (Bad Boy Remix)",
+      "matched_artist": "112",
+      "details": "Matched seen via version/feature credit.",
+      "provenance": {
+        "artist": "112",
+        "title": "Only You (feat. The Notorious B.I.G. & Mase) [Bad Boy Remix] [2016 Remaster]",
+        "catalog_id": 1131825809,
+        "catalog_year": 1996,
+        "query": "Mase"
+      }
+    },
+    {
+      "candidate": {
+        "title": "The Way You Move (feat. Sleepy Brown) [Radio Mix]",
+        "artist": "Outkast",
+        "year": "2003",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "reason": "known-recording-alternate-edition",
+      "matched_title": "The Way You Move",
+      "matched_artist": "Outkast",
+      "details": "Matched library via version/feature credit.",
+      "provenance": {
+        "artist": "Outkast",
+        "title": "The Way You Move (feat. Sleepy Brown) [Radio Mix]",
+        "catalog_id": 1774798905,
+        "catalog_year": 2003,
+        "query": "Outkast"
+      }
+    },
+    {
+      "candidate": {
+        "title": "I Wanna Love You (feat. Snoop Dogg)",
+        "artist": "Akon featuring Snoop Dogg",
+        "year": "2006",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "reason": "known-recording-alternate-edition",
+      "matched_title": "I Wanna Love You (feat. Snoop Dogg) [Explicit]",
+      "matched_artist": "Akon",
+      "details": "Matched library via version/feature credit.",
+      "provenance": {
+        "artist": "Akon featuring Snoop Dogg",
+        "title": "I Wanna Love You (feat. Snoop Dogg)",
+        "catalog_id": 1444055865,
+        "catalog_year": 2006,
+        "query": "Snoop Dogg"
+      }
+    },
+    {
+      "candidate": {
+        "title": "I Need a Girl (Pt. 2) [feat. Ginuwine, Loon, Mario Winans & Tammy Ruggieri] [2016 Remaster]",
+        "artist": "Diddy",
+        "year": "2002",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "reason": "known-recording-alternate-edition",
+      "matched_title": "I Need a Girl, Pt. 2",
+      "matched_artist": "Diddy",
+      "details": "Matched library via version/feature credit.",
+      "provenance": {
+        "artist": "Diddy",
+        "title": "I Need a Girl (Pt. 2) [feat. Ginuwine, Loon, Mario Winans & Tammy Ruggieri] [2016 Remaster]",
+        "catalog_id": 1145520605,
+        "catalog_year": 2002,
+        "query": "Ginuwine"
+      }
+    },
+    {
+      "candidate": {
+        "title": "In Those Jeans (Radio Edit)",
+        "artist": "Ginuwine",
+        "year": "2003",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "reason": "known-recording-alternate-edition",
+      "matched_title": "In Those Jeans",
+      "matched_artist": "Ginuwine",
+      "details": "Matched library via version/feature credit.",
+      "provenance": {
+        "artist": "Ginuwine",
+        "title": "In Those Jeans (Radio Edit)",
+        "catalog_id": 204952427,
+        "catalog_year": 2003,
+        "query": "Ginuwine"
+      }
+    },
+    {
+      "candidate": {
+        "title": "21 Questions (feat. Nate Dogg)",
+        "artist": "50 Cent",
+        "year": "2003",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "reason": "previous-catalog-ownership-exclusion",
+      "matched_title": "21 Questions (feat. Nate Dogg)",
+      "matched_artist": "50 Cent",
+      "details": "Previous ownership result, not current recheck.",
+      "provenance": {
+        "artist": "50 Cent",
+        "title": "21 Questions (feat. Nate Dogg)",
+        "catalog_id": 1440907566,
+        "catalog_year": 2003,
+        "query": "50 Cent"
+      }
+    },
+    {
+      "candidate": {
+        "title": "She Got Her Own (feat. Jamie Foxx & Fabolous) [Bonus Track]",
+        "artist": "Ne-Yo",
+        "year": "2008",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "reason": "known-recording-alternate-edition",
+      "matched_title": "She Got Her Own",
+      "matched_artist": "Ne-Yo",
+      "details": "Matched library via version/feature credit.",
+      "provenance": {
+        "artist": "Ne-Yo",
+        "title": "She Got Her Own (feat. Jamie Foxx & Fabolous) [Bonus Track]",
+        "catalog_id": 1445834425,
+        "catalog_year": 2008,
+        "query": "Fabolous"
+      }
+    },
+    {
+      "candidate": {
+        "title": "U Remind Me",
+        "artist": "USHER",
+        "year": "2001",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "reason": "previous-catalog-ownership-exclusion",
+      "matched_title": "U Remind Me",
+      "matched_artist": "USHER",
+      "details": "Previous ownership result, not current recheck.",
+      "provenance": {
+        "artist": "USHER",
+        "title": "U Remind Me",
+        "catalog_id": 268532453,
+        "catalog_year": 2001,
+        "query": "Usher"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Xxplosive (feat. Hittman, Six-Two, Nate Dogg & Kurupt)",
+        "artist": "Dr. Dre",
+        "year": "1999",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "reason": "previous-catalog-ownership-exclusion",
+      "matched_title": "Xxplosive (feat. Hittman, Six-Two, Nate Dogg & Kurupt)",
+      "matched_artist": "Dr. Dre",
+      "details": "Previous ownership result, not current recheck.",
+      "provenance": {
+        "artist": "Dr. Dre",
+        "title": "Xxplosive (feat. Hittman, Six-Two, Nate Dogg & Kurupt)",
+        "catalog_id": 1444156946,
+        "catalog_year": 1999,
+        "query": "Nate Dogg"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Nobody Does It Better (feat. Warren G) [Radio Edit]",
+        "artist": "Nate Dogg",
+        "year": "1999",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "reason": "known-recording-alternate-edition",
+      "matched_title": "Nobody Does It Better",
+      "matched_artist": "Nate Dogg",
+      "details": "Matched library via version/feature credit.",
+      "provenance": {
+        "artist": "Nate Dogg",
+        "title": "Nobody Does It Better (feat. Warren G) [Radio Edit]",
+        "catalog_id": 350387940,
+        "catalog_year": 1999,
+        "query": "Nate Dogg"
+      }
+    },
+    {
+      "candidate": {
+        "title": "How We Roll (feat. Ashanti) [Explicit]",
+        "artist": "Big Punisher",
+        "year": "2001",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "reason": "known-recording-alternate-edition",
+      "matched_title": "How We Roll",
+      "matched_artist": "Big Punisher",
+      "details": "Matched library via version/feature credit.",
+      "provenance": {
+        "artist": "Big Punisher",
+        "title": "How We Roll (feat. Ashanti) [Explicit]",
+        "catalog_id": 324742886,
+        "catalog_year": 2001,
+        "query": "Ashanti"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Mase (Instrumental)",
+        "artist": "Styl-Plus",
+        "year": "2006",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Mase (Instrumental)",
+      "matched_artist": "Styl-Plus",
+      "details": "Query Mase matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Styl-Plus",
+        "title": "Mase (Instrumental)",
+        "catalog_id": 1745345938,
+        "catalog_year": 2006,
+        "query": "Mase"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Mase",
+        "artist": "Kiros Alemayehu",
+        "year": "2007",
+        "genres": "Worldwide",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Mase",
+      "matched_artist": "Kiros Alemayehu",
+      "details": "Query Mase matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Kiros Alemayehu",
+        "title": "Mase",
+        "catalog_id": 573801219,
+        "catalog_year": 2007,
+        "query": "Mase"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Mase",
+        "artist": "Lázaro Ros",
+        "year": "1995",
+        "genres": "Latin",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Mase",
+      "matched_artist": "Lázaro Ros",
+      "details": "Query Mase matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Lázaro Ros",
+        "title": "Mase",
+        "catalog_id": 259982749,
+        "catalog_year": 1995,
+        "query": "Mase"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Musiq Soulchild (Interlude)",
+        "artist": "Musiq Soulchild",
+        "year": "2000",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "reason": "nonstandard-track-version-review",
+      "matched_title": "Musiq Soulchild (Interlude)",
+      "matched_artist": "Musiq Soulchild",
+      "details": "Held for separate version review, not taste rejection.",
+      "provenance": {
+        "artist": "Musiq Soulchild",
+        "title": "Musiq Soulchild (Interlude)",
+        "catalog_id": 1440921205,
+        "catalog_year": 2000,
+        "query": "Musiq Soulchild"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Outkast (Live - Clean)",
+        "artist": "P.O.D.",
+        "year": "2001",
+        "genres": "Hard Rock",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Outkast (Live - Clean)",
+      "matched_artist": "P.O.D.",
+      "details": "Query Outkast matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "P.O.D.",
+        "title": "Outkast (Live - Clean)",
+        "catalog_id": 193033034,
+        "catalog_year": 2001,
+        "query": "Outkast"
+      }
+    },
+    {
+      "candidate": {
+        "title": "The Love Below (Intro)",
+        "artist": "Outkast",
+        "year": "2003",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "reason": "nonstandard-track-version-review",
+      "matched_title": "The Love Below (Intro)",
+      "matched_artist": "Outkast",
+      "details": "Held for separate version review, not taste rejection.",
+      "provenance": {
+        "artist": "Outkast",
+        "title": "The Love Below (Intro)",
+        "catalog_id": 1774796863,
+        "catalog_year": 2003,
+        "query": "Outkast"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Outkast (feat. Ty Dolla $ign)",
+        "artist": "Belly",
+        "year": "2016",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Outkast (feat. Ty Dolla $ign)",
+      "matched_artist": "Belly",
+      "details": "Query Outkast matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Belly",
+        "title": "Outkast (feat. Ty Dolla $ign)",
+        "catalog_id": 1443231910,
+        "catalog_year": 2016,
+        "query": "Outkast"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Outkast",
+        "artist": "J Doze & Kojo a.",
+        "year": "2016",
+        "genres": "Hip-Hop",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Outkast",
+      "matched_artist": "J Doze & Kojo a.",
+      "details": "Query Outkast matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "J Doze & Kojo a.",
+        "title": "Outkast",
+        "catalog_id": 1752900778,
+        "catalog_year": 2016,
+        "query": "Outkast"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Outkast (Live)",
+        "artist": "P.O.D.",
+        "year": "2001",
+        "genres": "Hard Rock",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Outkast (Live)",
+      "matched_artist": "P.O.D.",
+      "details": "Query Outkast matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "P.O.D.",
+        "title": "Outkast (Live)",
+        "catalog_id": 192709459,
+        "catalog_year": 2001,
+        "query": "Outkast"
+      }
+    },
+    {
+      "candidate": {
+        "title": "God (Interlude)",
+        "artist": "Outkast",
+        "year": "2003",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "reason": "nonstandard-track-version-review",
+      "matched_title": "God (Interlude)",
+      "matched_artist": "Outkast",
+      "details": "Held for separate version review, not taste rejection.",
+      "provenance": {
+        "artist": "Outkast",
+        "title": "God (Interlude)",
+        "catalog_id": 1774796865,
+        "catalog_year": 2003,
+        "query": "Outkast"
+      }
+    },
+    {
+      "candidate": {
+        "title": "2Pac (Instrumental)",
+        "artist": "Jaysus",
+        "year": "2015",
+        "genres": "Soundtrack",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "2Pac (Instrumental)",
+      "matched_artist": "Jaysus",
+      "details": "Query 2Pac matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Jaysus",
+        "title": "2Pac (Instrumental)",
+        "catalog_id": 1044720198,
+        "catalog_year": 2015,
+        "query": "2Pac"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Aaliyah (feat. Jessie Ware)",
+        "artist": "Katy B",
+        "year": "2014",
+        "genres": "Pop",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Aaliyah (feat. Jessie Ware)",
+      "matched_artist": "Katy B",
+      "details": "Query Aaliyah matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Katy B",
+        "title": "Aaliyah (feat. Jessie Ware)",
+        "catalog_id": 771706099,
+        "catalog_year": 2014,
+        "query": "Aaliyah"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Brandy (You're a Fine Girl) [Rerecorded Version]",
+        "artist": "Looking Glass",
+        "year": "2003",
+        "genres": "Rock",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Brandy (You're a Fine Girl) [Rerecorded Version]",
+      "matched_artist": "Looking Glass",
+      "details": "Query Brandy matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Looking Glass",
+        "title": "Brandy (You're a Fine Girl) [Rerecorded Version]",
+        "catalog_id": 15146984,
+        "catalog_year": 2003,
+        "query": "Brandy"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Brandy (You're a Fine Girl) [Re-Recorded]",
+        "artist": "Looking Glass",
+        "year": "2003",
+        "genres": "Rock",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Brandy (You're a Fine Girl) [Re-Recorded]",
+      "matched_artist": "Looking Glass",
+      "details": "Query Brandy matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Looking Glass",
+        "title": "Brandy (You're a Fine Girl) [Re-Recorded]",
+        "catalog_id": 281522283,
+        "catalog_year": 2003,
+        "query": "Brandy"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Brandy (You're a Fine Girl)",
+        "artist": "Looking Glass",
+        "year": "2000",
+        "genres": "Soundtrack",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Brandy (You're a Fine Girl)",
+      "matched_artist": "Looking Glass",
+      "details": "Query Brandy matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Looking Glass",
+        "title": "Brandy (You're a Fine Girl)",
+        "catalog_id": 400072065,
+        "catalog_year": 2000,
+        "query": "Brandy"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Brandy (You're a Fine Girl) [Rerecorded]",
+        "artist": "Looking Glass",
+        "year": "2003",
+        "genres": "Rock",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Brandy (You're a Fine Girl) [Rerecorded]",
+      "matched_artist": "Looking Glass",
+      "details": "Query Brandy matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Looking Glass",
+        "title": "Brandy (You're a Fine Girl) [Rerecorded]",
+        "catalog_id": 985430965,
+        "catalog_year": 2003,
+        "query": "Brandy"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Brandy",
+        "artist": "The O'Jays",
+        "year": "2015",
+        "genres": "Rock",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Brandy",
+      "matched_artist": "The O'Jays",
+      "details": "Query Brandy matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "The O'Jays",
+        "title": "Brandy",
+        "catalog_id": 1052185254,
+        "catalog_year": 2015,
+        "query": "Brandy"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Brandy [ Your a Fine Girl]",
+        "artist": "Johnny Croot and Friends",
+        "year": "2012",
+        "genres": "Pop",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Brandy [ Your a Fine Girl]",
+      "matched_artist": "Johnny Croot and Friends",
+      "details": "Query Brandy matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Johnny Croot and Friends",
+        "title": "Brandy [ Your a Fine Girl]",
+        "catalog_id": 524223637,
+        "catalog_year": 2012,
+        "query": "Brandy"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Brandy (You're a Fine Girl) [Re-recorded Version]",
+        "artist": "Looking Glass",
+        "year": "2003",
+        "genres": "Rock",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Brandy (You're a Fine Girl) [Re-recorded Version]",
+      "matched_artist": "Looking Glass",
+      "details": "Query Brandy matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Looking Glass",
+        "title": "Brandy (You're a Fine Girl) [Re-recorded Version]",
+        "catalog_id": 282995234,
+        "catalog_year": 2003,
+        "query": "Brandy"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Brandy",
+        "artist": "Tunde Adebimpe",
+        "year": "2016",
+        "genres": "Soundtrack",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Brandy",
+      "matched_artist": "Tunde Adebimpe",
+      "details": "Query Brandy matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Tunde Adebimpe",
+        "title": "Brandy",
+        "catalog_id": 1092799817,
+        "catalog_year": 2016,
+        "query": "Brandy"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Brandy (You're a Fine Girl)",
+        "artist": "Look Mexico",
+        "year": "2009",
+        "genres": "Alternative",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Brandy (You're a Fine Girl)",
+      "matched_artist": "Look Mexico",
+      "details": "Query Brandy matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Look Mexico",
+        "title": "Brandy (You're a Fine Girl)",
+        "catalog_id": 303059669,
+        "catalog_year": 2009,
+        "query": "Brandy"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Brandy (Rerecorded 1972)",
+        "artist": "Scott English",
+        "year": "2008",
+        "genres": "Pop",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Brandy (Rerecorded 1972)",
+      "matched_artist": "Scott English",
+      "details": "Query Brandy matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Scott English",
+        "title": "Brandy (Rerecorded 1972)",
+        "catalog_id": 1854703811,
+        "catalog_year": 2008,
+        "query": "Brandy"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Common",
+        "artist": "Pabla Tevo",
+        "year": "2015",
+        "genres": "Techno",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Common",
+      "matched_artist": "Pabla Tevo",
+      "details": "Query Common matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Pabla Tevo",
+        "title": "Common",
+        "catalog_id": 1202831965,
+        "catalog_year": 2015,
+        "query": "Common"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Common",
+        "artist": "Heisenberg’s Montage",
+        "year": "2014",
+        "genres": "Electronica",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Common",
+      "matched_artist": "Heisenberg’s Montage",
+      "details": "Query Common matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Heisenberg’s Montage",
+        "title": "Common",
+        "catalog_id": 952723159,
+        "catalog_year": 2014,
+        "query": "Common"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Common'",
+        "artist": "Beat Brokers",
+        "year": "2002",
+        "genres": "Breakbeat",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Common'",
+      "matched_artist": "Beat Brokers",
+      "details": "Query Common matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Beat Brokers",
+        "title": "Common'",
+        "catalog_id": 1655374410,
+        "catalog_year": 2002,
+        "query": "Common"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Nas",
+        "artist": "Fatih Çollak",
+        "year": "2010",
+        "genres": "Worldwide",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Nas",
+      "matched_artist": "Fatih Çollak",
+      "details": "Query Nas matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Fatih Çollak",
+        "title": "Nas",
+        "catalog_id": 643450363,
+        "catalog_year": 2010,
+        "query": "Nas"
+      }
+    },
+    {
+      "candidate": {
+        "title": "The Roots (Interlude / Remastered)",
+        "artist": "Jill Scott",
+        "year": "2000",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "The Roots (Interlude / Remastered)",
+      "matched_artist": "Jill Scott",
+      "details": "Query The Roots matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Jill Scott",
+        "title": "The Roots (Interlude / Remastered)",
+        "catalog_id": 1525410683,
+        "catalog_year": 2000,
+        "query": "The Roots"
+      }
+    },
+    {
+      "candidate": {
+        "title": "No John Trumbull (Intro)",
+        "artist": "The Roots",
+        "year": "2016",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "reason": "nonstandard-track-version-review",
+      "matched_title": "No John Trumbull (Intro)",
+      "matched_artist": "The Roots",
+      "details": "Held for separate version review, not taste rejection.",
+      "provenance": {
+        "artist": "The Roots",
+        "title": "No John Trumbull (Intro)",
+        "catalog_id": 1171297570,
+        "catalog_year": 2016,
+        "query": "The Roots"
+      }
+    },
+    {
+      "candidate": {
+        "title": "The Roots",
+        "artist": "SHXCXCHCXSH",
+        "year": "2014",
+        "genres": "Techno",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "The Roots",
+      "matched_artist": "SHXCXCHCXSH",
+      "details": "Query The Roots matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "SHXCXCHCXSH",
+        "title": "The Roots",
+        "catalog_id": 1718224681,
+        "catalog_year": 2014,
+        "query": "The Roots"
+      }
+    },
+    {
+      "candidate": {
+        "title": "The Roots",
+        "artist": "Alpha & Omega",
+        "year": "1992",
+        "genres": "Reggae",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "The Roots",
+      "matched_artist": "Alpha & Omega",
+      "details": "Query The Roots matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Alpha & Omega",
+        "title": "The Roots",
+        "catalog_id": 383499054,
+        "catalog_year": 1992,
+        "query": "The Roots"
+      }
+    },
+    {
+      "candidate": {
+        "title": "The Roots (40 Winks Remix)",
+        "artist": "Long Arm",
+        "year": "2012",
+        "genres": "Breakbeat",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "The Roots (40 Winks Remix)",
+      "matched_artist": "Long Arm",
+      "details": "Query The Roots matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Long Arm",
+        "title": "The Roots (40 Winks Remix)",
+        "catalog_id": 1675636063,
+        "catalog_year": 2012,
+        "query": "The Roots"
+      }
+    },
+    {
+      "candidate": {
+        "title": "TLC",
+        "artist": "Natasha Leggero",
+        "year": "2015",
+        "genres": "Comedy",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "TLC",
+      "matched_artist": "Natasha Leggero",
+      "details": "Query TLC matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Natasha Leggero",
+        "title": "TLC",
+        "catalog_id": 1815623933,
+        "catalog_year": 2015,
+        "query": "TLC"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Tlc",
+        "artist": "Vesta Williams",
+        "year": "1991",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Tlc",
+      "matched_artist": "Vesta Williams",
+      "details": "Query TLC matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Vesta Williams",
+        "title": "Tlc",
+        "catalog_id": 1443932553,
+        "catalog_year": 1991,
+        "query": "TLC"
+      }
+    },
+    {
+      "candidate": {
+        "title": "CrazySexyCool (Interlude)",
+        "artist": "TLC",
+        "year": "1994",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "reason": "nonstandard-track-version-review",
+      "matched_title": "CrazySexyCool (Interlude)",
+      "matched_artist": "TLC",
+      "details": "Held for separate version review, not taste rejection.",
+      "provenance": {
+        "artist": "TLC",
+        "title": "CrazySexyCool (Interlude)",
+        "catalog_id": 270246720,
+        "catalog_year": 1994,
+        "query": "TLC"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Intro",
+        "artist": "Lauryn Hill",
+        "year": "1998",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "reason": "nonstandard-track-version-review",
+      "matched_title": "Intro",
+      "matched_artist": "Lauryn Hill",
+      "details": "Held for separate version review, not taste rejection.",
+      "provenance": {
+        "artist": "Lauryn Hill",
+        "title": "Intro",
+        "catalog_id": 1276760744,
+        "catalog_year": 1998,
+        "query": "Lauryn Hill"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Space Fruit (Interlude)",
+        "artist": "Talib Kweli",
+        "year": "2007",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "reason": "nonstandard-track-version-review",
+      "matched_title": "Space Fruit (Interlude)",
+      "matched_artist": "Talib Kweli",
+      "details": "Held for separate version review, not taste rejection.",
+      "provenance": {
+        "artist": "Talib Kweli",
+        "title": "Space Fruit (Interlude)",
+        "catalog_id": 261634945,
+        "catalog_year": 2007,
+        "query": "Talib Kweli"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Mónica (Spanish)",
+        "artist": "José-Luis Orozco",
+        "year": "2010",
+        "genres": "Children's Music",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Mónica (Spanish)",
+      "matched_artist": "José-Luis Orozco",
+      "details": "Query Monica matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "José-Luis Orozco",
+        "title": "Mónica (Spanish)",
+        "catalog_id": 477905993,
+        "catalog_year": 2010,
+        "query": "Monica"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Monica",
+        "artist": "Tortoise",
+        "year": "2001",
+        "genres": "Alternative",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Monica",
+      "matched_artist": "Tortoise",
+      "details": "Query Monica matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Tortoise",
+        "title": "Monica",
+        "catalog_id": 308752705,
+        "catalog_year": 2001,
+        "query": "Monica"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Monica",
+        "artist": "Banda Ibanez",
+        "year": "2012",
+        "genres": "Latin",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Monica",
+      "matched_artist": "Banda Ibanez",
+      "details": "Query Monica matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Banda Ibanez",
+        "title": "Monica",
+        "catalog_id": 512142389,
+        "catalog_year": 2012,
+        "query": "Monica"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Monica (English)",
+        "artist": "José-Luis Orozco",
+        "year": "2010",
+        "genres": "Children's Music",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Monica (English)",
+      "matched_artist": "José-Luis Orozco",
+      "details": "Query Monica matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "José-Luis Orozco",
+        "title": "Monica (English)",
+        "catalog_id": 477905992,
+        "catalog_year": 2010,
+        "query": "Monica"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Scarface",
+        "artist": "Desmond Williams & Midnite",
+        "year": "2008",
+        "genres": "Reggae",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Scarface",
+      "matched_artist": "Desmond Williams & Midnite",
+      "details": "Query Scarface matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Desmond Williams & Midnite",
+        "title": "Scarface",
+        "catalog_id": 278498030,
+        "catalog_year": 2008,
+        "query": "Scarface"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Scarface",
+        "artist": "Nephew Tommy",
+        "year": "2015",
+        "genres": "Comedy",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Scarface",
+      "matched_artist": "Nephew Tommy",
+      "details": "Query Scarface matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Nephew Tommy",
+        "title": "Scarface",
+        "catalog_id": 1008386439,
+        "catalog_year": 2015,
+        "query": "Scarface"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Scarface (Instrumental)",
+        "artist": "Freddie Gibbs & Madlib",
+        "year": "2014",
+        "genres": "Hip-Hop",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Scarface (Instrumental)",
+      "matched_artist": "Freddie Gibbs & Madlib",
+      "details": "Query Scarface matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Freddie Gibbs & Madlib",
+        "title": "Scarface (Instrumental)",
+        "catalog_id": 1658905970,
+        "catalog_year": 2014,
+        "query": "Scarface"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Scarface",
+        "artist": "La Edicion De Culiacan",
+        "year": "2016",
+        "genres": "Latin",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Scarface",
+      "matched_artist": "La Edicion De Culiacan",
+      "details": "Query Scarface matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "La Edicion De Culiacan",
+        "title": "Scarface",
+        "catalog_id": 1440233027,
+        "catalog_year": 2016,
+        "query": "Scarface"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Scarface (Alex Goose Instrumental Remix)",
+        "artist": "Freddie Gibbs, Madlib & Alex Goose",
+        "year": "2014",
+        "genres": "Hip-Hop",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Scarface (Alex Goose Instrumental Remix)",
+      "matched_artist": "Freddie Gibbs, Madlib & Alex Goose",
+      "details": "Query Scarface matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Freddie Gibbs, Madlib & Alex Goose",
+        "title": "Scarface (Alex Goose Instrumental Remix)",
+        "catalog_id": 1658907636,
+        "catalog_year": 2014,
+        "query": "Scarface"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Scarface",
+        "artist": "SHINHWA",
+        "year": "2013",
+        "genres": "K-Pop",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Scarface",
+      "matched_artist": "SHINHWA",
+      "details": "Query Scarface matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "SHINHWA",
+        "title": "Scarface",
+        "catalog_id": 1264567518,
+        "catalog_year": 2013,
+        "query": "Scarface"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Scarface",
+        "artist": "South Central Skankers",
+        "year": "2015",
+        "genres": "Latin",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Scarface",
+      "matched_artist": "South Central Skankers",
+      "details": "Query Scarface matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "South Central Skankers",
+        "title": "Scarface",
+        "catalog_id": 1453913420,
+        "catalog_year": 2015,
+        "query": "Scarface"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Scarface (Push It to the Limit)",
+        "artist": "PelleK",
+        "year": "2015",
+        "genres": "Rock",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Scarface (Push It to the Limit)",
+      "matched_artist": "PelleK",
+      "details": "Query Scarface matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "PelleK",
+        "title": "Scarface (Push It to the Limit)",
+        "catalog_id": 1005474180,
+        "catalog_year": 2015,
+        "query": "Scarface"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Scarface",
+        "artist": "Bunny Lee Allstars",
+        "year": "2004",
+        "genres": "Reggae",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Scarface",
+      "matched_artist": "Bunny Lee Allstars",
+      "details": "Query Scarface matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Bunny Lee Allstars",
+        "title": "Scarface",
+        "catalog_id": 933340417,
+        "catalog_year": 2004,
+        "query": "Scarface"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Scarface",
+        "artist": "EACH OF THE DAYS",
+        "year": "2011",
+        "genres": "Metal",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Scarface",
+      "matched_artist": "EACH OF THE DAYS",
+      "details": "Query Scarface matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "EACH OF THE DAYS",
+        "title": "Scarface",
+        "catalog_id": 456839728,
+        "catalog_year": 2011,
+        "query": "Scarface"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Scarface",
+        "artist": "Cadallaca",
+        "year": "2000",
+        "genres": "Rock",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Scarface",
+      "matched_artist": "Cadallaca",
+      "details": "Query Scarface matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Cadallaca",
+        "title": "Scarface",
+        "catalog_id": 314031986,
+        "catalog_year": 2000,
+        "query": "Scarface"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Scarface (Instrumental)",
+        "artist": "Anno Domini Beats",
+        "year": "2013",
+        "genres": "Instrumental",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Scarface (Instrumental)",
+      "matched_artist": "Anno Domini Beats",
+      "details": "Query Scarface matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Anno Domini Beats",
+        "title": "Scarface (Instrumental)",
+        "catalog_id": 620119807,
+        "catalog_year": 2013,
+        "query": "Scarface"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Scarface",
+        "artist": "Rico Rodrigues & The All Stars",
+        "year": "2004",
+        "genres": "Reggae",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Scarface",
+      "matched_artist": "Rico Rodrigues & The All Stars",
+      "details": "Query Scarface matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Rico Rodrigues & The All Stars",
+        "title": "Scarface",
+        "catalog_id": 489838220,
+        "catalog_year": 2004,
+        "query": "Scarface"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Scarface",
+        "artist": "Zygnema",
+        "year": "2010",
+        "genres": "Rock",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "Scarface",
+      "matched_artist": "Zygnema",
+      "details": "Query Scarface matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Zygnema",
+        "title": "Scarface",
+        "catalog_id": 529564157,
+        "catalog_year": 2010,
+        "query": "Scarface"
+      }
+    },
+    {
+      "candidate": {
+        "title": "D'Angelo",
+        "artist": "Diablo Swing Orchestra",
+        "year": "2006",
+        "genres": "Rock",
+        "tags": "itunes-catalog"
+      },
+      "reason": "query-title-collision-unreviewed",
+      "matched_title": "D'Angelo",
+      "matched_artist": "Diablo Swing Orchestra",
+      "details": "Query D'Angelo matched title instead of credited artist. May be restored through independent research.",
+      "provenance": {
+        "artist": "Diablo Swing Orchestra",
+        "title": "D'Angelo",
+        "catalog_id": 1659204292,
+        "catalog_year": 2006,
+        "query": "D'Angelo"
+      }
+    },
+    {
+      "candidate": {
+        "title": "I Need a Girl (Pt. 2) [feat. Loon, Ginuwine, Mario Winans]",
+        "artist": "P. Diddy",
+        "year": "2002",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "reason": "known-recording-alternate-edition",
+      "matched_title": "I Need a Girl, Pt. 2",
+      "matched_artist": "Diddy",
+      "details": "Held for deliberate version selection, not dislike.",
+      "provenance": {
+        "artist": "P. Diddy",
+        "title": "I Need a Girl (Pt. 2) [feat. Loon, Ginuwine, Mario Winans]",
+        "catalog_id": 80969167,
+        "catalog_year": 2002,
+        "query": "Ginuwine"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Pony (Extended Mix)",
+        "artist": "Ginuwine",
+        "year": "1996",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "reason": "known-title-version-review",
+      "matched_title": "Pony",
+      "matched_artist": "Ginuwine",
+      "details": "Held for deliberate version selection, not dislike.",
+      "provenance": {
+        "artist": "Ginuwine",
+        "title": "Pony (Extended Mix)",
+        "catalog_id": 204952403,
+        "catalog_year": 1996,
+        "query": "Ginuwine"
+      }
+    },
+    {
+      "candidate": {
+        "title": "No Scrubs (With Rap)",
+        "artist": "TLC",
+        "year": "1999",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "reason": "known-title-version-review",
+      "matched_title": "No Scrubs",
+      "matched_artist": "TLC",
+      "details": "Held for deliberate version selection, not dislike.",
+      "provenance": {
+        "artist": "TLC",
+        "title": "No Scrubs (With Rap)",
+        "catalog_id": 281752468,
+        "catalog_year": 1999,
+        "query": "TLC"
+      }
+    },
+    {
+      "candidate": {
+        "title": "Stylo (Radio Edit) [feat. Mos Def and Bobby Womack]",
+        "artist": "Gorillaz",
+        "year": "2011",
+        "genres": "Alternative",
+        "tags": "itunes-catalog"
+      },
+      "reason": "competing-unissued-version-review",
+      "matched_title": "Stylo (feat. Mos Def and Bobby Womack)",
+      "matched_artist": "Gorillaz",
+      "details": "Held for deliberate version selection, not dislike.",
+      "provenance": {
+        "artist": "Gorillaz",
+        "title": "Stylo (Radio Edit) [feat. Mos Def and Bobby Womack]",
+        "catalog_id": 850583629,
+        "catalog_year": 2011,
+        "query": "Mos Def"
+      }
+    },
+    {
+      "candidate": {
+        "title": "How Do U Want It (feat. K-Ci & JoJo)",
+        "artist": "2Pac",
+        "year": "1996",
+        "genres": "Hip-Hop/Rap",
+        "tags": "itunes-catalog"
+      },
+      "reason": "competing-unissued-version-review",
+      "matched_title": "How Do U Want It (feat. K-Ci & JoJo) [Edit]",
+      "matched_artist": "2Pac",
+      "details": "Held for deliberate version selection, not dislike.",
+      "provenance": {
+        "artist": "2Pac",
+        "title": "How Do U Want It (feat. K-Ci & JoJo)",
+        "catalog_id": 1588493349,
+        "catalog_year": 1996,
+        "query": "2Pac"
+      }
+    },
+    {
+      "candidate": {
+        "title": "I'm No Killa (feat. P. Diddy)",
+        "artist": "P. Diddy & Mase",
+        "year": "2004",
+        "genres": "R&B/Soul",
+        "tags": "itunes-catalog"
+      },
+      "reason": "confirmed-owned-catalog-and-user",
+      "matched_title": "I'm No Killa (feat. P. Diddy)",
+      "matched_artist": "P. Diddy & Mase",
+      "details": "Explicit favorited feedback and exact catalog ownership.",
+      "provenance": {
+        "artist": "P. Diddy & Mase",
+        "title": "I'm No Killa (feat. P. Diddy)",
+        "catalog_id": 80969504,
+        "catalog_year": 2004,
+        "query": "Mase"
+      }
+    }
+  ]
+}

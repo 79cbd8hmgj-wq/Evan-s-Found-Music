@@ -1,0 +1,1183 @@
+export_item_id,record_id,title,artist,album,isrc,catalog_id,favorite_playlist,match_method
+E0001,339,About the Money (feat. Young Thug),T.I.,Paperwork (Deluxe Version),,919237315,0,engine-alias
+E0002,300,Act a Fool,Ludacris,2 Fast 2 Furious (Original Motion Picture Soundtrack),USDJ20300493,1440842184,0,engine-alias
+E0003,554,Adrenaline Rush,Twista,Adrenaline Rush,USAT20300972,79029301,0,new-export-identity
+E0004,555,Ain't No Rest for the Wicked,Cage the Elephant,Cage the Elephant (Expanded Edition),USJI10900260,1437697155,0,new-export-identity
+E0005,133,Alejandro,Lady Gaga,The Fame Monster (Deluxe Edition),USUM70905526,1476727671,0,engine-alias
+E0006,556,All Falls Down,Kmpl3x,All Falls Down - Single,QZTAS2136865,1600535785,0,new-export-identity
+E0007,557,All Falls Down (feat. Syleena Johnson),Kanye West,The College Dropout,USDJ20301703,1412873019,0,new-export-identity
+E0008,351,All Me (feat. 2 Chainz & Big Sean),Drake,Nothing Was the Same (Deluxe),USCM51300758,1440829877,0,engine-alias
+E0009,558,all of me,21 Savage,american dream,USSM12304894,1724494713,0,new-export-identity
+E0010,559,All of the Lights,Kanye West,My Beautiful Dark Twisted Fantasy,USUM71027273,1440742911,0,new-export-identity
+E0011,147,All the Right Moves,OneRepublic,Waking Up,,1440865659,1,engine-alias
+E0012,501,Always On Time (feat. Ashanti),Ja Rule,Pain Is Love,USDJ20110760,1450653001,0,engine-alias
+E0013,231,Amaterasu,Jadeci,Amaterasu - Single,QZDA81994362,1455386703,0,engine-alias
+E0014,560,Amazing (feat. Young Jeezy),Kanye West,808s & Heartbreak (Exclusive Edition),USUM70846401,1609149276,0,new-export-identity
+E0015,149,Ambitionz Az A Ridah,2Pac,All Eyez On Me,USKO10403591,1588480731,1,engine-alias
+E0016,561,American Boy (feat. Kanye West),Estelle,Shine (Deluxe),USAT20706210,1751359097,0,new-export-identity
+E0017,562,American Dream,MKTO,MKTO,USSM11305988,878051997,0,new-export-identity
+E0018,563,AmeriKKKa's Most Wanted,Ice Cube,AmeriKKKa's Most Wanted,USPO19000005,1422704891,0,new-export-identity
+E0019,564,Amigo,Lil Tecca,We Love You Tecca,USUM71917722,1478190072,0,new-export-identity
+E0020,565,And 1,Cal Scruby,Casino,QZTB32256600,1656430491,0,new-export-identity
+E0021,110,Animals,Maroon 5,V (Deluxe),USUM71409576,1440855552,0,engine-alias
+E0022,274,Antidote,Travis Scott,Rodeo,USSM11505661,1456177234,0,engine-alias
+E0023,566,Apologize (feat. OneRepublic),Timbaland,Shock Value,USUM70722793,1440749959,0,new-export-identity
+E0024,567,Applause,Lady Gaga,ARTPOP,USUM71310271,1451768063,0,new-export-identity
+E0025,322,Are You That Somebody,Aaliyah,Are You That Somebody - Single,,1582224684,0,engine-alias
+E0026,568,Area Codes (feat. Nate Dogg),Ludacris,Word of Mouf,USDJ20110475,1440920546,0,new-export-identity
+E0027,569,ARSENAL (I SMELL BITCH) [feat. Denzel Curry],Mike Dimes,TEXAS BOY,USSM12302774,1692263471,0,new-export-identity
+E0028,63,Aston Martin Music (feat. Drake & Chrisette Michele),Rick Ross,Teflon Don,USUM71017798,1440784562,1,engine-alias
+E0029,437,ATLiens,Outkast,ATLiens,USLF20400083,263570545,0,engine-alias
+E0030,570,Awful,North Ave Jax,"LaZy, but i have goals (Banned From Vermont)",USUM72215267,1652008266,0,new-export-identity
+E0031,325,Ayy Ladies,Travis Porter,From Day 1,TCAEG1980151,1467897378,0,engine-alias
+E0032,571,Addiction (feat. Cassie & Fabolous),Ryan Leslie,Ryan Leslie,USC7R0800130,1443494178,1,new-export-identity
+E0033,572,Adorn,Miguel,Kaleidoscope Dream,USRC11200647,561709114,1,new-export-identity
+E0034,505,After Party,Koffee Brown,Mars/Venus,USAR10001686,251076344,0,engine-alias
+E0035,259,All Around Me,Aaronya,All Around Me - Single,,1550366462,0,engine-alias
+E0036,456,All Eyes On You (feat. Chris Brown & Nicki Minaj),Meek Mill,Dreams Worth More Than Money,USAT21501576,1011549366,0,engine-alias
+E0037,51,All Eyez (feat. Jeremih),The Game,All Eyez (feat. Jeremih) - Single,USKO11601089,1125710973,0,engine-alias
+E0038,409,All Good? (feat. Chaka Khan),De La Soul,Art Official Intelligence: Mosaic Thump,QMMEH2200216,1673762116,1,engine-alias
+E0039,512,All Her Love,Donell Jones,Where I Wanna Be,USLF29900197,283566857,1,engine-alias
+E0040,29,All I Ever Wanted (Album Version),Mase,Double Up,USBB40580145,96111052,1,engine-alias
+E0041,155,All the Time (feat. Lil Wayne & Natasha Mosley),Jeremih,All the Time (feat. Lil Wayne & Natasha Mosley) - Single,USUM71303090,1445303721,0,engine-alias
+E0042,448,Amen (feat. Drake),Meek Mill,Dreams and Nightmares (Deluxe Version),USWB11201517,564834722,1,engine-alias
+E0043,19,Another Round (feat. Chris Brown),Fat Joe,Another Round (feat. Chris Brown) - Single,USUYG1014994,1585414815,0,engine-alias
+E0044,573,Another Story To Tell (Album Version),Mase,Double Up,USBB40580160,96110433,0,new-export-identity
+E0045,268,B.I.D,Tory Lanez,MEMORIES DON'T DIE,USUM71800614,1428833734,0,engine-alias
+E0046,574,Baby Are You Home,Lil Uzi Vert,Lil Uzi Vert Vs. The World,USAT21601722,1116298903,0,new-export-identity
+E0047,284,Baby Boy,Malz Monday,Baby Boy - Single,,1485914674,0,engine-alias
+E0048,37,Baby Boy (feat. Beyoncé ),Sean Paul,Dutty Rock (20th Anniversary),USSM10305420,1652782528,1,engine-alias
+E0049,67,"Baby, I'm Back (feat. Akon)",Baby Bash,Baby I'm Back - Single,USUR10401102,1445121546,1,engine-alias
+E0050,575,Back in Time,Pitbull,Global Warming,USRC11200227,572618865,0,new-export-identity
+E0051,40,Back on the Road (feat. Lil Wayne),Cordae,The Crossroads,USAT22409327,1772974532,1,engine-alias
+E0052,576,Back To Back,Drake,Back To Back - Single,USCM51500241,1444884171,0,new-export-identity
+E0053,577,Bad Girls,MKTO,Bad Girls - EP,USSM11501700,1018955391,0,new-export-identity
+E0054,240,Bad Move,Chris Messan,Bad Move - Single,QZFZ32365630,1666741214,0,engine-alias
+E0055,578,Bad Romance,Lady Gaga,The Fame Monster,USUM70918596,1440860297,0,new-export-identity
+E0056,579,"Bands (feat. Ohgeesy, Fenix Flexin & Master Kato)",Shoreline Mafia,Shoreline Mafia Presents Rob Vicious: Traplantic,USAT21804345,1411544691,0,new-export-identity
+E0057,580,Bank Account,21 Savage,Issa Album,USSM11705546,1254351757,0,new-export-identity
+E0058,82,Bartender (feat. Akon),T-Pain,Epiphany (Expanded Edition),USJI10700366,1556722108,0,engine-alias
+E0059,581,Basketball Dreams (Intro),Sleepy Hallow,Still Sleep?,USRC12100443,1569112252,0,new-export-identity
+E0060,582,Baxk then,BigBabyDrake,RCJ - EP,QZZ7W2592119,1840214634,0,new-export-identity
+E0061,583,Be Real (feat. DeJ Loaf),Kid Ink,Full Speed (Expanded Edition),USRC11403162,967113438,0,new-export-identity
+E0062,584,"Beamer, Benz, or Bentley (feat. Juelz Santana)",Lloyd Banks,H.F.M. 2 (Hunger for More 2),USTCD1014675,714786158,0,new-export-identity
+E0063,585,Beat It (feat. Chris Brown & Wiz Khalifa),Sean Kingston,Back 2 Life,USSM11300871,685158092,0,new-export-identity
+E0064,586,Beatbox the Block,That Mexican OT,South Texas Project,QZHN32055407,1646511390,0,new-export-identity
+E0065,587,Beautiful Girls,Sean Kingston,Sean Kingston,USSM10701781,275820157,0,new-export-identity
+E0066,218,Because of You,Ne-Yo,Because of You,USUM70731570,1440757476,0,engine-alias
+E0067,220,Bed,J. Holiday,Back of My Lac',USCA20703432,716672523,0,engine-alias
+E0068,588,BedRock (feat. Lloyd),Young Money,Pink Friday (Complete Edition),USCM50901178,1539774209,0,new-export-identity
+E0069,589,Been 2 Hell & Back,wifisfuneral,Ethernet,USUYG1201851,1577303818,0,new-export-identity
+E0070,590,Been Getting Money,Luh JoJo,Slept On,US6YF2300012,1669794266,0,new-export-identity
+E0071,311,Been On,G-Eazy,These Things Happen,USRC11400746,868738583,0,engine-alias
+E0072,591,Believe Me (feat. Drake),Lil Wayne,Believe Me (feat. Drake) - Single,USCM51400173,1445298173,0,new-export-identity
+E0073,592,BERETTA (feat. Wifisfuneral),$NOT,- TRAGEDY +,QMCE31902458,1505631514,0,new-export-identity
+E0074,593,Best Day of My Life,American Authors,"Oh, What a Life",USUM71302187,1440851075,0,new-export-identity
+E0075,594,Best I Ever Had,Drake,So Far Gone,USCM51900161,1452017954,0,new-export-identity
+E0076,261,Bestie,Sleepy Hallow,DON'T SLEEP,USUYG1279973,1484726277,0,engine-alias
+E0077,595,Beware,Big Punisher,Capital Punishment,USLR59900106,253531200,0,new-export-identity
+E0078,596,Big Dawgs (feat. A$AP Rocky) [Remix],Hanumankind & Kalmi,Big Dawgs (Remix) [feat. A$AP Rocky] - Single,USUM72414036,1780932589,0,new-export-identity
+E0079,597,Big Drake,BigBabyDrake,Big Drake - Single,QZTAS2367728,1704430981,0,new-export-identity
+E0080,598,Big Money,Lil Skies,Life of a Dark Rose,USAT21705307,1322605880,0,new-export-identity
+E0081,599,Big Pimpin' (feat. UGK),JAŸ-Z,"The Hits Collection, Vol. One (Deluxe Edition with Videos)",USDJ29905922,1440984736,0,new-export-identity
+E0082,600,Big Poppa (2005 Remaster),The Notorious B.I.G.,Ready to Die (The Remaster),USBB40580817,204669664,0,new-export-identity
+E0083,601,Big Poppa (2007 Remaster),The Notorious B.I.G.,Greatest Hits,USBB40706423,216666671,0,new-export-identity
+E0084,602,Billionaire (feat. Bruno Mars),Travie McCoy,Lazarus,USAT21000257,374384335,0,new-export-identity
+E0085,347,Bitch Please (feat. Xzibit),Snoop Dogg featuring Xzibit,No Limit Records - Greatest Hits,,712332149,0,engine-alias
+E0086,290,"Bitch Please II (feat. Dr. Dre, Snoop Dogg, Xzibit & Nate Dogg)",Eminem,The Marshall Mathers LP (25th Anniversary),USIR10000591,1815859192,0,engine-alias
+E0087,256,Bitches N Marijuana (feat. ScHoolboy Q),Chris Brown X Tyga,Fan of a Fan the Album (Expanded Edition),USRC11500122,964295264,0,engine-alias
+E0088,603,Black Ice,Tedy Andreas,In2deep,TCADF1792970,1476165716,0,new-export-identity
+E0089,604,Black Skinhead,Kanye West,Yeezus,USUM71307719,1440873230,0,new-export-identity
+E0090,605,Blame (feat. John Newman),Calvin Harris,Motion,GBARL1400567,922876184,0,new-export-identity
+E0091,606,Body Language (feat. Usher & Tinashe),Kid Ink,Full Speed (Expanded Edition),USRC11402051,967113433,0,new-export-identity
+E0092,179,Body On Me,Ashanti,The Declaration,USUM70814288,1444124391,0,engine-alias
+E0093,62,Boom (feat. T-Pain),Snoop Dogg,Doggumentary (Bonus Track Version),USCA21100279,716731047,1,engine-alias
+E0094,607,Boom Boom Pow,Black Eyed Peas,The E.N.D. (The Energy Never Dies) [Deluxe],USUM70955624,1446016727,0,new-export-identity
+E0095,608,Bottle Service,Shoreline Mafia,ShorelineDoThatShit,USAT21802119,1378664285,0,new-export-identity
+E0096,609,Bottoms Up (feat. Nicki Minaj),Trey Songz,"Passion, Pain & Pleasure (Deluxe Version)",USAT21001515,1541341994,0,new-export-identity
+E0097,610,Bounce,Flatbush Zombies,3001: A Laced Odyssey,QZ2D51600001,1078051904,0,new-export-identity
+E0098,611,Bound 2,Kanye West,Yeezus,USUM71307523,1440873353,0,new-export-identity
+E0099,612,The Boys Are Back in Town,"Yung Gravy, Pouya, Ramirez & TrippythaKid",Sensational,USUM71907209,1461432468,0,new-export-identity
+E0100,113,Break It Off,Rihanna & Sean Paul,A Girl Like Me (Bonus Track Version),USAT20611288,1440866995,0,engine-alias
+E0101,613,Break Your Heart (feat. Ludacris),Taio Cruz,Rokstarr (Bonus Track Version),GBUM71003723,1443147099,0,new-export-identity
+E0102,614,Breakin Bad (Okay) [feat. Sheff G],Sleepy Hallow,DON'T SLEEP,USUYG1279971,1484726275,0,new-export-identity
+E0103,352,Bring It On (feat. Fat Joe),Terror Squad,Terror Squad,USAT29901335,299555882,0,engine-alias
+E0104,615,Broke Bitch,Tiny Meat Gang,Broke Bitch - Single,USQX91903675,1495110200,0,new-export-identity
+E0105,616,Broke In A Minute,Tory Lanez,Broke In A Minute - Single,USUM72002126,1497200443,0,new-export-identity
+E0106,617,Bugatti,"Ace Hood, Future & Rick Ross",Welcome 2 My Hood,,1035686853,0,new-export-identity
+E0107,618,Bus Back,NOEL,Push - EP,QM24S2010416,1537213903,0,new-export-identity
+E0108,239,Buttons,Mac Miller,Buttons - Single,USWB11801056,1390131150,0,engine-alias
+E0109,619,Buy U a Drank (Shawty Snappin') [feat. Yung Joc],T-Pain,Epiphany (Expanded Edition),USJI10700121,1556724067,0,new-export-identity
+E0110,620,By Any Means,ScHoolboy Q,Blank Face LP,USUM71605647,1440871064,0,new-export-identity
+E0111,621,By the fire,BigBabyDrake,RCJ - EP,QZZ7W2592121,1840214637,0,new-export-identity
+E0112,21,Baby Don't Go (feat. T-Pain),Fabolous,From Nothin' To Somethin' (Bonus Track Version),USUM70737968,1440761938,1,engine-alias
+E0113,412,Back Like That (feat. Ne-Yo),Ghostface Killah,Fishscale (Expanded Edition),USUM70507576,1471571270,1,engine-alias
+E0114,47,Back to the Crib (feat. Chris Brown),Juelz Santana,Back to the Crib (feat. Chris Brown) - Single,USUM70918858,1445317103,0,engine-alias
+E0115,467,Bad (feat. Tiara Thomas),Wale,The Gifted,USAT21300143,647928233,1,engine-alias
+E0116,31,Been Around the World (feat. The Notorious B.I.G. & Mase) [Remastered],Puff Daddy & The Family,No Way Out (2014 Remaster),USAT21402749,906589055,1,edition-normalized
+E0117,20,Best Friend (Remix) [feat. Olivia],50 Cent,Best of 50 Cent,USUM70600496,1440879822,1,engine-alias
+E0118,622,"Best of Me, Pt. 2 (Backstage LP Version) [feat. JAŸ-Z]",Mýa,DJ Clue Presents - Backstage Mixtape,USIR10001077,1443263808,0,new-export-identity
+E0119,550,Better Start Talking (feat. Jermaine Dupri),Donell Jones,Journey of a Gemini,USLF20500073,400820836,1,catalog-id
+E0120,420,Big Bad Mama (feat. Dru Hill),Foxy Brown,Best Of,USRL19700507,1442245824,0,engine-alias
+E0121,623,BILLY,6ix9ine,Day69: Graduation Day,QMEU31802751,1711599155,0,new-export-identity
+E0122,624,Blessings (Extended Version) [feat. Drake & Kanye West],Big Sean,Blessings (Extended Version) [feat. Drake & Kanye West] - Single,USUM71501601,1444858467,0,new-export-identity
+E0123,625,Blood Is Thicker (Album Version),Mase,Double Up,USBB40580161,96110616,1,new-export-identity
+E0124,533,Bossy (feat. Too $hort),Kelis,Kelis Was Here,USLF20500240,306819738,0,engine-alias
+E0125,626,Bouncin' Back (Bumpin' Me Against the Wall) [Extended Version],Mystikal,Tarantula,USJI10100525,304790325,0,new-export-identity
+E0126,23,Break Up (feat. Gucci Mane & Sean Garrett),Mario,D.N.A.,USJAY0900206,332105741,1,engine-alias
+E0127,627,"break up with your girlfriend, i'm bored",Ariana Grande,"thank u, next (Bonus Videos)",USUM71900409,1544323621,0,new-export-identity
+E0128,197,"Breathe, Stretch, Shake",Mase,Welcome Back,USBB40580590,78977051,0,engine-alias
+E0129,253,Bump Heads,Lloyd Banks,Mo Money in the Bank,,,0,engine-alias
+E0130,128,"Bump, Bump, Bump (B2K and P. Diddy)",B2K,B2K: Greatest Hits,USSM10212636,194024985,0,manual-display-alias
+E0131,46,"Bust It Baby, Pt. 2 (feat. Ne-Yo)",Plies,Definition of Real,USAT20801378,281364406,1,engine-alias
+E0132,628,By My Side (feat. Ne-Yo),Jadakiss,The Last Kiss (Bonus Track Version),USUM70837979,1443493569,0,new-export-identity
+E0133,152,By Your Side (Explicit),Jadakiss,Kiss Of Death,USIR10400437,1440746065,0,edition-normalized
+E0134,629,C Notes (feat. Fenix Flexin & Ohgeesy),Shoreline Mafia,Shoreline Mafia Presents Rob Vicious: Traplantic,USAT21804335,1411544103,0,new-export-identity
+E0135,630,Cabo,Bankrol Hayden,29,USAT22102587,1675582267,0,new-export-identity
+E0136,356,Cake (feat. 50 Cent),Lloyd Banks,Rotten Apple,USUM70603020,1443198464,0,engine-alias
+E0137,631,California Gurls (feat. Snoop Dogg),Katy Perry,Teenage Dream,USCA21001135,716192621,0,new-export-identity
+E0138,632,California Love (feat. Roger Troutman & Dr. Dre),2Pac,Greatest Hits,USUG10702628,1440764598,0,new-export-identity
+E0139,633,Calling You,"Morgan ""Juice"" Ellison",Lost Through Lies,QZES81994344,1656398316,0,new-export-identity
+E0140,634,Can I Get A...,"JAŸ-Z, Amil & Ja Rule",Rush Hour (Soundtrack from the Motion Picture),USRL19800893,1443344337,0,new-export-identity
+E0141,27,Can't Believe It,T-Pain & Trae tha Truth,Streets Advocate,US3L30407439,300425263,1,shared-exclusion-identity-distinct-isrc
+E0142,635,Can't C Me,2Pac,All Eyez On Me,USKO10404416,1588481315,0,new-export-identity
+E0143,70,Can't Let You Go (feat. Mike Shorey & Lil' Mo),Fabolous,Street Dreams,USEE10340000,341536636,1,engine-alias
+E0144,235,Can't Nobody Hold Me Down (feat. Mase),Puff Daddy,No Way Out (25th Anniversary Expanded Edition),USBB40580687,1635494462,0,engine-alias
+E0145,636,Can't Tell Me Nothing,Kanye West,Graduation,USUM70739239,1451903287,0,new-export-identity
+E0146,637,Caroline,Aminé,Good For You,USCGH1697037,1440884923,0,new-export-identity
+E0147,638,Cashin' Out,Ca$h Out,It's My Time,USUYG1058054,957603283,0,new-export-identity
+E0148,639,Caught In Thoughts,Grange,Caught In Thoughts - Single,QZMWW2210337,1670240375,0,new-export-identity
+E0149,100,Changed Up (From Jxmtro),"Rae Sremmurd, Swae Lee & Slim Jxmmi",SR3MM,USUM71805911,1377931078,0,engine-alias
+E0150,139,Changes (feat. Talent),2Pac,Greatest Hits,USIR10110269,1440764593,1,engine-alias
+E0151,640,Check,Young Thug,Barter 6,USAT21501226,986011623,0,new-export-identity
+E0152,641,Children's Story,Slick Rick,The Great Adventures Of Slick Rick,USDJ28800032,1440834658,0,new-export-identity
+E0153,642,Classic,MKTO,MKTO,USSM11301446,878051990,0,new-export-identity
+E0154,324,Close (feat. Tove Lo),Nick Jonas,Last Year Was Complicated,USUM71602394,1443144852,0,engine-alias
+E0155,643,Cloud 9,Latrell De'Sean,Cloud 9 - Single,QZWFQ2348841,1752833529,0,new-export-identity
+E0156,644,Cloudy Skies,Lil Skies,Life of a Dark Rose,USAT21705306,1322605878,0,new-export-identity
+E0157,645,Club Can't Handle Me (feat. David Guetta),Flo Rida,"Only One Flo, Pt. 1",USAT21001281,400442819,0,new-export-identity
+E0158,386,Come Get Her,Rae Sremmurd,SremmLife,USUM71417470,1440815680,0,engine-alias
+E0159,646,Coming Home (feat. Skylar Grey),Diddy - Dirty Money & Skylar Grey,Last Train to Paris (Deluxe Version),USUM71027542,1442962169,0,new-export-identity
+E0160,359,Conceited (There's Something About Remy),Remy Ma,There's Something About Remy: Based On a True Story,USUM70504488,1443268374,0,engine-alias
+E0161,647,Cool Kids,Echosmith,Talking Dreams,USWB11401379,924487455,0,new-export-identity
+E0162,648,Count Me Out,Lil Tecca,We Love You Tecca,UST8K1867474,1478190125,0,new-export-identity
+E0163,649,Count Up (Bonus),Speaker Knockerz,Finesse Father,TCABP1318873,1822604370,0,new-export-identity
+E0164,650,COUNTDOWN CITY,Mike Dimes,TEXAS BOY,USSM12302775,1692263474,0,new-export-identity
+E0165,651,Counting Stars,OneRepublic,Native,USUM71301306,1440854619,0,new-export-identity
+E0166,230,The Crack Attack,Fat Joe,Don Cartagena,USMY19800002,1500949709,0,engine-alias
+E0167,652,Crazy (Mixed),Gnarls Barkley,Intermission Broadcast (DJ Mix),US23A1534081,1558577199,0,new-export-identity
+E0168,653,Crocodile Tearz,J. Cole,Might Delete Later,USUG12402403,1739698036,0,new-export-identity
+E0169,654,Crow,NOEL,Push - EP,QM24S2010415,1537213902,0,new-export-identity
+E0170,84,Crowded (feat. Papoose),Jeannie Ortega,No Place Like Brooklyn,USHR10521751,1444213145,0,engine-alias
+E0171,216,Cyclone (feat. T-Pain),Baby Bash,Cyclone (feat. T-Pain) - Single,USAR10700270,260659545,0,engine-alias
+E0172,150,Can You Believe It (Featuring Akon) [Explicit],Akon & Styles P,Can You Believe It (feat. Akon) - Single,USUM70502672,1445294103,0,edition-normalized
+E0173,27,Can't Believe It (feat. Lil Wayne),T-Pain,T-Pain Presents Happy Hour: The Greatest Hits,USJI10800336,926946213,1,shared-exclusion-identity-distinct-isrc
+E0174,483,Can't Feel My Face,The Weeknd,Beauty Behind the Madness,USUG11500741,1440858500,0,engine-alias
+E0175,507,Can't Get Enough,Tamia,Between Friends,USQY51319562,599214104,1,engine-alias
+E0176,11,Can't Get Enough (feat. Trey Songz),J. Cole,Cole World: The Sideline Story,USQX91101158,1438892836,1,engine-alias
+E0177,79,Can't Help But Wait,Trey Songz,Trey Day (Bonus Track Version),USAT20703795,264607314,1,engine-alias
+E0178,64,Can't Leave 'Em Alone (feat. 50 Cent),Ciara,The Evolution (Bonus Track Edition),USLF20600601,220195395,1,engine-alias
+E0179,523,Can't Let Go,Anthony Hamilton,Ain't Nobody Worryin',USAR10500667,252789014,0,engine-alias
+E0180,1,Can't Stop Me (feat. Ayanna Irish),Jadakiss,The Last Kiss (Bonus Track Version),USUM70957620,1443492810,1,catalog-id
+E0181,506,Case of the Ex (Whatcha Gonna Do),Mýa,Fear of Flying,USIR10000805,1443750352,0,engine-alias
+E0182,50,Caught Up,Ja Rule & Lloyd,R.U.L.E.,USDJ20400970,1443872289,0,engine-alias
+E0183,142,Champion,Kanye West,Graduation,USUM70749083,1451902183,1,engine-alias
+E0184,195,Cheat on You (feat. Lil' Cease & JAŸ-Z),Mase,Harlem World,USBB40580125,315230796,0,engine-alias
+E0185,655,Chicago Freestyle,Drake & GIVĒON,Dark Lane Demo Tapes,USUG12001407,1511037382,0,new-export-identity
+E0186,408,Church (feat. Teddy Verseti),T-Pain,Epiphany (Expanded Edition),USJI10700376,1556722100,0,engine-alias
+E0187,173,Closer,Ne-Yo,Year of the Gentleman (Deluxe Edition),USUM70809378,1445834051,0,engine-alias
+E0188,656,Clubbin' (feat. Pied Piper & Joe Budden),Marques Houston,Mh,USEE10340715,1550261187,0,new-export-identity
+E0189,484,Creepin',"Metro Boomin, The Weeknd & 21 Savage",HEROES & VILLAINS,USUG12208791,1657271974,0,engine-alias
+E0190,657,Crying Out For Me,Mario,Go,USJAY0700144,1440634764,0,new-export-identity
+E0191,342,D.O.C. and the Doctor,The D.O.C.,No One Can Do It Better,USAT20303187,79023471,0,engine-alias
+E0192,162,Damien,DMX,It's Dark and Hell Is Hot,USRL19800740,1485050513,1,engine-alias
+E0193,525,Dangerous (feat. Akon) [feat. Akon],Kardinal Offishall,Not 4 Sale,USUM70830921,1442992477,0,engine-alias
+E0194,658,Dap You Up,Speaker Knockerz,Married to the Money II #MTTM2,TCABZ1449362,1820041659,0,new-export-identity
+E0195,659,Dark Horse (feat. Juicy J),Katy Perry,PRISM (Deluxe Version),USUM71311296,1440819170,0,new-export-identity
+E0196,660,Dark Knight,Jack Harlow,Gazebo,USAT22202031,1613704327,0,new-export-identity
+E0197,661,Dark Queen,Lil Uzi Vert,Luv Is Rage 2,USAT21703405,1274153122,0,new-export-identity
+E0198,662,Dark Thoughts,Lil Tecca,Dark Thoughts - Single,USUM72502156,1802035599,0,new-export-identity
+E0199,663,Day Date,NOEL,Day Date - Single,,,0,new-export-identity
+E0200,664,Dayum (JuggSzn),JustZeke,Autobiography - EP,QZK6M2077268,1542322868,0,new-export-identity
+E0201,665,Dead People,21 Savage,Issa Album,USSM11705539,1254351889,0,new-export-identity
+E0202,666,Death Before Dishonor,Twista,Adrenaline Rush,USAT20300973,79029304,0,new-export-identity
+E0203,667,Death Note,Jadeci,Skallywag - Single,QZHN82104475,1568528782,0,new-export-identity
+E0204,668,DECEIVED,$NOT,Viceroy,USAT22405895,1754254556,0,new-export-identity
+E0205,669,Demanding,$NOT,Beautiful Havoc,QMCE32000564,1534905839,0,new-export-identity
+E0206,670,Deuces (feat. Tyga & Kevin McCall),Chris Brown,F.A.M.E. (Expanded Edition),USJI11000113,422045102,0,new-export-identity
+E0207,671,Diamond Teeth Samurai,YoungBoy Never Broke Again,Until Death Call My Name Reloaded,USAT21800222,1404461666,0,new-export-identity
+E0208,146,Diamonds,Rihanna,Unapologetic,USUM71211793,1443232440,1,engine-alias
+E0209,672,Did It Again,Lil Tecca,We Love You Tecca,USUG11902664,1478190068,0,new-export-identity
+E0210,673,Die Young,Kesha,Warrior (Expanded Edition),USRC11201008,592364996,0,new-export-identity
+E0211,674,Different,Jx.Zero,In My Sins,QZRP42193105,1721840545,0,new-export-identity
+E0212,675,Digits,Young Thug,Slime Season 3,USAT21601067,1095065281,0,new-export-identity
+E0213,676,Dip Dip,21 Savage,Slaughter King,QZ45A1600008,1114376927,0,new-export-identity
+E0214,225,Dive In,Trey Songz,Chapter V (Deluxe Edition),USAT21202884,547979600,0,engine-alias
+E0215,73,Do It to It (feat. Sean Paul),Cherish,Unappreciated,USCA20501621,716172547,1,engine-alias
+E0216,677,Do My Step (feat. P-Lo & Iamsu!),Kalin and Myles,Chase Dreams,USUM71406900,1444193580,0,new-export-identity
+E0217,340,Do Or Die (feat. Redman),Cal Scruby,Do Or Die (feat. Redman) - Single,USUYG1187469,1356394296,0,engine-alias
+E0218,678,Doggy Dogg World (feat. Tha Dogg Pound & The Dramatics),Snoop Dogg,Doggystyle (30th Anniversary Edition),USKO10403601,1710797597,0,new-export-identity
+E0219,68,Doing Too Much (With Baby Bash),Paula DeAnda,Paula DeAnda,USAR10600176,209983736,1,edition-normalized
+E0220,679,Dolo Coyote,Jonah Raine,The Raine Campaign,QZK6F2262202,1634680299,0,new-export-identity
+E0221,680,Don't Cha (feat. Busta Rhymes) [More Booty Mix],The Pussycat Dolls,Don't Cha - Single,USAM10500163,1455130398,0,new-export-identity
+E0222,681,Don't Fly,Jx.Zero,In My Sins,QZRP42193106,1721840547,0,new-export-identity
+E0223,442,Don't Matter,Akon,Konvicted (Complete Edition),USUM70615300,1610800961,0,edition-normalized
+E0224,682,Don't Run Away (feat. IM5),Tyler James Williams,Let It Shine (Original Soundtrack),USWD11262783,1440652463,0,new-export-identity
+E0225,683,Don't Stop The Music,Rihanna,Good Girl Gone Bad: Reloaded,USUM70734700,1441154439,0,new-export-identity
+E0226,92,Don't Talk,Jon B.,Pleasures U Like,USSM10019795,209462215,0,engine-alias
+E0227,684,Don't Tell 'Em (feat. YG),Jeremih,Late Nights: The Album,USUM71406166,1440860281,0,new-export-identity
+E0228,685,Don't Trust Me,3OH!3,Want,USAT20802554,281750089,0,new-export-identity
+E0229,686,Don't Wanna Breathe,Kodak Black,Project Baby 2: All Grown Up (Deluxe),USAT21703098,1315146897,0,new-export-identity
+E0230,687,Doo Wop (That Thing),Lauryn Hill,The Miseducation of Lauryn Hill,USSM19802337,1276760748,0,new-export-identity
+E0231,688,Doomsday,"Lyrical Lemonade, Juice WRLD & Cordae",Doomsday - Single,USUG12303674,1693019802,0,new-export-identity
+E0232,689,Dope House,Shoreline Mafia,ShorelineDoThatShit,USAT21802112,1378664278,0,new-export-identity
+E0233,148,Down (feat. Lil Wayne),Jay Sean,All or Nothing (Bonus Track Version),USCM50900094,1443085141,1,engine-alias
+E0234,690,Down Ass Bitch (feat. Chuck) [feat. Chuck],Ja Rule,Best of Ja Rule,USDJ20110763,1440779730,0,new-export-identity
+E0235,691,Down In the DM,Yo Gotti,The Art of Hustle (Deluxe Version),USSM11508525,1080829753,0,new-export-identity
+E0236,692,Down On Me (feat. 50 Cent),Jeremih,All About You (Deluxe Edition),USUM71023043,1440769834,0,new-export-identity
+E0237,287,DRIP DROP (feat. Cyhi the Prynce),Jack Harlow,Loose,USAT21810749,1426047926,0,engine-alias
+E0238,693,Drive By,Mike Dimes,Dlog,QZTAS2103132,1600288654,0,new-export-identity
+E0239,694,Drive By,Train,California 37,USSM11106876,1438078577,0,new-export-identity
+E0240,326,Drop (feat. Fatman Scoop),Timbaland & Magoo,Indecent Proposal,USUYG1353037,1816085062,0,engine-alias
+E0241,695,Dwayne Johnson,RelicRhymes & Enphamus,Dwayne Johnson - Single,QZL382475694,1735217305,0,new-export-identity
+E0242,479,Danger Zone (feat. Big L & Mase),McGruff,Destined to Be,USUR19800740,1442271896,1,engine-alias
+E0243,156,Dangerous (feat. Jeremih and PnB Rock),Meek Mill,Championships,USAT21804156,1445102090,0,engine-alias
+E0244,489,Dear Mama,2Pac,Greatest Hits,USIR19500009,1440764777,0,engine-alias
+E0245,696,December,Ariana Grande,Christmas & Chill - EP,USUM71519300,1719737008,0,new-export-identity
+E0246,509,Differences,Ginuwine,Greatest Hits,USSM10102379,204952431,1,engine-alias
+E0247,697,Dirty Little Secret,The All-American Rejects,Move Along (Bonus Track Version),,1444093053,0,new-export-identity
+E0248,498,Disco Inferno,50 Cent,The Massacre,USIR10401085,1440767968,1,engine-alias
+E0249,549,Do You Remember (feat. Cardan),Mase,The Complete Albums,USBB40580600,1495355461,0,catalog-id
+E0250,15,Do You Wanna Get $? (feat. Puff Daddy),Mase,Harlem World,USBB40580126,315230719,1,engine-alias
+E0251,413,Don't Leave Me,Blackstreet,No Diggity' - The Very Best of Blackstreet,USIR19500982,1445663070,1,engine-alias
+E0252,490,Don't Let Them,Ashanti,Concrete Rose,USDJ20402134,1443617204,0,engine-alias
+E0253,518,Don't Mess With My Man (Version 1),Nivea,Nivea,USJI10200107,309066841,1,engine-alias
+E0254,546,Don't Walk Away,Jade,Jade to the Max,USWB10104203,358467373,0,engine-alias
+E0255,698,E.T. (feat. Kanye West),Katy Perry,Teenage Dream: The Complete Confection,USCA21100386,716085557,0,new-export-identity
+E0256,699,Easter Pink,$NOT,Easter Pink - Single,USAT22304827,1689490265,0,new-export-identity
+E0257,700,Eeny Meany Miny Moe,Sheff G,Proud Of Me Now,USRC12003976,1542690155,0,new-export-identity
+E0258,701,Element,870glizzy,Element - Single,TCAFT2115828,1779004705,0,new-export-identity
+E0259,702,Empire State of Mind (feat. Alicia Keys),JAŸ-Z,"The Hits Collection, Vol. One (Deluxe Edition)",USJZ10900031,1440750745,0,new-export-identity
+E0260,702,Empire State of Mind (feat. Alicia Keys),JAŸ-Z,"The Hits Collection, Vol. One (Deluxe Edition with Videos)",USJZ10900031,1440984722,0,new-export-identity
+E0261,703,Energy,Drake,If You're Reading This It's Too Late,USCM51500012,1440839943,0,new-export-identity
+E0262,704,Erase Your Social,Lil Uzi Vert,The Perfect LUV Tape,USAT21602379,1142356836,0,new-export-identity
+E0263,705,Errbody Hates 90 Intro,Enphamus,Errbody Hates 90,USQX92300839,1671665993,0,new-export-identity
+E0264,97,Ether,Nas,Stillmatic,USSM10112162,868691274,0,engine-alias
+E0265,706,EVIL EMPIRE,Lil Mabu & DD Osama,YOUNG GENIUS,USUYG1539670,1735626329,0,new-export-identity
+E0266,707,Ex Calling,6LACK,FREE 6LACK (Bonus Track Version),USUYG1107545,1440898473,0,new-export-identity
+E0267,224,Exchange,Bryson Tiller,T R A P S O U L (Deluxe),USRC11502185,1532924234,0,engine-alias
+E0268,708,Express Yourself,N.W.A,Straight Outta Compton,USPO10000879,1440816265,0,new-export-identity
+E0269,242,Endless Love (Bonus Track),Garyshawn,Decisions,,1585178745,0,engine-alias
+E0270,492,The Essence (feat. Nas),AZ,Aziatic,USMO10200453,1442974375,0,engine-alias
+E0271,544,Everyone Falls In Love,Tanto Metro & Devonte,Everyone Falls In Love,USSM19907148,193003094,1,engine-alias
+E0272,28,"Everything, Everyday, Everywhere (feat. Keri Hilson)",Fabolous,Loso's Way,USUM70972114,1444195439,1,engine-alias
+E0273,709,Ex-Factor,Lauryn Hill,The Miseducation of Lauryn Hill,USSM19803104,1276760746,0,new-export-identity
+E0274,710,F**kin' Perfect,P!nk,Greatest Hits...So Far!!!,USLF21000091,399891830,0,new-export-identity
+E0275,711,Fall in love,BigBabyDrake,Solitary Konfinement,QZWFV2536464,1832362801,0,new-export-identity
+E0276,301,Fancy (feat. Charli XCX),Iggy Azalea,The New Classic (Deluxe Version),GBUM71400597,1440825761,0,engine-alias
+E0277,712,Fancy (feat. T.I. & Swizz Beatz),Drake,Thank Me Later,USCM51000256,1440762709,0,new-export-identity
+E0278,138,Fantasy (feat. Ol' Dirty Bastard),Mariah Carey,The Remixes,USSM19501023,186215964,0,engine-alias
+E0279,713,FEEL BOUT ME,Eem Triplin,STILL PRETTY,USRC12301550,1694775626,0,new-export-identity
+E0280,714,FEEL IT,YSB Tril,HOTSHOT,QZMEV2049375,1700334376,0,new-export-identity
+E0281,715,Feel Like Party'n,Kalin and Myles,Chase Dreams,USUM71406897,1444193567,0,new-export-identity
+E0282,716,Feel This Moment (feat. Christina Aguilera),Pitbull,Global Warming,USRC11201328,572618864,0,new-export-identity
+E0283,717,Feelin' So Good (feat. Big Pun & Fat Joe) [Remix],Jennifer Lopez,On The 6,USSM19900739,265144023,1,new-export-identity
+E0284,233,Feeling Different,Lil Eazzyy,Underrated,USAT22007110,1540353713,0,engine-alias
+E0285,718,Feelings Mutual,Lil Uzi Vert,Luv Is Rage 2,USAT21703397,1274152817,0,new-export-identity
+E0286,145,Fergalicious (feat. will.i.am),Fergie,The Dutchess (Deluxe),USUM70609117,1440765419,1,engine-alias
+E0287,719,Fight Night,Migos,No Label II,QMCE31400019,1614567720,0,new-export-identity
+E0288,720,Final Destination Freestyle,Enphamus,Final Destination Freestyle - Single,QZFZ42189205,1552099899,0,new-export-identity
+E0289,721,Fire Burning,Sean Kingston,Tomorrow,USSM10902107,327801861,0,new-export-identity
+E0290,182,Fired Up,Hush,Bulletproof,QMD9X1300030,1833455375,0,engine-alias
+E0291,722,Firework,Katy Perry,Teenage Dream,USCA21001262,716192625,0,new-export-identity
+E0292,723,First Day Out,Kodak Black,First Day Out - Single,USAT21701652,1248793564,0,new-export-identity
+E0293,724,First Person Shooter (feat. J. Cole),Drake,For All The Dogs,USUG12306071,1710685783,0,new-export-identity
+E0294,725,Flashing Lights (feat. Dwele),Kanye West,Graduation,USUM70749095,1451903882,0,new-export-identity
+E0295,726,"Flex (Ooh, Ooh, Ooh)",Rich Homie Quan,Summer Sampler - EP,USUYG1071719,1706932550,0,new-export-identity
+E0296,727,Flexin & Finessin,Speaker Knockerz,Finesse Father,TCABP1318858,1822604358,0,new-export-identity
+E0297,728,Foolish,Ashanti,Ashanti,USDJ20200199,1440929097,0,new-export-identity
+E0298,729,For Real,Lil Uzi Vert,Luv Is Rage 2,USAT21703396,1274152202,0,new-export-identity
+E0299,730,Forever (Main Version),Chris Brown,Forever - EP,USJI10800113,282988494,0,new-export-identity
+E0300,731,"Forever (with Drake, Kanye West & Lil Wayne)","Drake, Kanye West, Lil Wayne & Eminem",Relapse: Refill,USUM70920707,1440774679,0,new-export-identity
+E0301,732,Forgot About Dre (feat. Eminem),Dr. Dre,2001,USIR19915077,1440783376,0,new-export-identity
+E0302,354,FR6DDY V JV$xN (feat. Dac Tha Plug),Blokka $oLO,COLLECT CALL($),QZHNA2525315,1802616746,0,engine-alias
+E0303,733,Free Jojo,Lil Seeto,Resurrection,USUYG1545928,1741652925,0,new-export-identity
+E0304,734,Freek-A-Leek,Petey Pablo,Still Writing In My Diary: 2nd Entry,USJI10300841,277740324,0,new-export-identity
+E0305,735,Freestyle,Lil Baby,Too Hard,QZ4JX1760834,1440929293,0,new-export-identity
+E0306,736,Freestyle,Lil Eazzyy,Rookie Of The Year,USAT22100486,1562014978,0,new-export-identity
+E0307,248,Friday,Ice Cube,At tha Movies - EP,USPO19550001,715770618,0,engine-alias
+E0308,737,Friend to Foe,BigBabyDrake,Brotherly Love - EP,QZDA42453281,1729108637,0,new-export-identity
+E0309,86,FRIENDS,Marshmello & Anne-Marie,FRIENDS - Single,GBAHS1800025,1830040522,0,engine-alias
+E0310,738,F**k tha Police,N.W.A,Straight Outta Compton,USPO10000873,1440816037,0,new-export-identity
+E0311,232,F**k With Us,Bankrol Hayden,Pain is Temporary,USAT22003436,1520092401,0,engine-alias
+E0312,739,F**k You,CeeLo Green,The Lady Killer,USAT21001768,400134237,0,new-export-identity
+E0313,740,Fuji Films,IshDARR,"Slow Down, KID (Deluxe Edition)",USUYG1223991,1458827366,0,new-export-identity
+E0314,741,F#!* Me F#!* You (Album Version),Mase & Mysonne,Double Up,USBB40580158,96110030,1,new-export-identity
+E0315,414,Faded Pictures,Case & Joe,Personal Conversation,USRL19900026,1443272052,0,engine-alias
+E0316,397,Falsetto,The-Dream,Lovehate,USUM70761838,1440742922,0,engine-alias
+E0317,115,Faneto,Chief Keef,Back from the Dead 2,USZEG1500799,1614548303,0,engine-alias
+E0318,119,"Father Stretch My Hands, Pt. 1",Kanye West,The Life of Pablo,USUM71603068,1442966474,0,engine-alias
+E0319,33,"Feel Good Inc. (feat. David Jolicoeur, Kelvin Mercer & Vincent Mason)",Gorillaz & De La Soul,Demon Days,GBAYE1400422,850571371,1,engine-alias
+E0320,127,Feel So Good,Mase,Harlem World,USBB40580127,315230786,0,engine-alias
+E0321,742,FEFE (feat. Nicki Minaj & Murda Beatz),6ix9ine,Tekashi 6ix9ine's Greatest Hits,QMEU31894160,1757801466,0,new-export-identity
+E0322,52,Follow My Lead (feat. Robin Thicke),50 Cent,Curtis (Bonus Track Version),USUM70735404,1440761701,0,engine-alias
+E0323,16,"From Scratch (feat. Shyne, Harlem World & Mysonne)",Mase,The Complete Albums,USBB40580165,1495354587,1,engine-alias
+E0324,743,G.O.M.D,J. Cole,2014 Forest Hills Drive (10 Year Anniversary Edition),USQX91402597,1786469133,0,new-export-identity
+E0325,744,Gang Gang Gang,Jack Harlow,Jackman.,USAT22304597,1684689935,0,new-export-identity
+E0326,159,Gangsta Luv (feat. The-Dream),Snoop Dogg,Malice 'N Wonderland,USCA20904839,1015545472,1,engine-alias
+E0327,280,Gangsta Rap Made Me Do It,Ice Cube,Raw Footage,USNPD0714889,716753705,0,engine-alias
+E0328,198,Gees (feat. ScHoolboy Q),Mac Miller,Watching Movies with the Sound Off,USQY51374459,1849711273,1,engine-alias
+E0329,745,Genesis,wifisfuneral,Ethernet,USUYG1195281,1577303807,0,new-export-identity
+E0330,214,Get Back,Ludacris,The Red Light District,USDJ20401031,1440792784,1,engine-alias
+E0331,530,Get Busy,Sean Paul,Gym Tracks,USAT20202575,1739762091,0,engine-alias
+E0332,746,Get It In,Jonah Raine,Playboy,,,0,new-export-identity
+E0333,72,Get It Shawty (Main),Lloyd,Street Love,USUM70721403,1440761570,1,manual-display-alias
+E0334,747,Get It Wet,Twista,Adrenaline Rush,USAT20300982,79029412,0,new-export-identity
+E0335,748,Get Low (feat. Ying Yang Twins),Lil Jon & The East Side Boyz,Kings Of Crunk,USTV10200084,311288439,0,new-export-identity
+E0336,749,Get Lucky,"Daft Punk, Pharrell Williams & Nile Rodgers",Random Access Memories,USQX91300108,617154366,0,new-export-identity
+E0337,203,Get Stupid,Mac Dre,Ronald Dregan,US94R0500063,1585864187,1,engine-alias
+E0338,183,Get Them Hands Hi,Ten Days Till...,Music Soul Life - EP,GBMWT0610001,201624183,0,engine-alias
+E0339,750,Getaway,Jonah Raine,Getaway - Single,QZMEN2446256,1747122531,0,new-export-identity
+E0340,751,Ghostface Killers (feat. Travis Scott),"21 Savage, Offset & Metro Boomin",Without Warning,QZ45A1700062,1303426037,0,new-export-identity
+E0341,752,Gimme That,Chris Brown,Chris Brown (Expanded Edition),USJI10500721,323098609,0,new-export-identity
+E0342,753,Gimme the Loot (2005 Remaster),The Notorious B.I.G.,Ready to Die (The Remaster),USBB40580807,204669344,0,new-export-identity
+E0343,754,"Git Up, Git Out",Outkast,Southernplayalisticadillacmuzik,USLF20000340,266365486,0,new-export-identity
+E0344,199,Give It To Me (feat. Justin Timberlake & Nelly Furtado),Timbaland,Shock Value,USUM70700995,1440748877,1,engine-alias
+E0345,279,Give It Up to Me,Sean Paul,The Trinity,USAT20505539,80429680,0,engine-alias
+E0346,262,Give Me Everything (feat. Nayer),"Pitbull, AFROJACK & Ne-Yo",Greatest Hits,USJAY1100032,1307027266,0,engine-alias
+E0347,262,"Give Me Everything (feat. Ne-Yo, Afrojack & Nayer)",Pitbull,Planet Pit,USJAY1100032,443232565,0,engine-alias
+E0348,755,Gives You Hell,The All-American Rejects,When the World Comes Down (Deluxe Edition),USUM70837368,1467957657,0,new-export-identity
+E0349,756,Glad You Came (2021 Master),The Wanted,Most Wanted: The Greatest Hits (Deluxe),GBUM72105737,1584822541,0,new-export-identity
+E0350,757,Glamorous (feat. Ludacris),Fergie,The Dutchess,USUM70609119,1442882896,0,new-export-identity
+E0351,758,"Glamour Life (feat. Fat Joe, Triple Seis, Armageddon & Cuban Link)",Big Punisher,Capital Punishment,USLR59900117,253532114,0,new-export-identity
+E0352,759,Glitch Again,Lil Seeto,Resurrection,USUYG1504132,1741653243,0,new-export-identity
+E0353,760,Go Legend (feat. Travis Scott),Big Sean & Metro Boomin,Double Or Nothing,USUM71713224,1440875087,0,new-export-identity
+E0354,761,Going Back to Cali,The Notorious B.I.G.,Life After Death (2014 Remaster),USAT21402738,906888519,0,new-export-identity
+E0355,255,Going Off,Lil Skies,Going Off - Single,USAT21904193,1473412899,0,engine-alias
+E0356,762,Gold Digger (feat. Jamie Foxx),Kanye West,Late Registration,USUM70500143,1440669054,0,new-export-identity
+E0357,763,Golf Wang,HEWGOE,Golf Wang - Single,QZFYZ2496337,1725481672,0,new-export-identity
+E0358,764,Good Feeling,Flo Rida,Wild Ones,USAT21101961,613867349,0,new-export-identity
+E0359,323,Good Girls Go Bad (feat. Leighton Meester),Cobra Starship,Hot Mess (Deluxe Version),USAT20901277,322396909,0,engine-alias
+E0360,765,Good Life,OneRepublic,Waking Up,,1440865847,0,new-export-identity
+E0361,532,Good Life (feat. T-Pain),Kanye West,Graduation,USUM70749087,1451902834,0,engine-alias
+E0362,143,Good Morning,Kanye West,Graduation,USUM70749081,1451901848,1,engine-alias
+E0363,766,Good Time,Owl City & Carly Rae Jepsen,Good Time - Single,USUM71206288,1444320054,0,new-export-identity
+E0364,767,Good Times,Styles,A Gangster And A Gentleman,USIR10211034,1440890233,0,new-export-identity
+E0365,768,"The Good, the Bad and the Dirty",Panic! At the Disco,Death of a Bachelor,USAT21503709,1050385386,0,new-export-identity
+E0366,769,Goodbye Song,MKTO,MKTO,USSM11301448,878052012,0,new-export-identity
+E0367,770,Gorgeous (feat. Kid Cudi & Raekwon),Kanye West,My Beautiful Dark Twisted Fantasy,USUM71027265,1440742905,0,new-export-identity
+E0368,771,GOSHA,$NOT,- TRAGEDY +,QM42K1852966,1505631800,0,new-export-identity
+E0369,54,Got 2 Luv U (feat. Alexis Jordan),Sean Paul,Got 2 Luv U (feat. Alexis Jordan) - Single,USAT21101550,448046809,1,engine-alias
+E0370,772,Gotta Have It,ATM Danny,Gotta Have It - Single,,1636449767,0,new-export-identity
+E0371,773,Grapevine,Doov,Grapevine - Single,,1635645397,0,new-export-identity
+E0372,310,GRAVE (feat. Lil Skies),Lil Gnar,GNAR Lif3,USUM71903431,1711819979,0,engine-alias
+E0373,212,Grillz (feat. Paul Wall & Ali & Gipp),Nelly,6 Pack (Explicit Version) - EP,USUM70505024,1442854668,1,engine-alias
+E0374,774,Grind With Me,Pretty Ricky,Bluestars,USAT20502447,63490852,0,new-export-identity
+E0375,305,Grindin',Clipse,Lord Willin',USAR10100812,309071726,0,engine-alias
+E0376,508,G.H.E.T.T.O.U.T.,Changing Faces,"All Day, All Night",USAT20004042,357934360,0,engine-alias
+E0377,18,Gangsta Lovin' (feat. Alicia Keys),Eve,Eve-Olution,USIR10211227,1443627559,1,engine-alias
+E0378,411,Get By,Talib Kweli,Quality,USRW50200462,1440775815,1,engine-alias
+E0379,101,Get It On the Floor (feat. Swizz Beatz),DMX,Grand Champ,USDJ20300838,1445742419,0,engine-alias
+E0380,538,Get It On Tonite,Montell Jordan,Best of Montell Jordan,USDJ20010643,1444201924,0,engine-alias
+E0381,32,Get Ready (Album Version),Blackstreet & Mase,Double Up,USBB40580151,96108673,1,engine-alias
+E0382,775,"Get the Strap (feat. Casanova, 6ix9ine & 50 Cent)",Uncle Murda,"Get the Strap (feat. Casanova, 6ix9ine & 50 Cent) - Single",USUYG1215005,1434124948,0,new-export-identity
+E0383,536,Get Up (feat. Chamillionaire),Ciara,The Evolution (Bonus Track Edition),USLF20600131,220196115,1,engine-alias
+E0384,776,Gettin' It (Album Version),Funk Flex & Mase,Double Up,USBB40580166,96111525,0,new-export-identity
+E0385,537,Give It 2 You,Da Brat,Funkdafied,USSM10021887,203801295,0,engine-alias
+E0386,777,Goodies (feat. Petey Pablo),Ciara,Goodies,USLF20400041,302992638,0,new-export-identity
+E0387,410,Got Me Waiting,Heavy D & The Boyz,Nuttin' but Love,USMC19442199,1443264626,1,engine-alias
+E0388,778,GUMMO,6ix9ine,GUMMO - Single,QMEU31720103,1711601050,0,new-export-identity
+E0389,779,Guns Are Drawn,The Roots,The Tipping Point,USMC10400266,1442786795,1,new-export-identity
+E0390,780,Habits (Stay High),Tove Lo,Queen of the Clouds (Blueprint Edition),SE3NM1300101,1443337632,0,new-export-identity
+E0391,781,Hail Mary,Makaveli,The Don Killuminati: The 7 Day Theory,USKO10403725,1588164340,0,new-export-identity
+E0392,782,Hail Mary,2Pac,Greatest Hits,USUG10702630,1440763964,0,new-export-identity
+E0393,783,Halfway Off the Balcony,Big Sean,I Decided.,USUM71615604,1440882866,0,shared-exclusion-identity-distinct-isrc
+E0394,204,Hands On the Wheel (feat. A$ap Rocky),ScHoolboy Q,Habits & Contradictions,TCABD1241479,495258297,1,engine-alias
+E0395,784,Happy,Ashanti,Ashanti,USDJ20200201,1440929099,0,new-export-identity
+E0396,785,Hard (feat. Jeezy),Rihanna,Rated R,USUM70912456,1440885474,0,new-export-identity
+E0397,786,HATCHBACK (feat. Joey Bada$$),Mike Dimes,TEXAS BOY,USSM12302780,1692263824,0,new-export-identity
+E0398,486,Hate Me Now (feat. Diddy),Nas,I Am...,USSM19806827,170439491,0,engine-alias
+E0399,787,Hate That I Love You (feat. Ne-Yo),Rihanna,Good Girl Gone Bad: Reloaded,USUM70734713,1441154563,0,new-export-identity
+E0400,210,Havana (feat. Young Thug),Camila Cabello,Camila,USSM11706905,1321217032,1,engine-alias
+E0401,788,Head Sunk,NOEL,Push - EP,QM24S2010414,1537213901,0,new-export-identity
+E0402,789,Headlines,Drake,Take Care (Deluxe Version),USCM51100290,1440642731,0,new-export-identity
+E0403,790,Headstone,Flatbush Zombies,Vacation In Hell,QZ2D51800027,1350527614,0,new-export-identity
+E0404,247,Heart Attack,Trey Songz,Chapter V (Deluxe Edition),USAT21200889,547979602,0,engine-alias
+E0405,791,Heartbreak Holiday,MKTO,MKTO,USSM11301449,878052005,0,new-export-identity
+E0406,792,Heartless,Kanye West,808s & Heartbreak,USUM70840511,1441410309,0,new-export-identity
+E0407,793,HEAT STICK,"Shoreline Mafia, OHGEESY & Fenix Flexin",HEAT STICK - Single,USAT22402903,1744143359,0,new-export-identity
+E0408,794,HEAVY METAL,Mike Dimes,TEXAS BOY,USSM12300888,1692263830,0,new-export-identity
+E0409,795,"Hey Ma (feat. Juelz Santana, Freekey Zekey & Toya)",Cam'ron,Hip Hop 2000,USDJ20200341,1442989007,0,new-export-identity
+E0410,796,"Hey Mama (feat. Nicki Minaj, Bebe Rexha & Afrojack)",David Guetta,Listen Again,GB28K1400058,1052705831,0,new-export-identity
+E0411,797,"Hey, Soul Sister",Train,"Save Me, San Francisco (Golden Gate Edition)",USSM10904113,425320500,0,new-export-identity
+E0412,263,High All the Time,50 Cent,Get Rich or Die Tryin' (Bonus Track Version),USIR10300009,1440841861,0,engine-alias
+E0413,798,High School Love,Lil Seeto,Resurrection,USUYG1545941,1741653252,0,new-export-identity
+E0414,56,Hit 'Em up Style (Oops!),Blu Cantrell,Bittersweet,USAR10100443,311539115,1,engine-alias
+E0415,799,Hitchcock,Jack Harlow,Hitchcock - Single,TCACY1722289,1210603257,0,new-export-identity
+E0416,187,Hittas,Lil Wayne,Tha Carter V (Deluxe),USUG11802116,1532848761,0,engine-alias
+E0417,800,Hollaback Girl,Gwen Stefani,Love. Angel. Music. Baby (Deluxe Version),USIR10400847,1452870043,0,new-export-identity
+E0418,801,Homecoming (feat. Chris Martin),Kanye West,Graduation,USUM70749093,1451904360,0,new-export-identity
+E0419,308,Hood N***a,Gorilla Zoe,2000s Hip Hop Hits,USBB40706592,1811095484,0,manual-display-alias
+E0420,236,Hookah (feat. Young Thug),Tyga,Hookah (feat. Young Thug) - Single,USCM51400085,1445310550,0,engine-alias
+E0421,802,Hot n Cold,Katy Perry,One of the Boys,USCA20802544,715891658,0,new-export-identity
+E0422,357,How Deep Is Your Love,"Calvin Harris, Disciples",How Deep Is Your Love - Single,GBARL1500704,1001677305,0,engine-alias
+E0423,358,How Does It Feel?,Pharrell Williams,In My Mind (Deluxe Edition),USUM70604681,1458815453,0,engine-alias
+E0424,803,How To Love,Lil Wayne,Tha Carter IV (Complete Edition),USCM51100147,1580652358,0,new-export-identity
+E0425,804,How to Rob (feat. The Madd Rapper),50 Cent,Tell Em Why U Madd,USSM19906120,265106056,0,new-export-identity
+E0426,805,How We Do (feat. 50 Cent),The Game,The Documentary,USIR10400834,1440799199,0,new-export-identity
+E0427,59,How We Roll (feat. Ashanti) [Explicit],Big Punisher,Endangered Species,USLR50100112,324742886,1,edition-normalized
+E0428,806,Human (feat. Night Lovell),$NOT,Human (feat. Night Lovell) - Single,QMCE32000213,1513048520,0,new-export-identity
+E0429,807,Hurt Feelings,Mac Miller,Swimming,USWB11801224,1408996054,0,new-export-identity
+E0430,808,Hustlin',Rick Ross,Port of Miami,USUM70600878,1440636694,0,new-export-identity
+E0431,809,HYFR (Hell Ya F*****g Right) [feat. Lil Wayne],Drake,Take Care (Deluxe Version),USCM51100570,1440643122,0,new-export-identity
+E0432,810,Hype,Drake,Views,USCM51600069,1440841374,0,new-export-identity
+E0433,783,Halfway Off the Balcony,Big Sean,I Decided.,USUM71615630,1440878679,0,shared-exclusion-identity-distinct-isrc
+E0434,811,Head Over Heels (feat. Nas) [Track Masters Mix],Allure,Head Over Heels EP - EP,USSM11702671,1238413902,0,new-export-identity
+E0435,90,Hell On Earth (Front Lines),Mobb Deep,Hell On Earth,USLR59900443,293069425,0,engine-alias
+E0436,421,Hey Az,AZ,Lost & Found,TCAEE1990639,1460317912,0,engine-alias
+E0437,551,Hey Baby (feat. Mos Def),Stephen Marley featuring Mos Def,Mind Control (Bonus Track Version),USUM70621652,1440769945,0,catalog-id
+E0438,390,Hey Luv (Anything) [feat. 112],Mobb Deep,Infamy,USLR50100360,967522376,1,engine-alias
+E0439,812,The Hills,The Weeknd,Beauty Behind the Madness,USUG11500737,1440826383,0,new-export-identity
+E0440,153,Hold You (Hold Yuh),Gyptian,Hold You,USVPR0910204,380902752,0,engine-alias
+E0441,465,Holla Holla,Ja Rule,Venni Vetti Vecci,USRL19900055,1440919124,0,engine-alias
+E0442,314,Hollaback (Freestyle),CamDaGuapo,Hollaback (Freestyle) - Single,,1690972030,0,engine-alias
+E0443,384,Hot Spot,Foxy Brown,Chyna Doll,USRL19801116,1443803899,0,engine-alias
+E0444,122,How Many Drinks? (feat. Kendrick Lamar),Miguel,How Many Drinks? (feat. Kendrick Lamar) - Single,USRC11300220,634597752,0,engine-alias
+E0445,369,I Ain't No Joke,Eric B. & Rakim,Paid in Full (Deluxe Edition) [2003 Remaster],USIR28700015,1449756128,0,engine-alias
+E0446,813,I Can Transform Ya (feat. Swizz Beatz & Lil Wayne),Chris Brown,Graffiti (Expanded Edition),USJI10900612,1457080340,0,new-export-identity
+E0447,814,I Don't Care,Lil Seeto,Resurrection,USUYG1545930,1741653024,0,new-export-identity
+E0448,815,I Don't Get Tired (#IDGT) [feat. August Alsina],Kevin Gates,Luca Brasi 2: A Gangsta Grillz Special Edition,USAT21404983,939817048,0,new-export-identity
+E0449,307,"I Don't Like It, I Love It (feat. Robin Thicke & Verdine White)",Flo Rida,My House,USAT21500529,971238512,0,engine-alias
+E0450,176,I Don't Wanna Know (feat. Enya and P. Diddy),Mario Winans,Hurt No More,USBB40580069,1738587096,0,engine-alias
+E0451,487,I Get Money,50 Cent,Curtis (Bonus Track Version),USUM70742700,1440761587,0,engine-alias
+E0452,816,I Get the Bag (feat. Migos),Gucci Mane,Mr. Davis,USAT21703178,1271423854,0,new-export-identity
+E0453,817,I Got 5 On It (feat. Michael Marshall),Luniz,Operation Stackola,USVI29500016,712330693,0,new-export-identity
+E0454,275,I Got It from My Mama,will.i.am,Songs About Girls,USUM70745336,1444036910,0,engine-alias
+E0455,818,I Gotta Feeling,Black Eyed Peas,THE E.N.D. (THE ENERGY NEVER DIES),USUM70965169,1440769310,0,new-export-identity
+E0456,331,I Just Might,Bruno Mars,The Romantic,USAT22600003,1866732800,0,engine-alias
+E0457,819,I Just Wanna Party (feat. ScHoolboy Q & Jay Rock),YG,My Krazy Life (Deluxe),USUM71400901,1561875842,0,new-export-identity
+E0458,202,I Know (feat. Rich Homie Quan),Yo Gotti,I Am,USSM11306464,722411810,1,engine-alias
+E0459,426,I Know What You Want (feat. Flipmode Squad),Busta Rhymes & Mariah Carey,It Ain't Safe No More...,USJAY0200450,255357717,0,engine-alias
+E0460,820,I Know You Want Me (Calle Ocho),Pitbull,Pitbull Starring In: Rebelution,USJAY0900144,326894019,0,new-export-identity
+E0461,821,I Like It (feat. Pitbull),Enrique Iglesias,Euphoria (Deluxe Edition),GBUM71003038,1440722205,0,new-export-identity
+E0462,822,I Love It (feat. Charli XCX),Icona Pop,This Is... Icona Pop,SEWEE1200301,821408859,0,new-export-identity
+E0463,136,I Luv Your Girl,The-Dream,Love/Hate,USUM70761979,1497227632,0,engine-alias
+E0464,823,I Need a Dollar,Aloe Blacc,Good Things (Deluxe Edition),US2S71145001,469302953,0,new-export-identity
+E0465,336,"I Need a Girl, Pt. 2 (feat. Mario Winans, Loon & Ginuwine)",Diddy,Crush On You: Hip Hop For Lovers,USBB40581048,1525366687,0,engine-alias
+E0466,350,I Need Your Love (feat. Ellie Goulding),Calvin Harris,18 Months,GBARL1201390,1713469230,0,engine-alias
+E0467,454,I Wanna Love You (feat. Snoop Dogg),Akon,Konvicted (Complete Edition),USUM70615284,1610800665,0,edition-normalized
+E0468,824,I WANNA SEE SOME ASS (feat. JetsonMade),Jack Harlow,Sweet Action,USAT22001019,1501840578,0,new-export-identity
+E0469,825,I.L.W.D,BigBabyDrake,Solitary Konfinement,QZWFV2536463,1832362800,0,new-export-identity
+E0470,826,"I'll Be Missing You (feat. Faith Evans, 112)",Puff Daddy & Faith Evans,Bad Boy's 10th Anniversary- The Hits,USBB40581044,80969486,0,new-export-identity
+E0471,36,I'm Gonna Be,Donell Jones,Journey of a Gemini,USLF20500195,400820845,1,engine-alias
+E0472,827,"I'm On One (feat. Drake, Rick Ross & Lil Wayne)",DJ Khaled,We the Best Forever (Bonus Version),USCM51100126,1444181639,0,new-export-identity
+E0473,828,I'm So Fly,Lloyd Banks,The Hunger for More,USIR10400461,1440561487,0,new-export-identity
+E0474,87,I'm Sprung,T-Pain,Rappa Ternt Sanga (Expanded Edition),USJI10500485,1555749632,0,engine-alias
+E0475,88,I'm Sprung 2 (feat. YoungBloodZ & Trick Daddy),T-Pain,Rappa Ternt Sanga (Expanded Edition),USJI10500768,1555750338,0,engine-alias
+E0476,829,If I Die Young,The Band Perry,The Band Perry,USUM71007807,1440742441,0,new-export-identity
+E0477,374,If I Ruled the World (Imagine That) [feat. Lauryn Hill],Nas,It Was Written,USSM19601375,211509675,0,engine-alias
+E0478,39,If You Love Me,Brownstone,If You Love Me,USSM19400975,1785599920,1,engine-alias
+E0479,830,Imma Be,Black Eyed Peas,THE E.N.D. (THE ENERGY NEVER DIES),USUM70967900,1440769148,0,new-export-identity
+E0480,831,IMVU,wifisfuneral,Ethernet,USUYG1201846,1577303806,0,new-export-identity
+E0481,496,In da Club,50 Cent,Get Rich or Die Tryin' (Bonus Track Version),USIR10300033,1440841857,0,engine-alias
+E0482,228,In My Head,Jason Derulo,Jason Derulo,USWB10904633,353554374,0,engine-alias
+E0483,832,In Tune,Big Sean & Metro Boomin,Double Or Nothing,USUM71713227,1440875578,0,new-export-identity
+E0484,71,Into You (feat. Fabolous),Tamia,More,USEE10440013,6595455,1,engine-alias
+E0485,833,Irregular,Prophet the Artist,Irregular - Single,QZFYY1932524,1846268648,0,new-export-identity
+E0486,291,Is It Me,Method Man,4:21...The Day After,USUM70607473,1440764664,0,engine-alias
+E0487,343,"Is This the End? (feat. Ginuwine, Twista & Carl Thomas)",Puff Daddy & The Family,No Way Out (25th Anniversary Expanded Edition),USBB40580677,1635494451,0,engine-alias
+E0488,834,It Takes Two,Rob Base & DJ EZ Rock,Profilin' - The Hits,USAR19900063,258655676,0,new-export-identity
+E0489,835,"It's All About the Benjamins (feat. The Notorious B.I.G., Lil' Kim & The Lox) [Remix] [Remastered]",Puff Daddy,No Way Out (2014 Remaster),USAT21402756,906589065,0,new-export-identity
+E0490,318,It's Me Snitches,Swizz Beatz,It's Me Snitches - Single,USUM70622765,1445297252,0,engine-alias
+E0491,836,IYKTYK,Eem Triplin,Melody Of A Memory,USRC12500034,1790310492,0,new-export-identity
+E0492,837,Iz U Down (feat. Tyga),Kid Ink,My Own Lane (Expanded Edition),USRC11302075,774724904,0,new-export-identity
+E0493,838,Izzo (H.O.V.A.),JAŸ-Z,"The Hits Collection, Vol. One (Deluxe Edition)",USDJ20110688,1440750593,0,new-export-identity
+E0494,22,I Don’t Deserve You (feat. Jeremih),Lloyd Banks,H.F.M. 2 (Hunger For More 2) (Deluxe Version),USV6R1000010,1021568621,1,engine-alias
+E0495,839,I Don't F**k With You (feat. E-40),Big Sean,Dark Sky Paradise (Deluxe),USUM71414033,1440831608,0,new-export-identity
+E0496,5,I Got Love,Nate Dogg,Music and Me,USEE10140035,297721518,0,engine-alias
+E0497,516,I Like That,"Houston, Nate Dogg, I-20 & Chingy",I Like That - Single,USCA20400262,724833114,1,engine-alias
+E0498,438,I Luv This Shit (feat. Trinidad James),August Alsina,Downtown: Life Under the Gun,USUM71301027,1440855480,0,engine-alias
+E0499,520,I Miss You (Come Back Home),Monifah,Moods...Moments,USWWW0131820,1442860031,1,engine-alias
+E0500,840,I Owe,Mase,Welcome Back,USBB40580593,78977080,1,new-export-identity
+E0501,519,I Wanna Be Down,Brandy,Brandy,USAT20901760,321974628,0,engine-alias
+E0502,401,I Wanna Go,Mase,Welcome Back,USBB40580598,78977103,0,engine-alias
+E0503,522,I Wish,Carl Thomas,Emotional,USBB40581013,80980182,0,engine-alias
+E0504,151,I Won't Tell (feat. J. Holiday),Fat Joe,The Elephant In the Room,CA5KR2000239,1500958070,0,engine-alias
+E0505,124,I'll Be (feat. JAŸ-Z),Foxy Brown,Ill Na Na,USRL19600395,1440931587,0,engine-alias
+E0506,841,I'll Be There For You / You're All I Need To Get By (feat. Mary J. Blige) [Razor Sharp Mix],Method Man,Reflections - A Retrospective (Deluxe Edition),USDJ29500034,1440836715,0,new-export-identity
+E0507,545,I'm Gonna Be Alright (Track Masters Remix),Jennifer Lopez,J to tha L-O! The Remixes,USSM10200603,1448327733,0,engine-alias
+E0508,552,I'm No Killa (feat. P. Diddy),P. Diddy & Mase,Bad Boy's 10th Anniversary- The Hits,USBB40581168,80969504,0,catalog-id
+E0509,842,I'm Real (feat. Ja Rule) [Murder Remix],Jennifer Lopez featuring Ja Rule,J. Lo,USSM10106880,193031935,0,new-export-identity
+E0510,123,I'm Still in Love with You (feat. Sasha),Sean Paul,Dutty Rock (20th Anniversary),USAT20202578,1652782742,0,engine-alias
+E0511,103,Ice Box,Omarion,21 (Bonus Video Version),USSM10606021,308923659,0,engine-alias
+E0512,416,If I Could Go! (feat. Lil' Mo & Sacario),Angie Martinez,If I Could Go! (feat. Lil' Mo & Sacario) - Single,USEE10240540,1687051088,0,engine-alias
+E0513,404,If You Want Me,Total Featuring Mase,"Kima, Keisha & Pam",USBB40580240,80979758,1,engine-alias
+E0514,406,In My Life (feat. Avery Storm & Mase),Nelly,Suit,USUR10400788,1440715491,0,engine-alias
+E0515,440,In Those Jeans,Ginuwine,The Senior,USSM10302344,192976121,0,engine-alias
+E0516,510,It's Alright,Donell Jones,Where I Wanna Be,USLF29900198,283566858,0,engine-alias
+E0517,843,Jimmy Cooks (feat. 21 Savage),Drake,"Honestly, Nevermind",USUG12204897,1630231297,0,new-export-identity
+E0518,844,Juicy (2005 Remaster),The Notorious B.I.G.,Ready to Die (The Remaster),USBB40580814,204669559,0,new-export-identity
+E0519,845,Juicy (2007 Remaster),The Notorious B.I.G.,Greatest Hits,USBB40706421,216666659,0,new-export-identity
+E0520,846,Jump Out the Window,Big Sean,I Decided.,USUM71615601,1440882856,0,shared-exclusion-identity-distinct-isrc
+E0521,847,Jungle,X Ambassadors & Jamie N Commons,VHS,USUM71319753,1858766858,0,new-export-identity
+E0522,848,Just Can't Get Enough,Black Eyed Peas,The Beginning (Deluxe),USUM71026671,1440772193,0,new-export-identity
+E0523,264,Just Da Other Day,JID,DiCaprio 2,USUM71816011,1445471076,0,engine-alias
+E0524,849,Just Dance (feat. Colby O'Donis),Lady Gaga,The Fame,USUM70807646,1440818653,0,new-export-identity
+E0525,327,Just Woke Up (feat. YNW Melly),Supreme Patty,Just Woke Up (feat. YNW Melly) - Single,QZES71865549,1443445161,0,engine-alias
+E0526,850,Juveniles (feat. YBN Nahmir),wifisfuneral,Juveniles (feat. YBN Nahmir) - Single,USUYG1198229,1577300831,0,new-export-identity
+E0527,846,Jump Out the Window,Big Sean,I Decided.,USUM71615627,1440878557,0,shared-exclusion-identity-distinct-isrc
+E0528,534,Just Fine,Mary J. Blige,Growing Pains (Deluxe),USUM70754422,1440828585,0,engine-alias
+E0529,422,Just Friends (Sunny),Musiq Soulchild,Aijuswanaseing,USDJ20010250,1440921193,1,engine-alias
+E0530,851,Kaught up,BigBabyDrake,RCJ - EP,QZZ7W2592122,1840214638,0,new-export-identity
+E0531,245,Kick in the Door (2005 Remaster),The Notorious B.I.G.,Life After Death (25th Anniversary Super Deluxe Edition),USBB40580695,1627155349,0,edition-normalized
+E0532,852,Kill4u,Lil Skies,Life of a Dark Rose,USAT21705313,1322605886,0,new-export-identity
+E0533,853,King of the World,Lil Mabu,Double M's,QZNJV2116130,1645601669,0,new-export-identity
+E0534,83,Kiss Kiss (feat. T-Pain),Chris Brown,Exclusive (Expanded Edition),USJI10700577,267264869,0,engine-alias
+E0535,854,Knock You Down,"Keri Hilson, Kanye West & Ne-Yo",In a Perfect World...,USUM70955396,1442422639,0,new-export-identity
+E0536,294,Knock Yourself Out (feat. Pharrell Williams) [Explicit],Jadakiss,Kiss Tha Game Goodbye,USIR10110611,1440898746,0,edition-normalized
+E0537,855,KUSHY,HEWGOE,KUSHY - Single,QZK6N2533855,1803361840,0,new-export-identity
+E0538,30,Keep It On,Mase,Welcome Back,USBB40580591,78977072,0,engine-alias
+E0539,856,KEKE,"6ix9ine, Fetty Wap & A Boogie wit da Hoodie",KEKE - Single,QMEU31800083,1711601151,0,new-export-identity
+E0540,491,Kiss Of Death (feat. Jadakiss),Ruff Ryders,"Ryde Or Die, Vol.1",USIR19902118,1440894203,0,engine-alias
+E0541,116,Knuck If You Buck,Crime Mob,Crime Mob,USWB10401213,19440837,0,engine-alias
+E0542,857,L.A.LOVE (la la) [feat. YG],Fergie,Double Dutchess (Deluxe Visual Experience),QMRSZ1701612,1282656847,0,new-export-identity
+E0543,858,La Muerte,That Mexican OT,La Muerte - Single,QZMEQ2056063,1644670618,0,new-export-identity
+E0544,859,Last Friday Night (T.G.I.F.),Katy Perry,Teenage Dream,USCA21001264,716192614,0,new-export-identity
+E0545,860,Last Night (feat. Keyshia Cole),Keyshia Cole & Diddy,Press Play,USBB10500167,200683835,0,new-export-identity
+E0546,861,Lava (feat. Zombie Juice),Flatbush Zombies,Lava (feat. Zombie Juice) - Single,QZ2D51700001,1253631571,0,new-export-identity
+E0547,862,The Lazy Song,Bruno Mars,Doo-Wops & Hooligans,USAT21206919,576655098,0,new-export-identity
+E0548,330,Lean Back (feat. Fat Joe & Remy Ma),Terror Squad,True Story,USUR10400288,1443059902,0,engine-alias
+E0549,273,Leave Me,Rich The Kid,The World Is Yours,USUM71809942,1416330943,0,engine-alias
+E0550,863,Leavin',Jesse McCartney,Departure: Recharged (Bonus Track Version),USHR10823703,1440631875,0,new-export-identity
+E0551,864,Legend,Drake,If You're Reading This It's Too Late,USCM51500010,1440839878,0,new-export-identity
+E0552,865,Lennon's Ghost,NOEL,Push - EP,QM24S2010412,1537213899,0,new-export-identity
+E0553,177,Let 'Em Go,Thutmose,Man On Fire,TCADX1821965,1439117315,0,engine-alias
+E0554,121,Let Em' Know,Bryson Tiller,T R A P S O U L (Deluxe),USRC11502183,1532924233,0,engine-alias
+E0555,866,Let It Fly (feat. Ice Cube),Trick Trick,Let It Fly (feat. Ice Cube) - Single,USKO10801277,1771038346,0,new-export-identity
+E0556,867,Let It Go (feat. Missy Elliott & Lil 'Kim),Keyshia Cole,Just Like You,USUM70740000,1440771529,0,new-export-identity
+E0557,868,Let It Rock (feat. Lil Wayne),Kevin Rudolf,In the City (Bonus Track Version),USCM50800823,1443609532,0,new-export-identity
+E0558,528,Let Me Blow Ya Mind (feat. Gwen Stefani & Stevie J.),Eve,Scorpion (Deluxe),USIR10110155,1553997492,0,engine-alias
+E0559,219,Let Me Hold You (feat. Omarion),Bow Wow,Wanted,USSM10501964,400070198,0,engine-alias
+E0560,869,Let Me Love You,Mario,Turning Point,USJAY0400348,257524515,0,new-export-identity
+E0561,870,Let's Get It Started (Spike Mix),Black Eyed Peas,Elephunk,USIR10400364,1615142480,0,new-export-identity
+E0562,871,letter 2 my momma,21 Savage,i am > i was (Deluxe),QZ45A1700097,1447717497,0,new-export-identity
+E0563,335,Life is Short,Ski Mask the Slump God,The Lost Files,USUYG1746879,1829608488,0,engine-alias
+E0564,281,Life Of A Hot N***a,Rucci,Can't Stop Won't Stop 2,USUYG1583920,1778548887,0,manual-display-alias
+E0565,872,Lighters (feat. Bruno Mars),Bad Meets Evil,Hell: The Sequel (Deluxe Edition),USUM71108179,1440808600,0,new-export-identity
+E0566,89,Lighters Up,Lil' Kim,The Naked Truth,USAT20505859,81864274,0,engine-alias
+E0567,873,Lights (Single Version),Ellie Goulding,Halcyon (Deluxe),GBUM71028043,1442980049,0,new-export-identity
+E0568,874,Like a G6,"Far East Movement, The Cataracs & DEV",Free Wired,USUM71008138,1443121533,0,new-export-identity
+E0569,315,Like I Ain't,Tech N9ne,N9na,USZHR1800454,1456654685,0,engine-alias
+E0570,875,Lil Arrogant (feat. Joey Bada$$ & Russ),IDK,Lil Arrogant (feat. Joey Bada$$ & Russ) - Single,QMRSZ1800738,1380907346,0,new-export-identity
+E0571,876,Live Your Life (feat. Rihanna),T.I.,Paper Trail (Deluxe Version),USAT20803620,1260881180,0,new-export-identity
+E0572,85,Livin' the Life,The LOX,"Money, Power & Respect",USBB40580980,80978962,0,engine-alias
+E0573,877,Location (feat. Kevin Powers),Jonah Raine,Playboy,,,0,new-export-identity
+E0574,878,Lonely,Speaker Knockerz,Married to the Money II #MTTM2,TCABZ1449400,1820041941,0,new-export-identity
+E0575,879,Lonely (Dirty) [Old Version],Akon,Trouble,USUR10400235,1440731466,0,new-export-identity
+E0576,313,Look Alive,Rae Sremmurd,SremmLife 2 (Deluxe),USUM71603292,1440844144,0,engine-alias
+E0577,880,Look At Me Now (feat. Lil Wayne & Busta Rhymes),Chris Brown,F.A.M.E. (Expanded Edition),USJI11100017,422045110,0,new-export-identity
+E0578,443,Lookin' at Me (feat. Puff Daddy),Mase,Harlem World,USBB40580131,315230741,0,engine-alias
+E0579,293,Lose Control (feat. Ciara & Fat Man Scoop),Missy Elliott featuring Ciara & Fat Man Scoop,The Cookbook,USEE10414022,73240226,0,engine-alias
+E0580,213,The Loser Wins,"Atmosphere, Slug & Ant","To All My Friends, Blood Makes the Blade Holy: The Atmosphere EPs",USBWK1000084,1516731969,1,engine-alias
+E0581,286,Love Sosa,Chief Keef,Finally Rich (Complete Edition),USUM71214600,1657546647,0,engine-alias
+E0582,881,Low (feat. T-Pain),Flo Rida,Mail On Sunday,USAT20705841,275496141,0,new-export-identity
+E0583,272,Lucky You (feat. Joyner Lucas),Eminem,Kamikaze,USUM71813334,1434770508,0,engine-alias
+E0584,415,Let's Get Blown,Snoop Dogg,R&G (Rhythm & Gangsta) - The Masterpiece,USMC10400887,1440795456,0,engine-alias
+E0585,419,The Life (Edit),Styles & Pharoahe Monch,A Gangster And A Gentleman,USMC10200746,1440891387,1,engine-alias
+E0586,8,The Light,Common,Like Water For Chocolate,USMC10000123,1854232083,0,engine-alias
+E0587,547,"Lights, Camera, Action! (Remix) [feat. Missy ""Misdemeanor"" Elliott, P. Diddy & Petey Pablo]",Mr. Cheeks,"Lights, Camera, Action! - Single",USUR10200102,1443107071,0,engine-alias
+E0588,75,Like Glue,Sean Paul,Dutty Rock (20th Anniversary),USAT20202579,1652782399,1,engine-alias
+E0589,80,Like You (feat. Ciara),Bow Wow,Wanted,USSM10500413,400070201,1,engine-alias
+E0590,175,Long Way 2 Go,Cassie,Cassie,USBB40610297,171980192,0,engine-alias
+E0591,464,Lotus Flower Bomb (feat. Miguel),Wale,Ambition (Deluxe Version),USWB11102913,473447492,1,engine-alias
+E0592,193,Loungin (Who Do Ya Luv) [Remix],LL COOL J,Mr. Smith (Deluxe Edition),USUM70607795,1444061736,0,engine-alias
+E0593,455,Love Like This,Faith Evans,Keep the Faith,USBB40581215,80979120,1,engine-alias
+E0594,882,Love Me Harder,Ariana Grande & The Weeknd,My Everything,USUM71409728,1440825283,0,new-export-identity
+E0595,405,Love U So (feat. Billy Lawrence),Mase,Harlem World,USBB40580132,315230756,0,engine-alias
+E0596,883,The Love You Need (Featuring Rashad),Mase,Welcome Back,USBB40580596,78977090,0,new-export-identity
+E0597,474,LOVE. (feat. Zacari),Kendrick Lamar,DAMN.,USUM71703088,1440881708,0,engine-alias
+E0598,49,Lovers and Friends (feat. Ludacris & Usher),Lil Jon & The East Side Boyz,Crunk Juice,USTV10400241,425297000,1,engine-alias
+E0599,459,Low Life (feat. The Weeknd),Future,EVOL,USSM11600557,1102577421,0,engine-alias
+E0600,4,Luchini - This Is It,Camp Lo,Uptown Saturday Night,USAR19700492,298544174,1,engine-alias
+E0601,504,Luv U  Better,LL COOL J,10,USDJ20201008,1596363363,0,engine-alias
+E0602,295,m.A.A.d city (feat. MC Eiht),Kendrick Lamar,"good kid, m.A.A.d city (Deluxe)",USUM71210784,1471264103,0,engine-alias
+E0603,884,Machine Gun Funk (2005 Remaster),The Notorious B.I.G.,Ready to Die (The Remaster),USBB40610767,204669378,0,new-export-identity
+E0604,885,Magic,Yung Gravy,Sensational,USUM71905525,1461432474,0,new-export-identity
+E0605,886,Main Chick (feat. Chris Brown),Kid Ink,My Own Lane (Expanded Edition),USRC11302077,774724906,0,new-export-identity
+E0606,887,Major,TYTE,COACH OF FLORIDA,QMEU32206134,1744031660,0,new-export-identity
+E0607,888,Make It Rain,Fat Joe & Lil Wayne,"Me, Myself & I",QM4TW1638240,1500952843,0,new-export-identity
+E0608,500,Make Me Better (feat. Ne-Yo),Fabolous,From Nothin' To Somethin' (Bonus Track Version),USUM70731925,1440761934,0,engine-alias
+E0609,889,Making it Home,BigBabyDrake,Brotherly Love - EP,QZDA42453283,1729108638,0,new-export-identity
+E0610,890,Malfunction,Lil Uzi Vert,Luv Is Rage 2,USAT21703404,1274153115,0,new-export-identity
+E0611,891,Mall Trips,BigBabyDrake,Brotherly Love - EP,QZDA42453280,1729108396,0,new-export-identity
+E0612,892,Mama Said,Lukas Graham,Lukas Graham,USWB11600081,1081573461,0,new-export-identity
+E0613,238,Man of the Year,ScHoolboy Q,Oxymoron (Deluxe Version),USUM71314029,1440864169,0,engine-alias
+E0614,95,Many Men (Wish Death),50 Cent,Get Rich or Die Tryin' (Bonus Track Version),USIR10300018,1440841853,0,engine-alias
+E0615,111,Maps,Maroon 5,V,USUM71407116,1440842752,0,engine-alias
+E0616,893,"Martians vs. Goblins (feat. Lil Wayne & Tyler, The Creator)",The Game,The R.E.D. Album,USUM71112097,1440800561,0,new-export-identity
+E0617,894,Mazel Tron,BLP KOSHER & BabyTron,Mazel Tron - Single,QZHN62300202,1680132591,0,new-export-identity
+E0618,355,Me & My Vato,"Young Jeezy, Que, YG & Mustard","Never Turn Down, Vol. 7",QM4TW1569215,991997498,0,engine-alias
+E0619,895,Me and My Broken Heart,Rixton,Let the Road,USUM71401800,1443257264,0,new-export-identity
+E0620,896,Me and You,Coco Jones & Tyler James Williams,Let It Shine (Original Soundtrack),USWD11262788,1440652466,0,new-export-identity
+E0621,897,Meet Me Halfway,Black Eyed Peas,The E.N.D. (The Energy Never Dies) [Deluxe],USUM70967700,1446016731,0,new-export-identity
+E0622,106,Mercy.1,"Kanye West, Big Sean, Pusha T & 2 Chainz",Kanye West Presents: Good Music - Cruel Summer,USUM71210090,1440830324,0,engine-alias
+E0623,898,MIDDLE CHILD,J. Cole,MIDDLE CHILD - Single,QMJMT1902056,1450406004,0,new-export-identity
+E0624,899,Mike In 85,Lil Seeto,Mike In 85 - Single,USUYG1545072,1740850286,0,new-export-identity
+E0625,316,Million Bucks (feat. Swizz Beatz),Maino,If Tomorrow Comes...,USAT20901679,320422708,0,engine-alias
+E0626,38,Mind Your Manners (feat. Icona Pop),Chiddy Bang,Breakfast,GBAYE1100612,693373886,1,engine-alias
+E0627,107,Misery,Maroon 5,Hands All Over,USUM71015280,1440855977,0,engine-alias
+E0628,900,Miss Independent,Ne-Yo,Year of the Gentleman (Deluxe Edition),USUM70826981,1445834188,0,new-export-identity
+E0629,901,Miss Me (feat. Lil Wayne),Drake,Thank Me Later,USCM51000210,1440762730,0,new-export-identity
+E0630,460,Mo Money Mo Problems (feat. Ma$e & Puff Daddy),The Notorious B.I.G.,Life After Death (2014 Remaster),USAT21402732,906888513,0,edition-normalized
+E0631,902,Moment of Truth,Brandon Mychal Smith & Tyler James Williams,Let It Shine (Original Soundtrack),USWD11262790,1440652477,0,new-export-identity
+E0632,903,Money and the Power,Kid Ink,My Own Lane (Expanded Edition),USRC11300676,774724934,0,new-export-identity
+E0633,904,Money Maker (feat. Pharrell Williams),Ludacris,Release Therapy,USUM70605316,1440756840,0,new-export-identity
+E0634,905,Money to Blow (feat. Drake) [Street Version],birdman & Lil Wayne,Pricele$$ (Deluxe Edition),USCM50900380,1443507147,0,new-export-identity
+E0635,906,"Money, Power & Respect (feat. DMX & Lil' Kim)",The LOX,"Money, Power & Respect",USBB40581228,80978968,0,new-export-identity
+E0636,907,Monster,Meek Mill,Monster - Single,USAT21500289,969603979,0,new-export-identity
+E0637,908,Moody,Sheff G,One and Only,USUYG1304886,1510052229,0,new-export-identity
+E0638,180,Move Ya Body (feat. Jabba),Nina Sky,Nina Sky,USUR10400494,1444178490,1,engine-alias
+E0639,332,Move Your Feet,Junior Senior,D-D-Don't Don't Stop the Beat,DKMFA0300203,1445169178,0,engine-alias
+E0640,909,Moves Like Jagger (feat. Christina Aguilera),Maroon 5,Hands All Over (Deluxe Edition),USUM71109132,1440859510,0,new-export-identity
+E0641,93,Mrs. Officer (feat. Bobby V & Kidd Kidd),Lil Wayne,Tha Carter III,USCM50800559,1440737343,0,engine-alias
+E0642,910,MS PORTER (feat. Night Lovell),$NOT,MS PORTER (feat. Night Lovell) - Single,USAT22208164,1632501695,0,new-export-identity
+E0643,911,Ms. Jackson,Outkast,Stankonia,USLF20000357,255836745,0,new-export-identity
+E0644,912,Musty,Shoreline Mafia,ShorelineDoThatShit,USAT21802118,1378664284,0,new-export-identity
+E0645,913,MVP,Lil Eazzyy,Rookie Of The Year,USAT22101513,1562014559,0,new-export-identity
+E0646,914,My Buddy (Explicit),G-Unit,Beg For Mercy,USIR10312420,1444177187,0,new-export-identity
+E0647,915,My Chick Bad (feat. Nicki Minaj),Ludacris,Battle of the Sexes (Deluxe Edition),USUM71003423,1440761905,0,new-export-identity
+E0648,916,My Choppa Hate N****s,21 Savage & Metro Boomin,Without Warning,QZ45A1700065,1303426044,0,new-export-identity
+E0649,917,My First Kiss (feat. Ke$ha),3OH!3,Streets of Gold,USAT21000648,377814009,0,new-export-identity
+E0650,918,My House,Flo Rida,My House,USAT21500528,971238507,0,new-export-identity
+E0651,919,My Life (feat. Lil Wayne),The Game,LAX (Deluxe Edition),USUM70826440,1440728818,0,new-export-identity
+E0652,920,My Love (feat. T.I.),Justin Timberlake,FutureSex/LoveSounds (Deluxe Edition),USJI10600477,400946439,0,new-export-identity
+E0653,211,My Oh My (feat. DaBaby),Camila Cabello,Romance,USSM11914257,1487577497,1,engine-alias
+E0654,921,My Place,KNOWN.,My Place - Single,TCAEQ2046000,1582940387,0,new-export-identity
+E0655,922,MY PYT,Wale,SHINE,USAT21601497,1222709141,0,new-export-identity
+E0656,923,My Time,Ryan Basdao,My Time - Single,QZFZ32364344,1739785940,0,new-export-identity
+E0657,194,Make Me Cry (Album Version),Mase,Double Up,USBB40580152,96108899,0,engine-alias
+E0658,164,Mesmerize (feat. Ashanti),Ja Rule,The Last Temptation,USDJ20201253,1443516121,1,engine-alias
+E0659,126,Money Ain't a Thang (feat. Jd),JAŸ-Z,Vol.2... Hard Knock Life,USRL19800897,1440914316,0,edition-normalized
+E0660,466,Money Comes and Goes,Mase,Welcome Back,USBB40580597,78977099,1,engine-alias
+E0661,924,Motel 6 Freestyle,CamDaGuapo,Motel 6 Freestyle - Single,,1690216714,0,new-export-identity
+E0662,925,Move Along,The All-American Rejects,Move Along,,1440778610,0,new-export-identity
+E0663,389,Ms. Fat Booty,Mos Def,Black On Both Sides,USRW50200227,1444214037,1,engine-alias
+E0664,7,Music (feat. Marvin Gaye),Erick Sermon,Music,USJAY0100310,298321904,0,engine-alias
+E0665,475,My Favorite Part (feat. Ariana Grande),Mac Miller,The Divine Feminine,USWB11601450,1137966551,0,engine-alias
+E0666,926,My Harlem Lullaby,Mase,Welcome Back,USBB40580592,78977076,1,new-export-identity
+E0667,53,My Time (feat. Jeremih),Fabolous,Loso's Way,USUM70965810,1444195432,0,engine-alias
+E0668,167,N 2 Gether Now (feat. Method Man),Limp Bizkit,Greatest Hitz,USIR19902315,1440788000,1,engine-alias
+E0669,927,N.Y. State of Mind,Nas,Illmatic XX,USSM10017351,806427719,0,new-export-identity
+E0670,928,Nasty Bitxhes,BigBabyDrake,Nasty Bitxhes - Single,QZMEN2315892,1692481715,0,new-export-identity
+E0671,55,Need A Boss (feat. Ludacris),Shareefa,Release Therapy (Deluxe Edition),USUM70603255,1803701259,1,engine-alias
+E0672,270,Need It (feat. YoungBoy Never Broke Again),Migos,Culture III (Deluxe),USUG12000098,1572791163,0,engine-alias
+E0673,929,Needed Me,Rihanna,ANTI (Deluxe),QM5FT1600118,1440934096,0,new-export-identity
+E0674,930,Neighbors,J. Cole,4 Your Eyez Only,QMJMT1601088,1440934978,0,new-export-identity
+E0675,226,Neighbors Know My Name,Trey Songz,Ready (Deluxe),USAT20902611,328449239,0,engine-alias
+E0676,221,"Never Leave You (Uh Ooh, Uh Oooh!)",Lumidee,Never Leave You ((Maxi Single)) - EP,USUR10300367,1444318881,0,engine-alias
+E0677,931,New Charlotte,DuRu Tha King,New Charlotte - Single,USLZJ1711729,1780615627,0,new-export-identity
+E0678,932,New Soul,Yael Naim,Yael Naïm,FR79W0700370,652880801,0,new-export-identity
+E0679,933,New York,"Fat Joe, Ja Rule & Jadakiss",R.U.L.E.,USDJ20400971,1443872279,0,new-export-identity
+E0680,934,The Next Episode (feat. Snoop Dogg),Dr. Dre,2001,USIR19915078,1440783384,0,new-export-identity
+E0681,251,Next to You,Mike Jones,The Voice (Bonus Track Version),USEA20801297,312340708,0,engine-alias
+E0682,935,Ni**as in Paris,JAŸ-Z & Kanye West,Watch the Throne (Deluxe),USUM71111621,1440845524,0,new-export-identity
+E0683,334,The Night Is Still Young,Nicki Minaj,The Pinkprint (Deluxe Edition),USCM51400402,1440917624,0,engine-alias
+E0684,936,No Church in the Wild (feat. Frank Ocean & The-Dream),JAŸ-Z & Kanye West,Watch the Throne (Deluxe),USUM71111617,1440845343,0,new-export-identity
+E0685,937,No Comparison,A Boogie wit da Hoodie,The Bigger Artist,USAT21703662,1278404873,0,new-export-identity
+E0686,503,No Diggity (feat. Dr. Dre & Queen Pen),Blackstreet,Another Level,USIR19600978,1440908981,0,engine-alias
+E0687,367,No Face No Ca$e,King Lil G,Eternal,USUYG1258369,1469154958,0,engine-alias
+E0688,938,No Favors (feat. Eminem),Big Sean,I Decided.,USUM71615600,1440882851,0,new-export-identity
+E0689,939,No Flex Zone,Rae Sremmurd,SremmLife,USUM71406157,1440815672,0,new-export-identity
+E0690,206,No Flockin,Kodak Black,No Flockin - Single,USAT21503800,1056384020,1,engine-alias
+E0691,940,No Heart,21 Savage & Metro Boomin,Savage Mode,QZ45A1600040,1133782349,0,new-export-identity
+E0692,370,"No Hearts, No Love",Big Sean & Metro Boomin,Double Or Nothing,USUM71713231,1440875755,0,engine-alias
+E0693,74,No Letting Go,Wayne Wonder,No Holding Back,USVPR1400388,921538446,1,engine-alias
+E0694,941,NO LOVE (with DThang),Lil Mabu & Dthang,Double M's,QZNJV2254881,1645601667,0,new-export-identity
+E0695,942,No More Second Chances (feat. Jessica Ashley),MKTO,MKTO,USSM11305991,878052010,0,new-export-identity
+E0696,943,No Promises,A Boogie wit da Hoodie,The Bigger Artist,USAT21703660,1278404866,0,new-export-identity
+E0697,292,No Romeo No Juliet (feat. Chris Brown),50 Cent,No Romeo No Juliet (feat. Chris Brown) - Single,USV6R1600006,1445149537,0,engine-alias
+E0698,944,No Sleep Leak,Lil Uzi Vert,Luv Is Rage 2,USAT21703394,1274152156,0,new-export-identity
+E0699,269,No Vaseline,Ice Cube,Death Certificate (Complete Edition),USPO19100038,1591675948,0,engine-alias
+E0700,45,Nobody's Perfect (feat. Missy Elliott),J. Cole,Cole World: The Sideline Story,USQX91101086,1438893013,1,engine-alias
+E0701,945,Not Give a F***,Fabolous,Street Dreams,USEE10340093,989522420,0,new-export-identity
+E0702,946,Not Like Us,Kendrick Lamar,Not Like Us - Single,USUG12400910,1744776167,0,new-export-identity
+E0703,185,Not One Fucc,SlumpBoyz,AVEGHANISTAN,USHM82356948,1694816708,0,engine-alias
+E0704,428,Nothin' On You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,USAT20904033,367433150,0,engine-alias
+E0705,947,Notorious B.I.G. (feat. Lil' Kim & Puff Daddy) [2005 Remaster],The Notorious B.I.G.,Born Again (2005 Remaster),USBB40580621,78989004,0,new-export-identity
+E0706,948,Notorious Thugs (2005 Remaster),The Notorious B.I.G.,Life After Death (25th Anniversary Super Deluxe Edition),USBB40580712,1627155360,0,new-export-identity
+E0707,949,Now,Angel Serna,Now - Single,QZDA42248167,1609910587,0,new-export-identity
+E0708,289,Now Or Never (feat. Mary J. Blige) [Bonus Track],Kendrick Lamar,"good kid, m.A.A.d city (Deluxe)",USUM71210775,1471264149,0,edition-normalized
+E0709,950,Numb,21 Savage,Issa Album,USSM11705537,1254351888,0,new-export-identity
+E0710,267,Numb / Encore,JAŸ-Z & LINKIN PARK,Collision Course (Bonus Video Version) - EP,USWB10403681,185731686,0,engine-alias
+E0711,951,Number One Spot,Ludacris,The Red Light District,USDJ20401036,1440792775,0,new-export-identity
+E0712,952,Nun Major,Shoreline Mafia,ShorelineDoThatShit,USAT21802116,1378664282,0,new-export-identity
+E0713,953,"Nuthin' But A ""G"" Thang",Dr. Dre & Snoop Dogg,The Chronic,USIR19200849,1668461604,0,new-export-identity
+E0714,954,Nas Is Like,Nas,I Am...,USSM19804988,170439594,1,new-export-identity
+E0715,469,Natural Thang,Donell Jones,My Heart,USLF20000425,287018843,0,engine-alias
+E0716,955,needy,Ariana Grande,"thank u, next (Bonus Videos)",USUM71900396,1544323609,0,new-export-identity
+E0717,956,Never Been In Love,Talib Kweli,The Beautiful Struggle,USRW50400019,1443601364,0,new-export-identity
+E0718,957,Nice & Slow,USHER,My Way,USLF29700124,278845479,0,new-export-identity
+E0719,402,N****z Done Started Something (feat. The LOX & Ma$e),DMX,It's Dark and Hell Is Hot,USRL19800748,1485050560,0,engine-alias
+E0720,958,N****z Wanna Act (feat. Busta Rhymes),Mase,Harlem World,USBB40580134,315230775,1,new-export-identity
+E0721,959,No Guidance (feat. Drake),Chris Brown,Indigo,USRC11901583,1466877495,0,new-export-identity
+E0722,960,No Matter What (Album Version),Mase,Double Up,USBB40580155,96109440,0,new-export-identity
+E0723,168,No Scrubs,TLC,FanMail,USLF29900479,309066884,1,engine-alias
+E0724,961,Nobody Does It Better (feat. Warren G) [Original Maxi Version],Nate Dogg,Nobody Does It Better (feat. Warren G),DEE999900264,350387970,1,new-export-identity
+E0725,962,None of Ur Friends Business,Ginuwine,100% Ginuwine,USSM19805468,190423250,0,new-export-identity
+E0726,303,Obsessed,Mariah Carey,Memoirs of an imperfect Angel (iTunes Version),USUM70973055,1440493525,0,engine-alias
+E0727,395,Oh Boy (feat. Juelz Santana),Cam'ron,Come Home With Me,USDJ20200334,1683183422,0,engine-alias
+E0728,963,Okc,BigBabyDrake,Okc - Single,QZTAX2379143,1706843640,0,new-export-identity
+E0729,964,"Old English (feat. Young Thug, Freddie Gibbs & A$AP Ferg)",Salva,Peacemaker,USUYG1105728,1128530373,0,new-export-identity
+E0730,965,Omg (feat. will.i.am),USHER,Raymond v Raymond (Expanded Edition),USLF20900103,923691591,0,new-export-identity
+E0731,966,On The Radar,Enphamus,Errbody Hates 90,USQX92300847,1671666007,0,new-export-identity
+E0732,360,On To The Next One (feat. Swizz Beatz),JAŸ-Z,The Blueprint 3,USJZ10900033,1440932893,0,edition-normalized
+E0733,967,One More Chance (2005 Remaster),The Notorious B.I.G.,Ready to Die (The Remaster),USBB40580811,204669424,0,new-export-identity
+E0734,41,One More Drink (feat. T-Pain),Ludacris,Theater of the Mind (Expanded Edition),USUM70843047,1482458540,1,engine-alias
+E0735,968,One Wish,Ray J,Raydiation,USUYG1160553,1678208699,0,new-export-identity
+E0736,969,"One, Two Step (feat. Missy Elliott)",Ciara,Goodies,USLF20400121,302992640,0,new-export-identity
+E0737,970,Onna Come Up,Lil Eazzyy,Underrated,USAT22006441,1540353711,0,new-export-identity
+E0738,349,OnnaWay,Jack Harlow,Gazebo,USAT22202026,1613704129,0,engine-alias
+E0739,209,Ooh Ahh (My Life Be Like) [feat. Tobymac],Grits,The Art of Translation,USGOT0203017,1533118373,1,engine-alias
+E0740,319,Opps Want Me Dead,Lil Skies,Opps Want Me Dead - Single,USAT21812662,1444904065,0,engine-alias
+E0741,971,Otis (feat. Otis Redding),JAŸ-Z & Kanye West,Watch the Throne (Deluxe),USUM71111634,1440845529,0,new-export-identity
+E0742,972,Outta Your Mind (feat. LMFAO),Lil Jon,Crunk Rock (Deluxe Edition),USUM71013738,1443172547,0,new-export-identity
+E0743,973,Overdose,YoungBoy Never Broke Again,Until Death Call My Name Reloaded,USAT21800220,1404461308,0,new-export-identity
+E0744,296,Overdose,Twista,Adrenaline Rush,USAT20300975,79029317,0,engine-alias
+E0745,974,Overnight Celebrity (feat. Miri Ben-Ari),Twista,Kamikaze (Bonus Track Version),USAT20303709,27559628,0,new-export-identity
+E0746,450,Often,The Weeknd,Beauty Behind the Madness,USUG11401323,1440826380,0,engine-alias
+E0747,399,Oh No (feat. Nate Dogg),Mos Def & Pharoahe Monch,Lyricist Lounge Volume 2,USRW50200206,1442862374,1,engine-alias
+E0748,157,On Chill (feat. Jeremih),Wale,Wow... That's Crazy,USWB11901623,1481899378,0,engine-alias
+E0749,385,On Fire,Lloyd Banks,The Hunger for More,USIR10400261,1440561485,0,engine-alias
+E0750,447,One Call Away (feat. J/Weav),Chingy,Jackpot,USCA20300286,715925378,0,engine-alias
+E0751,539,One for the Money,Horace Brown,Horace Brown,USMO19682873,1443267665,1,engine-alias
+E0752,473,One More Night,Maroon 5,Overexposed (Deluxe Version),USUM71203514,1440808310,0,engine-alias
+E0753,382,Only U (No Intro),Ashanti,Concrete Rose,USDJ20400941,1443617110,0,engine-alias
+E0754,975,"Or Nah (feat. The Weeknd, Wiz Khalifa and DJ Mustard) [Remix]",Ty Dolla $ign,"Or Nah (feat. The Weeknd, Wiz Khalifa and DJ Mustard) [Remix] - Single",USAT21401391,884361599,0,new-export-identity
+E0755,976,Over,Drake,Thank Me Later,USCM51000100,1440762516,1,new-export-identity
+E0756,178,p r i d e . i s . t h e . d e v i l,J. Cole & Lil Baby,The Off-Season,QMJMT2103642,1567422346,1,engine-alias
+E0757,497,P.I.M.P.,50 Cent,Get Rich or Die Tryin' (Bonus Track Version),USIR10300020,1440842046,0,engine-alias
+E0758,134,Paparazzi,Lady Gaga,The Fame,USUM70824408,1440818663,0,engine-alias
+E0759,977,Paper Planes,M.I.A.,Kala,GBBKS0700215,296393515,0,new-export-identity
+E0760,978,Paranoid (feat. B.o.B),Ty Dolla $ign,Beach House - EP,USAT21302367,784263223,0,new-export-identity
+E0761,346,Partition,Beyoncé,BEYONCÉ (Platinum Edition),USSM11307803,1308530998,0,engine-alias
+E0762,244,Party Like a Rock Star,Shop Boyz,Rockstar Mentality,USUM70731798,1443996680,0,engine-alias
+E0763,297,Party Up,DMX,Gone In 60 Seconds (Original Motion Picture Soundtrack),USDJ29905352,1446357158,0,engine-alias
+E0764,979,Party We Will Throw Now!,"Warren G, Nate Dogg & The Game",Party We Will Throw Now! - Single,USQY51273451,521501504,0,new-export-identity
+E0765,980,Pass the Courvoisier,Busta Rhymes,Follow If You Can,FR0Z50025398,1036964754,0,new-export-identity
+E0766,361,"Pass the Glock (feat. Big Pun, Prospect, Fat Joe, Triple Seis, Cubam Link, & Armageaddon)",Terror Squad,Terror Squad,USAT29900578,299555849,0,engine-alias
+E0767,981,Patty Cake,Kodak Black,Painting Pictures,USAT21700704,1220045770,0,new-export-identity
+E0768,982,Payphone (feat. Wiz Khalifa),Maroon 5,Overexposed (Deluxe Version),USUM71203347,1440808312,0,new-export-identity
+E0769,254,Pe$Os,Boobie Lootaveli & Pouya,Pe$Os - Single,USUYG1541738,1739171260,0,engine-alias
+E0770,983,Perc Talkin,Sleepy Hallow,The Black House - EP,USUYG1325960,1525583146,0,new-export-identity
+E0771,984,Phoenix,Lil Seeto,Resurrection,USUYG1545929,1741652927,0,new-export-identity
+E0772,258,Piano Man (feat. Young Buck),G-Unit,T.O.S. (Terminate On Sight) [Bonus Track Version],USUM70816154,1443176963,0,engine-alias
+E0773,96,Pimp Slapp'd,Snoop Dogg,Paid Tha Cost To Be Da Bo$$,USPO10200104,1443272860,0,engine-alias
+E0774,250,Pimpin' All Over the World,Ludacris & Bobby V,The Red Light District,USDJ20401053,1440793612,0,engine-alias
+E0775,985,Play For Keeps,Lil Eazzyy,Rookie Of The Year,USAT22101521,1562014971,0,new-export-identity
+E0776,986,Play That Song,Train,a girl a bottle a boat,USSM11607746,1178165150,0,new-export-identity
+E0777,987,Player's Anthem,Junior M.A.F.I.A.,Conspiracy,USAT29901601,390328880,0,new-export-identity
+E0778,321,Poetic Justice (feat. Drake),Kendrick Lamar,"good kid, m.A.A.d city (Deluxe)",USUM71211004,1471264101,0,engine-alias
+E0779,135,Poker Face,Lady Gaga,The Fame,USUM70824409,1440818665,0,engine-alias
+E0780,135,Poker Face,Lady Gaga,The Fame Monster (Deluxe Edition),USUM70824409,1476727864,0,engine-alias
+E0781,43,Pompeii,Bastille,Bad Blood (Bonus Track Version),GBAAA1200795,1440858321,1,engine-alias
+E0782,160,Pop Style,Drake,Views,USCM51600086,1440841389,1,engine-alias
+E0783,988,"Pop That (feat. Rick Ross, Drake & Lil Wayne) [Explicit Version]",French Montana,Excuse My French (Deluxe 2.0),USUM71206409,1625366296,0,new-export-identity
+E0784,989,Poppin It (feat. Stinc Team),Shoreline Mafia,ShorelineDoThatShit,USAT21802117,1378664283,0,new-export-identity
+E0785,990,Poppin' Them Thangs,G-Unit,Beg For Mercy,USIR10312422,1444177186,0,new-export-identity
+E0786,991,Portland (feat. Quavo & Travis Scott),Drake,More Life,USCM51700055,1440891883,0,new-export-identity
+E0787,992,Potential Breakup Song,Aly & AJ,Insomniatic,USHR10723111,1444199217,0,new-export-identity
+E0788,993,Pour It Up,Rihanna,Unapologetic (Deluxe Version),USUM71214737,1417177307,0,new-export-identity
+E0789,994,Power,Kanye West,My Beautiful Dark Twisted Fantasy,USUM71018220,1440742907,0,new-export-identity
+E0790,995,Pretend,Kill Jasper,Pretend - Single,QZNWT2025324,1689554364,0,new-export-identity
+E0791,996,Pretty Mami,Lil Uzi Vert,Luv Is Rage 2,USAT21703401,1274152828,0,new-export-identity
+E0792,997,Programs,Mac Miller,Programs - Single,USWB11801060,1390131722,0,new-export-identity
+E0793,144,Promiscuous (feat. Timbaland),Nelly Furtado,Loose,USUM70603473,1442463848,1,engine-alias
+E0794,42,Pullin' Me Back (feat. Tyrese),Chingy featuring Tyrese,Hoodstar,USCA20600734,726144431,1,engine-alias
+E0795,998,Pump It,Black Eyed Peas,Pump It: Workout Mix,USIR10500407,1783671447,0,new-export-identity
+E0796,299,Pump It Up,Joe Budden,Joe Budden,USDJ20300553,1443290018,0,engine-alias
+E0797,999,Pumped Up Kicks,Foster the People,Torches,USSM11002931,435761212,0,new-export-identity
+E0798,1000,Punchline,Kevin Powers,Punchline - Single,QZFYY2168029,1705024869,0,new-export-identity
+E0799,1001,Paradise (Extended),Big Sean,Dark Sky Paradise (Deluxe),USUM71501166,1440831791,0,new-export-identity
+E0800,1002,Playa Cardz Right (feat. 2Pac),Keyshia Cole,A Different Me,USUM70840903,1440749488,1,new-export-identity
+E0801,494,The Player Way (feat. 8Ball & MJG),Mase,Harlem World,USBB40580138,315230764,1,engine-alias
+E0802,1003,Po' Folks (feat. Anthony Hamilton) [New Version],Nappy Roots,"Watermelon, Chicken & Gritz",USAT20200672,281618906,1,new-export-identity
+E0803,129,Poison,Bell Biv DeVoe,20th Century Masters - The Millennium Collection: The Best of Bel Biv DeVoe,USMC19031167,1440770080,0,engine-alias
+E0804,13,Pony,Ginuwine,Ginuwine... The Bachelor,USSM19601388,157465470,1,engine-alias
+E0805,1004,Problem (feat. Iggy Azalea),Ariana Grande,My Everything (Bonus Tracks Edition),USUM71405403,1440852549,0,new-export-identity
+E0806,78,Promise,Ciara,The Evolution (Bonus Track Edition),USLF20600562,220195238,1,engine-alias
+E0807,1005,Pull Up N Wreck (feat. 21 Savage),Big Sean & Metro Boomin,Double Or Nothing,USUG11702041,1440875105,1,new-export-identity
+E0808,535,Put Your Hands Where My Eyes Could See,Busta Rhymes,When Disaster Strikes,USEE19792108,268498384,1,engine-alias
+E0809,379,Quiet Storm Remix (feat. Lil' Kim),Mobb Deep,Murda Muzik,USLR59900042,211385324,0,engine-alias
+E0810,1006,Raise Your Glass,P!nk,Greatest Hits...So Far!!!,USLF21000090,399891769,0,new-export-identity
+E0811,1007,Ramen,Jonah Raine,Playboy,,,0,new-export-identity
+E0812,1008,Rap Saved Me (feat. Quavo),"21 Savage, Offset & Metro Boomin",Without Warning,QZ45A1700063,1303426038,0,new-export-identity
+E0813,1009,Raxk City,BigBabyDrake,Brotherly Love - EP,QZDA42453279,1729108395,0,new-export-identity
+E0814,1010,React,Onyx,Shut 'Em Down,USDJ20301015,1434907388,0,new-export-identity
+E0815,337,Ready (feat. Future),B.o.B,Underground Luxury,USAT21302959,737018839,0,engine-alias
+E0816,1011,Ready to Die (2005 Remaster),The Notorious B.I.G.,Ready to Die (The Remaster),USBB40610769,204669416,0,new-export-identity
+E0817,1012,Real Bloody,Enphamus,Not a Family Guy,QZMEP2148295,1800335385,0,new-export-identity
+E0818,1013,The Reaper,A Boogie wit da Hoodie,Hoodie SZN,USAT21812928,1445606860,0,new-export-identity
+E0819,98,The Recipe (feat. Dr. Dre) [Bonus Track],Kendrick Lamar,"good kid, m.A.A.d city (Deluxe Version)",USUM71203149,1440819191,0,edition-normalized
+E0820,1014,Red Light Green Light,DaBaby,Red Light Green Light - Single,USUM72109724,1573292717,0,new-export-identity
+E0821,1015,Relationship (feat. Future),Young Thug,BEAUTIFUL THUGGER GIRLS,USAT21701734,1247608150,0,new-export-identity
+E0822,1016,Renegade (feat. Eminem),JAŸ-Z,Curtain Call: The Hits (Deluxe Edition),USDJ20110682,1445727898,0,new-export-identity
+E0823,1017,Replay,Iyaz,Replay - Single,USRE10901161,326644034,0,new-export-identity
+E0824,1018,Respect (2005 Remaster),The Notorious B.I.G.,Ready to Die (The Remaster),USBB40580818,204669668,0,new-export-identity
+E0825,1019,Revenge,$NOT,Beautiful Havoc,QMCE32000488,1534905837,0,new-export-identity
+E0826,329,Rey Mysterio,Boobie Lootaveli,Rey Mysterio - Single,TCADX1869683,1440618399,0,engine-alias
+E0827,207,Rich As F**k (feat. 2 Chainz),Lil Wayne,I Am Not a Human Being II (Deluxe Version),USCM51300102,1440859868,1,engine-alias
+E0828,61,Rich N****z,J. Cole,Born Sinner (Deluxe Version),USQX91301185,1529510858,1,engine-alias
+E0829,1020,Ride (feat. Ludacris),Ciara,Ride (feat. Ludacris) - Single,USLF21000028,366994338,0,new-export-identity
+E0830,1021,Ride Wit Em,Enphamus,Ride Wit Em - Single,USQX92304757,1702228789,0,new-export-identity
+E0831,526,Ride Wit Me (feat. City Spud),Nelly,Country Grammar (Deluxe Edition),USUR10000183,1516718050,0,engine-alias
+E0832,227,Ridin' Solo,Jason Derulo,Jason Derulo,USWB10905329,353554373,0,engine-alias
+E0833,223,Right My Wrongs,Bryson Tiller,T R A P S O U L (Deluxe),USRC11502201,1532924978,0,engine-alias
+E0834,1022,Right Now (Na Na Na),Akon,Freedom,USUM70837868,1440742169,0,new-export-identity
+E0835,1023,Right Thurr,Chingy,Jackpot,USCA20300283,715925328,0,new-export-identity
+E0836,1024,Rikers (feat. Enphamus),Jonah Raine,Rikers (feat. Enphamus) - Single,QZPLS2496445,1755918856,0,new-export-identity
+E0837,271,The Ringer,Eminem,Kamikaze,USUM71813329,1434770473,0,engine-alias
+E0838,302,RNP (feat. Anderson .Paak),Cordae,The Lost Boy,USAT21903972,1471022569,0,engine-alias
+E0839,1025,Road Run (feat. Shoreline Mafia),ALLBLACK,Outcalls,USUYG1189359,1362811639,0,new-export-identity
+E0840,309,Rockabye (feat. Sean Paul & Anne-Marie),Clean Bandit,What Is Love? (Deluxe),GBAHS1600363,1436738926,0,engine-alias
+E0841,380,Roll Up,Wiz Khalifa,Rolling Papers (Deluxe 10 Year Anniversary Edition),USAT21100050,1559777349,0,engine-alias
+E0842,485,Rollout (My Business),Ludacris,Word of Mouf,USDJ20110902,1440920535,0,engine-alias
+E0843,493,Rosa Parks,Outkast,Aquemini,USLF20000410,266365293,0,engine-alias
+E0844,140,Roses,Outkast,Speakerboxxx/The Love Below,USAR10301000,1774797004,1,engine-alias
+E0845,1026,Ruff Ryders' Anthem,DMX,It's Dark and Hell Is Hot,USRL19800734,1485050194,0,new-export-identity
+E0846,1027,Run It! (feat. Juelz Santana),Chris Brown,Chris Brown (Expanded Edition),USJI10500482,323098606,0,new-export-identity
+E0847,1028,Run This Town (feat. Rihanna & Kanye West),JAŸ-Z,"The Hits Collection, Vol. One (Deluxe Edition)",USJZ10900010,1440750271,0,new-export-identity
+E0848,1029,Run Up the Racks,21 Savage & Metro Boomin,Without Warning,QZ45A1700069,1303426048,0,new-export-identity
+E0849,1030,Runaway (feat. Pusha T),Kanye West,My Beautiful Dark Twisted Fantasy,USUM71027402,1440742918,0,new-export-identity
+E0850,1031,Runnin,21 Savage & Metro Boomin,SAVAGE MODE II [CHOPPED NOT SLOPPED],USSM12005346,1536235802,0,new-export-identity
+E0851,472,R.I.C.O. (feat. Drake),Meek Mill,Dreams Worth More Than Money,USAT21501707,1011549379,0,engine-alias
+E0852,192,The Real Slim Shady,Eminem,The Marshall Mathers LP,USIR10000448,1440866926,0,engine-alias
+E0853,9,Renee,Lost Boyz,Legal Drug Money,USUR10001538,1440713613,0,engine-alias
+E0854,1032,Research (feat. Ariana Grande),Big Sean,Dark Sky Paradise (Deluxe),USUM71418090,1440831816,1,new-export-identity
+E0855,117,Return of the Mack,Mark Morrison,Return of the Mack,GBAHT0200668,81902612,0,engine-alias
+E0856,1033,Ridin (feat. Landon Cube & YBN Nahmir),Yung Bans,Yung Bans,,1448086183,0,new-export-identity
+E0857,1034,Right There (feat. Big Sean),Ariana Grande,Yours Truly,USUM71310262,1440860825,0,new-export-identity
+E0858,132,Rock Wit U (Awww Baby),Ashanti,Chapter II,USDJ20300415,1440661039,0,engine-alias
+E0859,1035,Rock with You (Single Version),Michael Jackson,Off the Wall,USSM17900817,186166358,0,new-export-identity
+E0860,418,Rule (feat. Amerie),Nas,Stillmatic,USSM10112165,868691307,0,engine-alias
+E0861,1036,S&M,Rihanna,Loud (Deluxe),USUM71026591,1440895995,0,new-export-identity
+E0862,1037,Sacrifices (feat. Migos),Big Sean,I Decided.,USUM71615608,1440883304,0,new-export-identity
+E0863,1038,Salt Shaker,Ying Yang Twins & Lil Jon & The East Side Boyz,Me & My Brother,USTV10300073,311434392,0,new-export-identity
+E0864,1039,Savage Time,Big Sean & Metro Boomin,Double Or Nothing,USUM71713225,1440875431,0,new-export-identity
+E0865,234,Saved (feat. E-40),Ty Dolla $ign,Free TC (Deluxe Edition),USAT21503264,1590020902,0,engine-alias
+E0866,1040,Say A',A Boogie wit da Hoodie,The Bigger Artist,USAT21703539,1278404871,0,new-export-identity
+E0867,1041,Say My Name (#1's Edit),Destiny's Child,#1's: Destiny's Child,USSM10505679,296334764,0,new-export-identity
+E0868,1042,Say Na (feat. J. Cole),Moneybagg Yo,RESET,USUM71816094,1440349054,0,new-export-identity
+E0869,1043,Say You're Just a Friend (feat. Flo Rida),Austin Mahone,Say You’re Just A Friend (feat. Flo Rida) - Single,USCM51200818,1763647532,0,new-export-identity
+E0870,1044,The Score,Lil Tecca,We Love You Tecca,USUM71917712,1478190122,0,new-export-identity
+E0871,1045,Scott and Ramona,Lil Uzi Vert,Lil Uzi Vert Vs. The World,USAT21601725,1116298910,0,new-export-identity
+E0872,1046,Scream & Shout (feat. Britney Spears),will.i.am,#willpower,USUM71215597,1443180635,0,new-export-identity
+E0873,312,Secret Service,OHGEESY,GEEZYWORLD (Deluxe),USAT22102179,1610590292,0,engine-alias
+E0874,1047,Section,Shoreline Mafia,ShorelineDoThatShit,USAT21802115,1378664281,0,new-export-identity
+E0875,1048,Serve a Boat,Shoreline Mafia,ShorelineDoThatShit,USAT21802107,1378664266,0,new-export-identity
+E0876,1049,Set Fire to the Rain,Adele,21,GBBKS1000348,1544491988,0,new-export-identity
+E0877,365,Sexy Chick (feat. Akon),David Guetta,Spring Break Sun,FRZID0900930,1802579406,0,engine-alias
+E0878,365,Sexy Chick (feat. Akon),David Guetta,Éxitos Ingleses,FRZID0900930,1858205664,0,engine-alias
+E0879,191,Sexy Lady (feat. Junior),Yung Berg featuring Junior,Almost Famous (The Sexy Lady EP),USSM10700741,259773018,0,engine-alias
+E0880,237,Shake Ya Tailfeather (feat. P. Diddy & Murphy Lee) [2016 Remaster],Nelly,Bad Boy 20th Anniversary Box Set Edition,USRH11603450,1145520785,0,edition-normalized
+E0881,229,Shawty,Plies,The Real Testament (Deluxe Version),USAT20702002,260639694,0,engine-alias
+E0882,1050,Shawty Is Da Shit (feat. Fabolous),The-Dream,Love/Hate,USUM70761867,1497227627,0,new-export-identity
+E0883,1051,She knows,BigBabyDrake,RCJ - EP,QZZ7W2592120,1840214635,0,new-export-identity
+E0884,1052,She Knows (feat. Amber Coffman & Cults),J. Cole,Born Sinner (Deluxe Version),USQX91301184,1529510856,0,new-export-identity
+E0885,1053,She Knows (feat. Juicy J),Ne-Yo,Non-Fiction (Deluxe),USUM71413555,1443293834,0,new-export-identity
+E0886,109,She Will Be Loved,Maroon 5,Songs About Jane,USUM71204501,1440851722,0,engine-alias
+E0887,1054,shining on my ex,bbno$ & Yung Gravy,i don't care at all,QM24S1926160,1484735201,0,new-export-identity
+E0888,1055,"Shook Ones, Pt. II",Mobb Deep,The Infamous,USRC19401295,255345554,0,new-export-identity
+E0889,1056,Shooters,Tory Lanez,MEMORIES DON'T DIE,USUM71710220,1428832984,0,new-export-identity
+E0890,1057,Shorty Wanna Ride,Young Buck,Straight Outta Cashville,USIR10400528,1440766169,0,new-export-identity
+E0891,1058,Shots,Lil Tecca,We Love You Tecca,USUM71917711,1478190062,0,new-export-identity
+E0892,241,Shots (feat. LMFAO),Lil Jon,Crunk Rock (Deluxe Edition),USUM71013755,1443172686,0,engine-alias
+E0893,1059,Shoulder Lean (feat. T.I.),Young Dro featuring T.I.,Shoulder Lean (feat. T.I.) - Single,USAT20611959,162624557,0,new-export-identity
+E0894,1060,The Show Goes On,Lupe Fiasco,Lasers,USAT21002369,418674083,0,new-export-identity
+E0895,1061,Shuttlesworth Flow,Lil Seeto,Resurrection,USUYG1545935,1741653046,0,new-export-identity
+E0896,1062,SIMPLE,$NOT,SIMPLE - Single,USAT22218417,1649165676,0,new-export-identity
+E0897,1063,Sin (feat. Jaden Smith),Young Thug,On the Rvn - EP,USAT21811264,1437005631,0,new-export-identity
+E0898,201,SKREETS,HEWGOE,SKREETS - Single,QZNWQ2641904,1880997876,1,engine-alias
+E0899,1064,Skripts,BigBabyDrake,RCJ - EP,QZZ7W2592117,1840214631,0,new-export-identity
+E0900,1065,Slam,Onyx,Bacdafucup,USRL19300012,1440911272,0,new-export-identity
+E0901,1066,Slime Belief,YoungBoy Never Broke Again,Realer,USAT21813086,1447442329,0,new-export-identity
+E0902,1067,Slippery (feat. Gucci Mane),Migos,Culture,QMCE31600876,1615496468,0,new-export-identity
+E0903,1068,Slow Down,IshDARR,"Slow Down, KID (Deluxe Edition)",USUYG1223987,1458827182,0,new-export-identity
+E0904,1069,Slow Jamz,"Twista, Kanye West & Jamie Foxx",The College Dropout,USAT20303708,1412873593,0,new-export-identity
+E0905,1069,Slow Jamz (feat. Kanye West & Jamie Foxx),Twista,Kamikaze (Bonus Track Version),USAT20303708,27559620,0,new-export-identity
+E0906,1070,Slow Motion (feat. Soulja Slim),Juvenile,Juve the Great,USCM50300192,1443593314,0,new-export-identity
+E0907,1071,SMD Freestyle,BigBabyDrake,SMD Freestyle - Single,QZFZ62476842,1727936224,0,new-export-identity
+E0908,1072,SMELLS LIKE INCENSE,Jack Harlow,Sweet Action,USAT22001330,1501840582,0,new-export-identity
+E0909,1073,Snapbacks & Tattoos,Driicky Graham,Snapbacks & Tattoos - Single,USKO11200828,511922923,0,new-export-identity
+E0910,282,Snitch (feat. Akon),Obie Trice,Second Round's On Me,USUM70601285,1443494838,0,engine-alias
+E0911,91,So Bad,Eminem,Recovery (Deluxe Edition),USUM71015422,1517894607,0,engine-alias
+E0912,1074,Sofia,Tiny Meat Gang,Sofia - Single,USQX92000954,1533963500,0,new-export-identity
+E0913,1075,Some Cut (feat. Cutty),Trillville,The King Of Crunk & BME Recordings Present: Welcome to Trillville USA,USWB10400213,1573963188,0,new-export-identity
+E0914,1076,Some Nights,Fun.,Some Nights,USAT21104050,486040194,0,new-export-identity
+E0915,288,"Sorry, Blame It On Me",Akon,Konvicted (Complete Edition),USUM70743018,1610800965,0,engine-alias
+E0916,208,Sosa,AZ,Pieces of a Man,USVI20700857,724634022,1,engine-alias
+E0917,1077,Southern Hospitality (feat. Pharrell Williams),Ludacris,Back for the First Time,USDJ20010506,1440913002,0,new-export-identity
+E0918,1078,Spaceship (feat. Stinc Team),Shoreline Mafia,ShorelineDoThatShit,USAT21802110,1378664269,0,new-export-identity
+E0919,166,Stand Up (feat. Shawnna),Ludacris,Chicken-N-Beer,USDJ20300765,1440761103,1,engine-alias
+E0920,1079,Starships,Nicki Minaj,Pink Friday ... Roman Reloaded (Deluxe Edition),USCM51200060,1440811640,0,new-export-identity
+E0921,1080,Started From the Bottom,Drake,Nothing Was the Same (Deluxe),USCM51300064,1440829611,0,new-export-identity
+E0922,341,Steady Mobbin',Ice Cube,Death Certificate (Complete Edition),USPO10101378,1591675641,0,engine-alias
+E0923,1081,Stereo Hearts (feat. Adam Levine),Gym Class Heroes,The Papercut Chronicles II,USAT21101071,477341015,0,new-export-identity
+E0924,1082,Stereo Love (feat. Vika Jigulina) [TikTok],Edward Maya,Stereo Love Deluxe (feat. Vika Jigulina),ROCMA2413381,1746905207,0,new-export-identity
+E0925,1083,Still D.R.E. (feat. Snoop Dogg),Dr. Dre,2001,USIR19905031,1440782870,0,new-export-identity
+E0926,1084,Still Here,Drake,Views,USCM51600078,1440841380,0,new-export-identity
+E0927,1085,Still Not a Player,Big Punisher,Still Not a Player - EP,USRC19806897,1441805033,0,new-export-identity
+E0928,317,Still Tippin (feat. G-Unit),Slim Thug,Famous Features,USXQS1512959,999595149,0,engine-alias
+E0929,1086,Stop Giving Me Advice,"Lyrical Lemonade, Dave & Jack Harlow",All Is Yellow,USUG12303143,1719359751,0,new-export-identity
+E0930,184,Str8 Ballin,ScHoolboy Q,Blank Face LP,USUM71605653,1440871073,1,engine-alias
+E0931,1087,Straight Drop,Shoreline Mafia,ShorelineDoThatShit,USAT21802113,1378664279,0,new-export-identity
+E0932,1088,Straight Outta Compton,N.W.A,Straight Outta Compton,USPO10000872,1440816033,0,new-export-identity
+E0933,246,Straight to the Bank,50 Cent,Curtis (Bonus Track Version),USUM70730616,1440761710,0,engine-alias
+E0934,1089,Stranger Things Freestyle,Enphamus,Not a Family Guy,QZMEP2148299,1800335932,0,new-export-identity
+E0935,278,Streets on Beats,SPM,Hustle Town,US4A80500036,1477262739,0,engine-alias
+E0936,1090,Stronger,Kanye West,Graduation,USUM70741299,1451902446,0,new-export-identity
+E0937,137,Stronger (What Doesn't Kill You),Kelly Clarkson,Stronger (Deluxe Version),GBCTA1100364,464532969,0,engine-alias
+E0938,1091,Stuck In The Dirt,Tre Loaded,Stuck In The Dirt - Single,USC4R2554096,1805711597,0,new-export-identity
+E0939,1092,Stuffin (feat. Rick Will),V1V1d,Stuffin (feat. Rick Will) - Single,QZSYP2288766,1657195863,0,new-export-identity
+E0940,1093,Stunt 101 (Explicit),G-Unit,Beg For Mercy,USIR10312276,1444177194,0,new-export-identity
+E0941,513,Suga Suga,Baby Bash,Suga Suga - EP,USUR10300765,1445307038,0,engine-alias
+E0942,108,Sugar,Maroon 5,V (Deluxe),USUM71410340,1422652341,0,engine-alias
+E0943,44,Sugar (feat. Francesco Yates),Robin Schulz,Sugar,DEA621501059,1017003801,1,engine-alias
+E0944,257,"Sugar (Gimme Some) [feat. Cee-Lo, Lil' Kim & Ludacris]","Trick Daddy featuring Ludacris, Lil Kim & Cee-Lo",Sugar (Gimme Some) - Single,USAT20403580,56156436,0,engine-alias
+E0945,1094,Suit & Tie (feat. JAŸ-Z),Justin Timberlake,The 20/20 Experience (Deluxe Version),USRC11300004,1441493469,0,new-export-identity
+E0946,1095,Summer Love,Justin Timberlake,FutureSex/LoveSounds,USJI10600503,187666991,0,new-export-identity
+E0947,283,Summer Sixteen,Drake,Summer Sixteen - Single,USCM51600001,1445025608,0,engine-alias
+E0948,1096,Sunbeam,NOEL,Push - EP,QM24S2010413,1537213900,0,new-export-identity
+E0949,1097,Sunshine,Lil' Flip,U Gotta Feel Me,USSM10402601,198281233,0,new-export-identity
+E0950,1098,Super,Cordae,From a Birds Eye View,USAT22106140,1598978246,0,new-export-identity
+E0951,353,Swalla,"Jason Derulo, Nicki Minaj & Ty Dolla $ign",Big Bangers,USWB11700237,1868665401,0,engine-alias
+E0952,249,Swing,Savage,Moonshine,NZDR00400002,1095897636,0,engine-alias
+E0953,1099,Switch Lanes (feat. Game),Tyga,Hotel California (Deluxe Version),USCM51300333,1440858477,0,new-export-identity
+E0954,17,Same N****s (Album Version),Mase,Double Up,USBB40580154,96109172,1,engine-alias
+E0955,48,Say Aah (feat. Fabolous),Trey Songz,Ready (Deluxe),USAT20902614,328449358,1,engine-alias
+E0956,154,Say It,Tory Lanez,I Told You (Deluxe Edition),USUM71510633,1443098469,0,engine-alias
+E0957,468,Say It Right,Nelly Furtado,Loose,USUM70603368,1442464133,1,engine-alias
+E0958,2,The Setup (feat. Nate Dogg),Obie Trice,Cheers,USIR10312140,1440751764,1,engine-alias
+E0959,102,Sexy Love,Ne-Yo,In My Own Words,USUM70600316,1440783519,0,engine-alias
+E0960,1100,Shaq,Sqweez,Shaq - Single,,1731897941,0,new-export-identity
+E0961,114,She Got Her Own (feat. Jamie Foxx & Fabolous) [Bonus Track],Ne-Yo,Year of the Gentleman (Deluxe Edition),USUM70832822,1445834425,0,edition-normalized
+E0962,1101,Shooters,408 Darwin,Opening Statements,,1684546548,0,new-export-identity
+E0963,376,Shorty (Got Her Eyes On Me),Donell Jones,Where I Wanna Be,USLF29900864,283566852,1,engine-alias
+E0964,452,Show Me (feat. Chris Brown),Kid Ink,My Own Lane (Expanded Edition),USRC11301420,774724903,0,engine-alias
+E0965,1102,Smoke Break (Interlude),Flatbush Zombies,3001: A Laced Odyssey,QZ2D51600007,1078051911,1,new-export-identity
+E0966,1103,So Anxious,Ginuwine,100% Ginuwine,USSM19805467,190423084,0,new-export-identity
+E0967,112,So What,P!nk,Funhouse (Deluxe Version),,293395858,0,engine-alias
+E0968,12,So What (feat. Ciara),Field Mob,Light Poles and Pine Trees,USUM70601012,1443212167,1,engine-alias
+E0969,35,Sorry Not Sorry,Bryson Tiller,T R A P S O U L (Deluxe),USRC11502078,1532924844,1,engine-alias
+E0970,439,Soul Survivor (feat. Akon),Jeezy,Let's Get It: Thug Motivation 101,USUM70501374,1440743758,1,engine-alias
+E0971,387,Southside (feat. Ashanti),Lloyd,Southside,USDJ20400128,1443664153,1,engine-alias
+E0972,375,Splash Waterfalls,Ludacris,Chicken-N-Beer,USDJ20300805,1440761329,0,engine-alias
+E0973,1104,Starboy (feat. Daft Punk),The Weeknd,Starboy,USUG11600976,1440871420,0,new-export-identity
+E0974,170,Stay (feat. Mikky Ekko),Rihanna,Unapologetic (Deluxe Version),USUM71214758,1446745487,0,engine-alias
+E0975,477,Still Into You,Paramore,Paramore,USAT21300028,593148441,0,engine-alias
+E0976,423,Street Talkin' (feat. Outkast),Slick Rick,The Art of Storytelling,USDJ29900005,1442847400,0,engine-alias
+E0977,3,Sugar Hill,AZ,Doe or Die,USEM39500162,724052404,1,engine-alias
+E0978,172,Superstar (feat. Matthew Santos),Lupe Fiasco,Lupe Fiasco's The Cool (Deluxe Edition),USAT20704985,269746765,0,engine-alias
+E0979,436,Sure Thing,Miguel,All I Want Is You,USJI10800160,439618071,0,engine-alias
+E0980,480,Surviving the Times,Nas,Greatest Hits,USSM10704546,391724119,0,engine-alias
+E0981,105,Sweet Lady,Tyrese,Tyrese,USRC19807109,278785729,0,engine-alias
+E0982,1105,T-Shirt,Migos,Culture,QMCE31600872,1615496274,0,new-export-identity
+E0983,99,T'd Up (From SR3MM),"Rae Sremmurd, Swae Lee & Slim Jxmmi",SR3MM,USUM71801097,1377930783,0,engine-alias
+E0984,1106,Tables,Joey Trap,Stackin P's - EP,,1360450045,0,new-export-identity
+E0985,1107,Take a Bow,Rihanna,Good Girl Gone Bad: Reloaded,USUM70809004,1441154580,0,new-export-identity
+E0986,1108,Take It Off,Kesha,Animal (Expanded Edition),USRC10900736,381237323,0,new-export-identity
+E0987,1109,Take You There,Sean Kingston,Sean Kingston,USSM10702415,275820153,0,new-export-identity
+E0988,1110,Taking That Sh!t,BigBabyDrake,Brotherly Love - EP,QZDA42453276,1729108394,0,new-export-identity
+E0989,1111,TALK2ME,Mike Dimes,TALK2ME - Single,NLRD52119468,1802282714,0,new-export-identity
+E0990,252,Teenage Love Affair,Alicia Keys,As I Am (Expanded Edition),USJAY0700227,294461797,0,engine-alias
+E0991,1112,Telephone (feat. Beyoncé),Lady Gaga,The Fame Monster (Deluxe Edition),USUM70905541,1476727675,0,new-export-identity
+E0992,189,They Don't Care About Us,Michael Jackson,"HIStory - PAST, PRESENT AND FUTURE - BOOK I",USSM19500629,310505569,0,engine-alias
+E0993,1113,Things Done Changed (2005 Remaster),The Notorious B.I.G.,Ready to Die (The Remaster),USBB40580806,204669335,0,new-export-identity
+E0994,1114,This Could Be Us,Rae Sremmurd,SremmLife,USUM71417486,1440815678,0,new-export-identity
+E0995,10,This D.J. (feat. OGLB),Warren G,Regulate...G Funk Era (20th Anniversary Edition),USPR39401373,1443144285,1,engine-alias
+E0996,1115,This Is How We Do It,Montell Jordan,This Is How We Do It,USRL19500006,1442959466,0,new-export-identity
+E0997,205,This Is What You Came For,Calvin Harris & Rihanna,96 Months,GBARL1600460,1761396653,1,engine-alias
+E0998,188,Thotiana,Blueface,Famous Cryp,QZDA51839408,1447228768,0,engine-alias
+E0999,1116,through the late night,Travis Scott,Birds In The Trap Sing McKnight,USSM11607550,1150135832,0,new-export-identity
+E1000,1117,Through The Wire,Kanye West,The College Dropout,USDJ20400086,1412873613,0,new-export-identity
+E1001,1118,Throw Sum Mo (feat. Nicki Minaj & Young Thug),Rae Sremmurd,SremmLife,USUM71417504,1440816162,0,new-export-identity
+E1002,1119,Thunder Man,Xavier Wulf,Blood Shore Season 2,USUYG1145431,1248498867,0,new-export-identity
+E1003,1120,The Ticket,Tre Loaded & That Mexican OT,LOADED,USC4R2446273,1760261007,0,new-export-identity
+E1004,1121,Till the World Ends,Britney Spears,Femme Fatale (Deluxe Version),USJI11100074,581774806,0,new-export-identity
+E1005,1122,Time of Our Lives,Pitbull & Ne-Yo,Globalization,USRC11402647,933984166,0,new-export-identity
+E1006,1123,Time Today,Moneybagg Yo,A Gangsta’s Pain: Reloaded,USUM72101019,1591544453,0,new-export-identity
+E1007,1124,Time's Up (feat. Nate Dogg) [Explicit],Jadakiss,Kiss Of Death,USIR10400210,1440745826,0,new-export-identity
+E1008,1125,Timmy Burner,Jonah Raine,Timmy Burner - Single,QZNWQ2340188,1695240058,0,new-export-identity
+E1009,1126,Tobey,"Eminem, Big Sean & BabyTron",The Death of Slim Shady (Coup De Grâce),USUG12403400,1755022733,0,new-export-identity
+E1010,298,Tokyo Drift,Teriyaki Boyz,The Fast and the Furious: Tokyo Drift (Original Motion Picture Soundtrack),,1440773626,0,engine-alias
+E1011,1127,Tom Ford,JAŸ-Z,Magna Carta... Holy Grail,QMJMT1300027,1440925722,0,new-export-identity
+E1012,362,Tonight (feat. Mobb Deep & Joe Hooker) [2005 Remaster],The Notorious B.I.G.,Born Again (2005 Remaster),USBB40580643,78989174,0,edition-normalized
+E1013,1128,Tonight Tonight,Hot Chelle Rae,Whatever,USJI11100019,473422500,0,new-export-identity
+E1014,1129,Too Many Years (feat. PnB Rock),Kodak Black,Lil Big Pac,USUYG1104623,1123280736,0,new-export-identity
+E1015,260,Too Quick,MadeinTYO,True's World - EP,QMRSZ1702080,1471518240,0,engine-alias
+E1016,364,Tookie Knows II (feat. Traffic & TF),ScHoolboy Q,Blank Face LP,USUM71605823,1440871078,0,engine-alias
+E1017,1130,Touch My Body,Mariah Carey,E=MC2 (Deluxe Version),USUM70809417,1550208949,0,new-export-identity
+E1018,1131,Trade Places,Jack Harlow,Monica,USAT22600968,1878823464,0,new-export-identity
+E1019,1132,Transportin',Kodak Black,Project Baby 2: All Grown Up (Deluxe),USAT21703103,1315146906,0,new-export-identity
+E1020,1133,Traumatized,YoungBoy Never Broke Again,Until Death Call My Name Reloaded,USAT21800227,1404461826,0,new-export-identity
+E1021,1134,Trophies (feat. Drake),Young Money,Rise of an Empire (Deluxe Edition),USCM51400038,1445872735,0,new-export-identity
+E1022,1135,Trouble,J. Cole,Born Sinner (Deluxe Version),USQX91301182,1529510491,0,new-export-identity
+E1023,1136,Troublemaker (feat. Flo Rida),Olly Murs,Right Place Right Time (Expanded Edition),GBARL1201891,1520425627,0,new-export-identity
+E1024,1137,Truce With Karma,Enphamus,Truce With Karma - Single,USQX92203865,1639593778,0,new-export-identity
+E1025,1138,Tunnel Vision,Kodak Black,Painting Pictures,USAT21700379,1220046163,0,new-export-identity
+E1026,363,tv off (feat. Lefty Gunplay),Kendrick Lamar,GNX,USUG12408493,1781270540,0,engine-alias
+E1027,60,Twinz (feat. Fat Joe),Big Punisher,Capital Punishment,USLR59900121,253532464,1,engine-alias
+E1028,320,Two Tens (feat. Anderson .Paak) [Bonus Track],Cordae,The Crossroads,USAT22409375,1772974762,0,edition-normalized
+E1029,1139,Tyler Herro,Jack Harlow,Thats What They All Say,USAT22006588,1542886960,0,new-export-identity
+E1030,196,Take What's Yours (feat. DMX),Mase,Harlem World,USBB40580137,315230728,0,engine-alias
+E1031,76,Take You Down,Chris Brown,Exclusive (Expanded Edition),USJI10700710,267264880,1,engine-alias
+E1032,515,Tell Me,Smilez and Southstar,Crash the Party,TCADU1849209,1434561809,0,engine-alias
+E1033,1140,Tell Me Do U Wanna,Ginuwine,Ginuwine... The Bachelor,USSM19601998,157465482,0,new-export-identity
+E1034,478,There Goes My Baby,USHER,Raymond v Raymond (Expanded Edition),USLF20900095,923691588,0,engine-alias
+E1035,77,There It Go (The Whistle Song),Juelz Santana,What The Game's Been Missing!,USUM70503011,1794433425,1,engine-alias
+E1036,511,Think About It (Don't Call My Crib),Donell Jones,Where I Wanna Be,USLF29900199,283566860,1,engine-alias
+E1037,488,This Luv,Donell Jones,Where I Wanna Be,USLF29900196,283566855,0,engine-alias
+E1038,25,Throw It In the Bag (feat. The-Dream),Fabolous,Loso's Way,USUM70974662,1444195441,1,engine-alias
+E1039,424,Thug Lovin' (feat. Bobby Brown),Ja Rule,The Last Temptation,USDJ20201102,1443516105,0,engine-alias
+E1040,165,Too Close,Next,Rated Next,USAR19700121,258595471,1,engine-alias
+E1041,378,Too Good (feat. Rihanna),Drake,Views,USCM51600088,1440841390,0,engine-alias
+E1042,171,Top of the World (feat. Ma$e),Brandy,Never Say Never,USAT29800466,20913096,0,engine-alias
+E1043,1141,"Trade It All, Pt. 2 (feat. P. Diddy & Jagged Edge) [Bonus Track]",Fabolous,Street Dreams,USEE10340091,341536717,0,new-export-identity
+E1044,540,Trippin',Total,"Kima, Keisha & Pam",USBB40580236,80979673,0,engine-alias
+E1045,548,Try Again,Aaliyah,Aaliyah,USUYG1353209,1816084755,0,catalog-id
+E1046,174,Turn Me On,Kevin Lyttle,Turn Me On - Single,USAT20400415,6337732,0,engine-alias
+E1047,104,Turnin Me On (feat. Lil Wayne),Keri Hilson,Turnin Me On (feat. Lil Wayne) - Single,USUM70849546,1444578764,0,engine-alias
+E1048,400,Type of Way,Rich Homie Quan,Type of Way - Single,USUM71311362,1444889033,0,engine-alias
+E1049,57,"U Know What's Up (feat. Lisa ""Left Eye"" Lopes)",Donell Jones,Where I Wanna Be,USLF29900204,283566866,1,engine-alias
+E1050,366,U Not Like Me,50 Cent,Get Rich or Die Tryin' (Bonus Track Version),USIR10300031,1440842487,0,engine-alias
+E1051,1142,U Remind Me,USHER,8701,USLF20100029,268532453,0,new-export-identity
+E1052,217,Unappreciated,Cherish,Unappreciated,USCA20600599,716172622,0,engine-alias
+E1053,1143,Undefeated (feat. 21 Savage),A Boogie wit da Hoodie,The Bigger Artist,USAT21703661,1278404869,0,new-export-identity
+E1054,1144,Unwritten,Natasha Bedingfield,Unwritten,GBARL0400707,430514893,0,new-export-identity
+E1055,1145,Use It,Tre Loaded,Use It - Single,QZMEV2337459,1753118965,0,new-export-identity
+E1056,453,U Don't Have to Call,USHER,8701,USAR10100235,268532614,0,engine-alias
+E1057,118,Uproar (feat. Swizz Beatz),Lil Wayne,Tha Carter V (Deluxe),USUG11802105,1532848464,0,engine-alias
+E1058,1146,V-Man,That Mexican OT,Nonsense and Mexican Shit,QZDA82278021,1698757297,0,new-export-identity
+E1059,1147,Vacation (feat. Joey Bada$$),Flatbush Zombies,Vacation In Hell,QZ2D51800025,1350527611,0,new-export-identity
+E1060,1148,Vallie Mode,Dom Vallie,Vallie Mode - Single,QZHNB1972783,1488556410,0,new-export-identity
+E1061,1149,Vibe Till We Feel It (feat. TNV),J4hari,Vibe Till We Feel It (feat. TNV) - Single,QZL382039740,1513431967,0,new-export-identity
+E1062,1150,Victorious,Panic! At the Disco,Death of a Bachelor,USAT21503386,1050385377,0,new-export-identity
+E1063,328,Victory (feat. The Notorious B.I.G. & Busta Rhymes),Puff Daddy,No Way Out (25th Anniversary Expanded Edition),USBB40580657,1635494285,0,engine-alias
+E1064,1151,Villain,YoungBoy Never Broke Again,Until Death Call My Name Reloaded,USAT21800226,1404461825,0,new-export-identity
+E1065,1152,Wake Me Up,Avicii,True,SEUM71301326,1440872929,0,new-export-identity
+E1066,1153,Wake Up,Jonah Raine,Wake Up - Single,QZHN52177919,1566407582,0,new-export-identity
+E1067,1154,Walk It Talk It (feat. Drake),Migos,Culture II,USUM71800983,1440907270,0,new-export-identity
+E1068,1155,Wanna Be a Baller,Lil' Troy,Sittin' Fat Down South,USUR19902023,1442964131,0,new-export-identity
+E1069,1156,Wants and Needs (feat. Lil Baby),Drake,Scary Hours 2,USUG12101042,1556670532,0,new-export-identity
+E1070,1157,WARSAW (feat. 2forwOyNE),Jack Harlow,Confetti,USAT21905185,1480038461,0,new-export-identity
+E1071,200,The Way I Are (feat. Keri Hilson & D.O.E.),Timbaland,Shock Value,USUM70722806,1440748894,1,engine-alias
+E1072,1158,The Way Life Goes (feat. Oh Wonder),Lil Uzi Vert,Luv Is Rage 2,USAT21703395,1274152200,0,new-export-identity
+E1073,141,The Way You Move (feat. Sleepy Brown),Outkast,Speakerboxxx/The Love Below,USAR10300967,1774796505,1,engine-alias
+E1074,1159,We Are Young (feat. Janelle Monáe),Fun.,Some Nights,USAT21101399,486040195,0,new-export-identity
+E1075,1160,We Fly High,Jim Jones,Hustler's P.O.M.E. (Product Of My Environment),USKO10601628,1779612221,0,new-export-identity
+E1076,1161,We Found Love (feat. Calvin Harris),Rihanna,Talk That Talk (Deluxe),USUM71115507,1443062143,0,new-export-identity
+E1077,1162,We Getting Money,Sheff G,The Unluccy Luccy Kid,USUYG1273314,1479636665,0,new-export-identity
+E1078,1163,Weight On Me,Sheff G & Sleepy Hallow,One and Only,USUYG1310202,1510052239,0,new-export-identity
+E1079,1164,Welcome 2 Detroit (feat. Eminem) [Explicit],Trick Trick,The People Vs. (Explicit Version),USUM70505628,1443514607,0,new-export-identity
+E1080,1165,Welcome to the Rodeo,Lil Skies,Life of a Dark Rose,USAT21705303,1322605874,0,new-export-identity
+E1081,265,Westbrook,JID & A$AP Ferg,DiCaprio 2,USUM71816007,1445471052,0,engine-alias
+E1082,1166,Wet Dreamz,J. Cole,2014 Forest Hills Drive (10 Year Anniversary Edition),USQX91402592,1786469031,0,new-export-identity
+E1083,1167,WHAT DA OPP SAID,Eem Triplin,STILL PRETTY,USRC12301552,1694776042,0,new-export-identity
+E1084,306,What Happened To That Boy (feat. Clipse),Baby,Birdman,USCM50200228,1443075136,0,engine-alias
+E1085,276,What Up Gangsta,50 Cent,Get Rich or Die Tryin' (Bonus Track Version),USIR10300024,1440841600,0,engine-alias
+E1086,69,What You Got (feat. Akon),Colby O'Donis,Colby O (Bonus Track Version),USUM70805346,1445665005,1,engine-alias
+E1087,1168,What's Beef? (2005 Remaster),The Notorious B.I.G.,Life After Death (25th Anniversary Super Deluxe Edition),USBB40580703,1627155355,0,new-export-identity
+E1088,524,What's Luv? (feat. Ja-Rule & Ashanti),Fat Joe,Jealous Ones Still Envy (J.O.S.E),USAT20110293,268497629,0,engine-alias
+E1089,1169,What's the Difference (feat. Eminem & Xzibit),Dr. Dre,2001,USIR19915074,1440783165,0,new-export-identity
+E1090,285,WHAT'S THE PROBLEM,$NOT,- TRAGEDY +,QMCE32000035,1505631508,0,engine-alias
+E1091,94,What's Your Fantasy (feat. Shawnna),Ludacris,Back for the First Time,USDJ20010349,1440912688,0,engine-alias
+E1092,243,Whatchu On Today (feat. Polo G),Bankrol Hayden,Pain is Temporary,USAT22003437,1520092750,0,engine-alias
+E1093,1170,Whatever,Lil Seeto,Resurrection,USUYG1545936,1741653047,0,new-export-identity
+E1094,304,When the Last Time,Clipse,Lord Willin',USAR10200720,309071741,0,engine-alias
+E1095,1171,Where I Wanna Be,Donell Jones,Where I Wanna Be,USLF29900194,283566853,0,new-export-identity
+E1096,1172,Where My Dogs At,DMX,The Weigh In,USAE81380327,601089282,0,new-export-identity
+E1097,1173,Where Roads End,Ramirez,"Blood Diamonds, Vol. 2",,1573661812,0,new-export-identity
+E1098,1174,Where the Hood At,DMX,Grand Champ,USDJ20300668,1445742408,0,new-export-identity
+E1099,222,Where the Party At,Jagged Edge,Jagged Little Thrill,USSM10103412,192962986,0,engine-alias
+E1100,186,Where U From,BiC Fizzle,Clark Street Baby,USAT22214864,1667672105,0,engine-alias
+E1101,1175,Where Ya At (feat. Drake),Future,DS2 (Deluxe),USSM11505577,1017055088,0,new-export-identity
+E1102,190,"Where You Are (Is Where I Wanna Be), Pt. 2",Donell Jones,Life Goes On,USAR10200317,286588622,0,engine-alias
+E1103,1176,Whistle,Flo Rida,Wild Ones,USAT21201745,613867346,0,new-export-identity
+E1104,1177,Who Do I Trust,$NOT,Beautiful Havoc,QMCE32000565,1534905840,0,new-export-identity
+E1105,1178,Who's Stopping Me,Big Sean & Metro Boomin,Double Or Nothing,USUM71713226,1440875101,0,new-export-identity
+E1106,1179,Whole Lot,21 Savage,Issa Album,USSM11705871,1254351901,0,new-export-identity
+E1107,1180,Whuss the Deal,Shoreline Mafia,ShorelineDoThatShit,USAT21802108,1378664267,0,new-export-identity
+E1108,1181,Why You Always Hatin? (feat. Drake & Kamaiyah),YG,Still Brazy (Deluxe),USUM71604265,1440841044,0,new-export-identity
+E1109,1182,Wide Awake,Katy Perry,Teenage Dream: The Complete Confection,USCA21200932,716085504,0,new-export-identity
+E1110,1183,Wild Ones (feat. Sia),Flo Rida,Wild Ones,USAT21104103,613867347,0,new-export-identity
+E1111,1184,Without Me,Eminem,The Eminem Show (Expanded Edition),USIR10211038,1625004633,0,new-export-identity
+E1112,1184,Without Me,Eminem,The Eminem Show,USIR10211038,1440903693,0,new-export-identity
+E1113,65,Wonderful,"Ashanti, Ja Rule & R. Kelly",R.U.L.E.,USDJ20400973,1443872275,1,engine-alias
+E1114,1185,"Work Hard, Play Hard",Wiz Khalifa,O.N.I.F.C.,USAT21201660,562647788,0,new-export-identity
+E1115,1186,Worst Behavior,Drake,Nothing Was the Same (Deluxe),USCM51300742,1440829622,0,new-export-identity
+E1116,345,Worth It (feat. Kid Ink),Fifth Harmony,Reflection (Deluxe),USSM11406644,909767585,0,engine-alias
+E1117,181,Wait a Minute,CamDaGuapo,Mr. Jiggy Man,,1757728091,1,engine-alias
+E1118,26,Wait a Minute (feat. Timbaland),The Pussycat Dolls,PCD,USUM70501941,1440762522,1,engine-alias
+E1119,1187,Wanna Hurt Mase?,Mase,Harlem World,USBB40580139,315230946,0,new-export-identity
+E1120,482,Wasting My Time,Mase,Feel So Good,USBB40580594,1479842802,0,engine-alias
+E1121,1188,The Way (feat. Mac Miller),Ariana Grande,Yours Truly (Tenth Anniversary Bonus Videos Edition),USUM71302939,1726075469,1,new-export-identity
+E1122,476,Weekend (feat. Miguel),Mac Miller,GO:OD AM,USWB11508659,1025255451,0,engine-alias
+E1123,125,Welcome Back,Mase,Welcome Back,USBB40580589,78977047,0,engine-alias
+E1124,542,What Means The World To You,Cam'ron,S.D.E.,USSM10009744,192955510,1,engine-alias
+E1125,425,What Ya Want (feat. Eve & Nokio),Ruff Ryders,"Ryde Or Die, Vol.1",USIR19902112,1440893981,1,engine-alias
+E1126,541,What You Want (feat. Jaguar),The Roots,"Home Grown! The Beginner's Guide to Understanding the Roots, Vol. 1",USUM70506322,1444027465,0,engine-alias
+E1127,34,What You Want (feat. Total),Mase,Harlem World,USBB40580141,315230792,1,engine-alias
+E1128,396,What's So Different?,Ginuwine,100% Ginuwine,USSM19804652,190422938,0,engine-alias
+E1129,377,When You're Mad,Ne-Yo,In My Own Words,USUM70600054,1440783504,0,engine-alias
+E1130,517,Where I Wanna Be,"Kurupt, Nate Dogg & Shade Sheist",Informal Introduction,USMC10200960,1442969484,1,engine-alias
+E1131,81,Whine Up (feat. Elephant Man),Kat Deluna,Whine Up (feat. Elephant Man) - Single,USSM10701389,252263434,0,engine-alias
+E1132,1189,Whoa!,Black Rob,Life Story,USBB40580215,575960827,1,new-export-identity
+E1133,407,Why (feat. Anthony Hamilton) [Explicit],Jadakiss,Kiss Of Death,USIR10400452,1440745837,0,edition-normalized
+E1134,24,Why Don't We Fall In Love,Amerie,All I Have,USSM10204193,158813526,1,engine-alias
+E1135,383,Wifey,Next,Platinum & Gold Collection: Next,USAR10000271,303078580,0,engine-alias
+E1136,403,Will They Die 4 You? (feat. Puff Daddy & Lil' Kim),Mase,Harlem World,USBB40580143,315230735,1,engine-alias
+E1137,1190,Winners In Paris,Sleepy Hallow,Winners In Paris - Single,USRC12401281,1744041687,1,new-export-identity
+E1138,1191,Wit It This Christmas,Ariana Grande,Christmas & Chill - EP,USUM71519299,1719737005,0,new-export-identity
+E1139,1192,The World Is Yours,Nas,Illmatic,USSM10022814,662324541,1,new-export-identity
+E1140,1193,X (feat. Future),21 Savage & Metro Boomin,Savage Mode,QZ45A1600041,1133782372,0,new-export-identity
+E1141,1194,"Xxplosive (feat. Hittman, Six-Two, Nate Dogg & Kurupt)",Dr. Dre,2001,USIR19915073,1440782886,0,new-export-identity
+E1142,1195,Yeah 3X,Chris Brown,F.A.M.E. (Expanded Edition),USJI11000230,422045127,0,new-export-identity
+E1143,1196,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),USAR10301423,386153478,0,new-export-identity
+E1144,1197,Yes Freestyle (feat. Sheff G),Sleepy Hallow,Yes Freestyle (feat. Sheff G) - Single,USRC12401803,1755223837,0,new-export-identity
+E1145,1198,YG Interlude,Lil Dicky & YG,Penith (The DAVE Soundtrack),QMRSZ2302751,1720273035,0,new-export-identity
+E1146,1199,Yo (Excuse Me Miss),Chris Brown,Chris Brown (Expanded Edition),USJI10500654,323098607,0,new-export-identity
+E1147,66,You (feat. Lil Wayne),Lloyd featuring Lil Wayne,Street Love,USUM70616516,1440761318,1,engine-alias
+E1148,1200,You Ain't a Killer,Big Punisher,Capital Punishment,USLR59900114,253531681,0,new-export-identity
+E1149,553,You Came Up (feat. Noreaga),Big Punisher,Capital Punishment,USLR59900124,253532638,0,catalog-id
+E1150,1201,You Can Do It,Ice Cube,At tha Movies - EP,USBS10000052,715770611,0,new-export-identity
+E1151,1202,You Can't Fade Me / JD's Gaffilin',Ice Cube,AmeriKKKa's Most Wanted,USPO19000007,1422704901,0,new-export-identity
+E1152,338,You Know You Like It,DJ Snake & AlunaGeorge,You Know You Like It - Single,USUM71414293,1444320814,0,engine-alias
+E1153,1203,You Make Me Feel... (feat. Sabi),Cobra Starship,Night Shades,USAT21100959,457949831,0,new-export-identity
+E1154,344,Young & Gettin' It (feat. Kirko Bangz),Meek Mill,Dreams and Nightmares (Deluxe Version),USWB11202573,564834718,0,engine-alias
+E1155,1204,You Ain't Smart (Album Version),Mase,Double Up,USBB40580162,96110808,0,new-export-identity
+E1156,481,You Be Killin Em,Fabolous,There Is No Competition 2: The Grieving Music Mixtape,USUM71019699,1443527418,1,engine-alias
+E1157,417,You Got Me (feat. Erykah Badu & Eve),"The Roots, Erykah Badu & Tariq Trotter",Things Fall Apart,USMC19858697,1440633299,0,engine-alias
+E1158,14,You Owe Me (feat. Ginuwine),Nas,Nastradamus,USSM19924177,203763614,1,engine-alias
+E1159,169,You Should Be Mine (Don't Waste Your Time) [feat. Mase],Brian McKnight,Anytime,USMR19787213,1440934483,0,engine-alias
+E1160,381,Young'n,Fabolous,Ghetto Fabolous,USEE10901136,343469148,1,engine-alias
+E1161,521,Your Body,Pretty Ricky,Bluestars,USAT20502193,63490848,1,engine-alias
+E1162,1205,'Till I Collapse (feat. Nate Dogg),Eminem,The Eminem Show,USIR10211066,1440903814,0,new-export-identity
+E1163,1206,0 To 100 / The Catch Up,Drake,0 To 100 / The Catch Up - Single,USCM51400222,1445314162,0,new-export-identity
+E1164,161,2 Fake,Sleepy Hallow,DON'T SLEEP,USUYG1279970,1484726274,1,engine-alias
+E1165,1207,4 am,BigBabyDrake,RCJ - EP,QZZ7W2592118,1840214633,0,new-export-identity
+E1166,1208,6 Foot 7 Foot (feat. Cory Gunz),Lil Wayne,Tha Carter IV (Complete Edition),USCM51000869,1580652345,0,new-export-identity
+E1167,1209,6th Sense,Kodak Black,Project Baby 2: All Grown Up (Deluxe),USAT21703097,1315146894,0,new-export-identity
+E1168,1210,7 Minute,Dlbm,7 Minute - Single,,,0,new-export-identity
+E1169,1211,21 Questions (feat. Nate Dogg),50 Cent,Get Rich or Die Tryin' (Bonus Track Version),USIR10300002,1440842350,0,new-export-identity
+E1170,163,24 BAR$,HEWGOE,24 BAR$ - Single,QZMER2503403,1809438216,1,engine-alias
+E1171,277,24 Hours (feat. 2 Chainz),TeeFLii,Starr,USSM11401568,941411205,0,engine-alias
+E1172,495,"24 Hrs. to Live (feat. The Lox, Black Rob & DMX)",Mase,Harlem World,USBB40580123,315230808,0,engine-alias
+E1173,368,100 Ways,wifisfuneral,Ethernet,USUYG1201850,1577303816,0,engine-alias
+E1174,266,151 Rum,JID,DiCaprio 2,USUM71814285,1445471057,0,engine-alias
+E1175,1212,223's (feat. 9lokknine),YNW Melly,Melly vs. Melvin,QMCE31902418,1488663945,0,new-export-identity
+E1176,1213,333Rrr,BigBabyDrake,Brotherly Love - EP,QZDA42453273,1729108393,0,new-export-identity
+E1177,215,762's,HEWGOE,762's - Single,QZTAY2351833,1707398722,1,engine-alias
+E1178,1214,2000's Baby,BLP KOSHER,Bars Mitzvah,QZWA32200280,1802286219,0,new-export-identity
+E1179,471,1 Thing,Amerie,Touch,USSM10500100,153437689,1,engine-alias
+E1180,120,1st of Tha Month,Bone Thugs-n-Harmony,E. 1999 Eternal,US23S9528112,1168167691,0,engine-alias
+E1181,1215,4 Ever (feat. Fabolous),Lil' Mo,4 Ever (feat. Fabolous) - Single,USEE10240976,298804047,1,new-export-identity
+E1182,1216,7 rings,Ariana Grande,"thank u, next (Bonus Videos)",USUM71900110,1544323619,0,new-export-identity

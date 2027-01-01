@@ -8,7 +8,7 @@
     2016
   ],
   "selection_note": "User requested a New Year's Eve round while retaining the full established profile: 1,210 current items, 184 playlist favorites, 446 historical feedback events and 584 prior exposures, including 28 additions and eight stars across five fast-track rounds. Curated in four acts with greater party suitability, rhythmic R&B, sample-led rap, Southern rap, dancehall, modern crossover and funk/electronic/alternative explorations. Track comparisons are manual hypotheses based on general music knowledge and catalog metadata; no audio fetched. Original release years used for compilation or variant dates where known. Catalog-matched ID/ISRC, title and artist aliases checked against tracked history, export and additions; no catalog inLibrary=true accepted. Lumidee excluded as inLibrary=true; Lil' Kim wrong remix and Missy Elliott/Beenie Man mixed editions excluded. No playlist created or playback performed.",
-  "status": "issued-feedback-pending",
+  "status": "feedback-partially-recorded",
   "prediction_check": {
     "strongest_prediction_ranks": [
       1,
@@ -25,7 +25,9 @@
       18,
       19
     ],
-    "note": "Manual hypotheses, not calibrated probabilities."
+    "note": "Confirmed saves only: one strongest prediction accepted and two Southern party rap stars. Remaining 17 outcomes pending.",
+    "strongest_predictions_confirmed_accepted": 1,
+    "exploration_confirmed_accepted": 0
   },
   "tracks": [
     {
@@ -149,8 +151,11 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "added",
+      "enjoyed": true,
+      "screenshot_title": "It's a Party (feat. Zhane)",
+      "screenshot_artist": "Busta Rhymes & Zhané",
+      "saved_edition_verified": false
     },
     {
       "rank": 5,
@@ -242,8 +247,11 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "star",
+      "enjoyed": true,
+      "screenshot_title": "Holidae In (feat. Ludacris & Snoop Dogg)",
+      "screenshot_artist": "Chingy",
+      "saved_edition_verified": false
     },
     {
       "rank": 8,
@@ -304,8 +312,11 @@
       "sound_descriptors": [],
       "evidence_sources": [],
       "recognition": null,
-      "outcome": null,
-      "enjoyed": null
+      "outcome": "star",
+      "enjoyed": true,
+      "screenshot_title": "Still Fly",
+      "screenshot_artist": "Big Tymers",
+      "saved_edition_verified": false
     },
     {
       "rank": 10,
@@ -650,11 +661,12 @@
     }
   ],
   "outcomes": {
-    "accepted": 0,
-    "starred": 0,
-    "added_nonstar": 0,
+    "accepted": 3,
+    "starred": 2,
+    "added_nonstar": 1,
     "cut": 0,
-    "pending": 20,
-    "recognition_reported": 0
+    "pending": 17,
+    "recognition_reported": 0,
+    "source": "Screenshot confirms three Round 6 saves, including two favorites. Remaining tracks not explicitly classified. Busta Rhymes screenshot displays unmarked, explicit title and joint artist credit, not the issued edit; catalog references are representative metadata only. Amen now-playing is already tracked."
   }
 }

@@ -18,6 +18,8 @@ Round 6 is an event-specific New Year’s Eve selection of 20 new-to-tracked-his
 
 Round 7 is a second New Year’s Eve round by request, with 20 tracks emphasizing groove-forward party rap, rap/R&B and complementary dance/funk crossovers. All feedback is pending; the full library profile remains the standing baseline and event-specific seasoning is temporary. See [round 7](../data/batches/2026-12-31-fast-track-7.json).
 
+Round 8 follows the user’s 8 PM mood clarification: relaxed, soulful, conversational pregame music rather than midnight club energy. Round 7 individual outcomes are still pending; a contextual mismatch is not classified as individual track cuts. All 20 round-8 outcomes are pending. See [round 8](../data/batches/2026-12-31-fast-track-8.json).
+
 ## What the model now covers
 
 | Evidence | Coverage |
